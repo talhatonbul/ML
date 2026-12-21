@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Development of systematic uncertainty-aware neural network trainings for binned-likelihood analyses at the LHC",
+    "url": "https://arxiv.org/abs/2502.13047",
+    "arxiv": "2502.13047",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Higgs Signal Strength Estimation with Machine Learning under Systematic Uncertainties",
+    "url": "https://arxiv.org/abs/2509.00672",
+    "arxiv": "2509.00672",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "A Cautionary Tale of Decorrelating Theory Uncertainties",
+    "url": "https://arxiv.org/abs/2109.08159",
+    "arxiv": "2109.08159",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Identification of heavy, energetic, hadronically decaying particles using machine-learning techniques",
+    "url": "https://arxiv.org/abs/2004.08262",
+    "arxiv": "2004.08262",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  }
+]
