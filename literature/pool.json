@@ -1,21 +1,11 @@
 [
   {
-    "title": "Development of systematic uncertainty-aware neural network trainings for binned-likelihood analyses at the LHC",
-    "url": "https://arxiv.org/abs/2502.13047",
-    "arxiv": "2502.13047",
+    "title": "Identification of heavy, energetic, hadronically decaying particles using machine-learning techniques",
+    "url": "https://arxiv.org/abs/2004.08262",
+    "arxiv": "2004.08262",
     "doi": "",
     "topics": [
-      "higgs"
-    ],
-    "signals": []
-  },
-  {
-    "title": "Higgs Signal Strength Estimation with Machine Learning under Systematic Uncertainties",
-    "url": "https://arxiv.org/abs/2509.00672",
-    "arxiv": "2509.00672",
-    "doi": "",
-    "topics": [
-      "higgs"
+      "jets"
     ],
     "signals": []
   },
@@ -30,13 +20,1410 @@
     "signals": []
   },
   {
-    "title": "Identification of heavy, energetic, hadronically decaying particles using machine-learning techniques",
-    "url": "https://arxiv.org/abs/2004.08262",
-    "arxiv": "2004.08262",
+    "title": "Exploring lepton flavor violation phenomena of the $Z$ and Higgs bosons at electron-proton colliders",
+    "url": "https://arxiv.org/abs/2305.05386",
+    "arxiv": "2305.05386",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Sharpening the $A\\to Z^{(*)}h $ Signature of the Type-II 2HDM at the LHC through Advanced Machine Learning",
+    "url": "https://arxiv.org/abs/2305.13781",
+    "arxiv": "2305.13781",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Anomaly detection search for new resonances decaying into a Higgs boson and a generic new particle $X$ in hadronic final states using $\\sqrt{s} = 13$ TeV $pp$ collisions with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2306.03637",
+    "arxiv": "2306.03637",
+    "doi": "10.1103/physrevd.108.052009",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Heavy Higgs boson Searches at the LHC in the light of a Left-Right Symmetric Model",
+    "url": "https://arxiv.org/abs/2307.04169",
+    "arxiv": "2307.04169",
+    "doi": "10.1103/physrevd.109.015034",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Search for heavy Higgs bosons with flavour-violating couplings in multi-lepton plus $b$-jets final states in $pp$ collisions at 13 TeV with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2307.14759",
+    "arxiv": "2307.14759",
+    "doi": "10.1007/jhep12(2023)081",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "LLPNet: Graph Autoencoder for Triggering Light Long-Lived Particles at HL-LHC",
+    "url": "https://arxiv.org/abs/2308.13611",
+    "arxiv": "2308.13611",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Mapping properties of the quark gluon plasma in Pb-Pb and Xe-Xe collisions at energies available at the CERN Large Hadron Collider",
+    "url": "https://arxiv.org/abs/2308.16722",
+    "arxiv": "2308.16722",
+    "doi": "10.1103/physrevc.108.064908",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Classifying the CP properties of the ggH coupling in H+2j production",
+    "url": "https://arxiv.org/abs/2309.03146",
+    "arxiv": "2309.03146",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "LHC Study of Third-Generation Scalar Leptoquarks with Machine-Learned Likelihoods",
+    "url": "https://arxiv.org/abs/2309.05407",
+    "arxiv": "2309.05407",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Boosting dark matter searches at muon colliders with Machine Learning: the mono-Higgs channel as a case study",
+    "url": "https://arxiv.org/abs/2309.11241",
+    "arxiv": "2309.11241",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Precision-Machine Learning for the Matrix Element Method",
+    "url": "https://arxiv.org/abs/2310.07752",
+    "arxiv": "2310.07752",
+    "doi": "10.21468/scipostphys.17.5.129",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Probing Light Fermiophobic Higgs Boson via diphoton jets at the HL-LHC",
+    "url": "https://arxiv.org/abs/2310.17741",
+    "arxiv": "2310.17741",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Machine learning approaches for parameter reweighting in MC samples of top quark production in CMS",
+    "url": "https://arxiv.org/abs/2312.00505",
+    "arxiv": "2312.00505",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Constraints on the trilinear and quartic Higgs couplings from triple Higgs production at the LHC and beyond",
+    "url": "https://arxiv.org/abs/2312.04646",
+    "arxiv": "2312.04646",
+    "doi": "10.1140/epjc/s10052-024-12722-9",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Probing the Interactions of Axion-Like Particles with Electroweak Bosons and the Higgs Boson in the High Energy Regime at LHC",
+    "url": "https://arxiv.org/abs/2312.05992",
+    "arxiv": "2312.05992",
+    "doi": "10.1007/jhep05(2024)081",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Energy spectra of elemental groups of cosmic rays with the KASCADE experiment data and machine learning",
+    "url": "https://arxiv.org/abs/2312.08279",
+    "arxiv": "2312.08279",
+    "doi": "10.1088/1475-7516/2024/05/125",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Phenomenology of a Deconstructed Electroweak Force",
+    "url": "https://arxiv.org/abs/2312.13346",
+    "arxiv": "2312.13346",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Multi-scale cross-attention transformer encoder for event classification",
+    "url": "https://arxiv.org/abs/2401.00452",
+    "arxiv": "2401.00452",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "data"
+    ]
+  },
+  {
+    "title": "Physics analysis for the HL-LHC: concepts and pipelines in practice with the Analysis Grand Challenge",
+    "url": "https://arxiv.org/abs/2401.02766",
+    "arxiv": "2401.02766",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "data"
+    ]
+  },
+  {
+    "title": "Machine-Learning Performance on Higgs-Pair Production Associated with Dark Matter at the LHC",
+    "url": "https://arxiv.org/abs/2401.03178",
+    "arxiv": "2401.03178",
+    "doi": "10.1140/epjp/s13360-024-05412-8",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "CMS highlights on searches for new physics in final states with jets",
+    "url": "https://arxiv.org/abs/2401.07172",
+    "arxiv": "2401.07172",
+    "doi": "10.22323/1.450.0162",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Analysis of the $gg\\to H\\to hh\\to4τ$ process in the 2HDM lepton specific model at the LHC",
+    "url": "https://arxiv.org/abs/2401.07289",
+    "arxiv": "2401.07289",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Detecting highly collimated photon-jets from Higgs boson exotic decays with deep learning",
+    "url": "https://arxiv.org/abs/2401.15690",
+    "arxiv": "2401.15690",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Guided Quantum Compression for High Dimensional Data Classification",
+    "url": "https://arxiv.org/abs/2402.09524",
+    "arxiv": "2402.09524",
+    "doi": "10.1088/2632-2153/ad5fdd",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Improving Convolutional Neural Networks for Cosmological Fields with Random Permutation",
+    "url": "https://arxiv.org/abs/2403.01368",
+    "arxiv": "2403.01368",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Higgs couplings in SMEFT via Zh production at the HL-LHC",
+    "url": "https://arxiv.org/abs/2403.03001",
+    "arxiv": "2403.03001",
+    "doi": "10.1103/h3wk-gnfb",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Search for a resonance decaying into a scalar particle and a Higgs boson in the final state with two bottom quarks and two photons in proton-proton collisions at a center of mass energy of 13 TeV with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2404.12915",
+    "arxiv": "2404.12915",
+    "doi": "10.1007/jhep11(2024)047",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Search for new resonances decaying to pairs of merged diphotons in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+    "url": "https://arxiv.org/abs/2405.00834",
+    "arxiv": "2405.00834",
+    "doi": "10.1103/physrevlett.134.041801",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Constraining the Higgs Potential with Neural Simulation-based Inference for Di-Higgs Production",
+    "url": "https://arxiv.org/abs/2405.15847",
+    "arxiv": "2405.15847",
+    "doi": "10.1103/physrevd.110.056004",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Boosting probes of CP violation in the top Yukawa coupling with Deep Learning",
+    "url": "https://arxiv.org/abs/2405.16499",
+    "arxiv": "2405.16499",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Pretrained Event Classification Model for High Energy Physics Analysis",
+    "url": "https://arxiv.org/abs/2412.10665",
+    "arxiv": "2412.10665",
+    "doi": "10.1088/1748-0221/21/08/p08006",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "Improving the Direct Determination of $|V_{ts}|$ using Deep Learning",
+    "url": "https://arxiv.org/abs/2502.02918",
+    "arxiv": "2502.02918",
+    "doi": "10.1103/6l2r-ycj7",
+    "topics": [
+      "simulation"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Development of systematic uncertainty-aware neural network trainings for binned-likelihood analyses at the LHC",
+    "url": "https://arxiv.org/abs/2502.13047",
+    "arxiv": "2502.13047",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "CINeMA: Conditional Implicit Neural Multi-Modal Atlas for a Spatio-Temporal Representation of the Perinatal Brain",
+    "url": "https://arxiv.org/abs/2506.09668",
+    "arxiv": "2506.09668",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "Towards replacing detector simulation with heterogeneous GNNs in flavour physics analyses",
+    "url": "https://arxiv.org/abs/2507.05069",
+    "arxiv": "2507.05069",
+    "doi": "10.1103/k9ls-9pwc",
+    "topics": [
+      "simulation"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Mind the Gap: Navigating Inference with Optimal Transport Maps",
+    "url": "https://arxiv.org/abs/2507.08867",
+    "arxiv": "2507.08867",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Simulation-Prior Independent Neural Unfolding Procedure",
+    "url": "https://arxiv.org/abs/2507.15084",
+    "arxiv": "2507.15084",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Even Faster Simulations with Flow Matching: A Study of Zero Degree Calorimeter Responses",
+    "url": "https://arxiv.org/abs/2507.18811",
+    "arxiv": "2507.18811",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "data"
+    ]
+  },
+  {
+    "title": "Review of the Higgs boson production via vector boson fusion and its decay into bottom quarks in $pp$ collisions at $\\sqrt{s}=8,13$ TeV",
+    "url": "https://arxiv.org/abs/2507.22765",
+    "arxiv": "2507.22765",
     "doi": "",
     "topics": [
       "jets"
     ],
     "signals": []
+  },
+  {
+    "title": "Search for $t\\bar tt\\bar tW$ Production at $\\sqrt{s} = 13$ TeV Using a Modified Graph Neural Network at the LHC",
+    "url": "https://arxiv.org/abs/2507.23723",
+    "arxiv": "2507.23723",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Lorentz-Equivariance without Limitations",
+    "url": "https://arxiv.org/abs/2508.14898",
+    "arxiv": "2508.14898",
+    "doi": "10.21468/scipostphyscore.9.3.058",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "JEDI-linear: Fast and Efficient Graph Neural Networks for Jet Tagging on FPGAs",
+    "url": "https://arxiv.org/abs/2508.15468",
+    "arxiv": "2508.15468",
+    "doi": "10.1109/icfpt67023.2025.00030",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "Higgs Signal Strength Estimation with Machine Learning under Systematic Uncertainties",
+    "url": "https://arxiv.org/abs/2509.00672",
+    "arxiv": "2509.00672",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Analysis-ready Generative Unfolding",
+    "url": "https://arxiv.org/abs/2509.02708",
+    "arxiv": "2509.02708",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Probing the Chern-Simons Portal at the HL-LHC through Displaced Vertices from W Boson Associated Production",
+    "url": "https://arxiv.org/abs/2509.04031",
+    "arxiv": "2509.04031",
+    "doi": "10.1140/epjc/s10052-025-15049-1",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Neural Posterior Unfolding",
+    "url": "https://arxiv.org/abs/2509.06370",
+    "arxiv": "2509.06370",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "FASTColor -- Full-color Amplitude Surrogate Toolkit for QCD",
+    "url": "https://arxiv.org/abs/2509.07068",
+    "arxiv": "2509.07068",
+    "doi": "10.21468/scipostphys.21.1.001",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Quark-Gluon tagging performance at the High-Luminosity LHC using constituent-based transformer models",
+    "url": "https://arxiv.org/abs/2509.14759",
+    "arxiv": "2509.14759",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Enhancing di-jet resonance searches via a final-state radiation jet tagging algorithm",
+    "url": "https://arxiv.org/abs/2510.15151",
+    "arxiv": "2510.15151",
+    "doi": "10.1088/1674-1137/ae3602",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Conformal Inference For Missing Data under Multiple Robust Learning",
+    "url": "https://arxiv.org/abs/2510.18149",
+    "arxiv": "2510.18149",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Generative Unfolding of Jets and Their Substructure",
+    "url": "https://arxiv.org/abs/2510.19906",
+    "arxiv": "2510.19906",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Sub-microsecond Transformers for Jet Tagging on FPGAs",
+    "url": "https://arxiv.org/abs/2510.24784",
+    "arxiv": "2510.24784",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Machine learning in LHCb Simulation: From fast to flash",
+    "url": "https://arxiv.org/abs/2511.02020",
+    "arxiv": "2511.02020",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Neural Fake Factor Estimation Using Data-Based Inference",
+    "url": "https://arxiv.org/abs/2511.06972",
+    "arxiv": "2511.06972",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "data"
+    ]
+  },
+  {
+    "title": "Why Is Attention Sparse In Particle Transformer?",
+    "url": "https://arxiv.org/abs/2512.00210",
+    "arxiv": "2512.00210",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Machine Learning-based Unfolding for Cross Section Measurements in the Presence of Nuisance Parameters",
+    "url": "https://arxiv.org/abs/2512.07074",
+    "arxiv": "2512.07074",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Economical Jet Taggers -- Equivariant, Slim, and Quantized",
+    "url": "https://arxiv.org/abs/2512.17011",
+    "arxiv": "2512.17011",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Towards Tensor Network Models for Low-Latency Jet Tagging on FPGAs",
+    "url": "https://arxiv.org/abs/2601.10801",
+    "arxiv": "2601.10801",
+    "doi": "10.1088/2632-2153/ae9353",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Machine learning techniques for jet reconstruction at LHCb and application to the search for $H \\to b \\bar{b}$ and $H \\to c \\bar{c}$ in $\\sqrt{s}=13$ TeV $pp$ collisions",
+    "url": "https://arxiv.org/abs/2601.16802",
+    "arxiv": "2601.16802",
+    "doi": "10.1007/jhep07(2026)276",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "JetFormer: A Scalable and Efficient Transformer for Jet Tagging from Offline Analysis to FPGA Triggers",
+    "url": "https://arxiv.org/abs/2601.17215",
+    "arxiv": "2601.17215",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "Oscillating Resonances: Imprints of ultralight dark matter at colliders",
+    "url": "https://arxiv.org/abs/2601.19844",
+    "arxiv": "2601.19844",
+    "doi": "10.1007/jhep12(2026)130",
+    "topics": [
+      "simulation"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Inclusive Flavour Tagging at LHCb",
+    "url": "https://arxiv.org/abs/2602.15625",
+    "arxiv": "2602.15625",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Cost-efficient Bayesian emulation of quark-gluon plasma modeling with variable statistical precision",
+    "url": "https://arxiv.org/abs/2603.05545",
+    "arxiv": "2603.05545",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "B-jet Tagging Using a Hybrid Edge Convolution and Transformer Architecture",
+    "url": "https://arxiv.org/abs/2603.21326",
+    "arxiv": "2603.21326",
+    "doi": "10.1088/1748-0221/21/03/p03019",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Search for Higgs boson production at high transverse momentum in the WW decay channel in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+    "url": "https://arxiv.org/abs/2603.22233",
+    "arxiv": "2603.22233",
+    "doi": "10.1007/jhep07(2026)248",
+    "topics": [
+      "simulation"
+    ],
+    "signals": []
+  },
+  {
+    "title": "PQuantML: A Tool for End-to-End Hardware-aware Model Compression",
+    "url": "https://arxiv.org/abs/2603.26595",
+    "arxiv": "2603.26595",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "data"
+    ]
+  },
+  {
+    "title": "An AI-based Detector Simulation and Reconstruction Model for the ALEPH Experiment at LEP",
+    "url": "https://arxiv.org/abs/2604.11834",
+    "arxiv": "2604.11834",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Transfer Learning Across Fast- and Full-Simulation Domains in High-Energy Physics",
+    "url": "https://arxiv.org/abs/2605.07471",
+    "arxiv": "2605.07471",
+    "doi": "",
+    "topics": [
+      "jets",
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "DNN predictions for pp reference $p_\\mathrm{T}$ spectra at unmeasured $\\sqrt{s}$",
+    "url": "https://arxiv.org/abs/2605.12490",
+    "arxiv": "2605.12490",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Deep Neural Networks for Heavy Lepton-Flavor-Violating Higgs Searches at the LHC",
+    "url": "https://arxiv.org/abs/2605.21870",
+    "arxiv": "2605.21870",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Particle-Lund Multimodality in Jet Taggers",
+    "url": "https://arxiv.org/abs/2605.26821",
+    "arxiv": "2605.26821",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Search for pair-produced vector-like $T$-quarks decaying into $Ht$ final states in the lepton-plus-jets channel in $pp$ collisions at $\\sqrt{s}$=13 TeV with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2605.28538",
+    "arxiv": "2605.28538",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Machine Learning Enhanced Detection of Higgs Chain Decays in Vector Boson Fusion",
+    "url": "https://arxiv.org/abs/2606.00695",
+    "arxiv": "2606.00695",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Reinterpreting the ATLAS HHH$\\to 6b$ Search with CheckMATE and Rivet: Validation, TRSM Benchmarks, and HL-LHC Prospects",
+    "url": "https://arxiv.org/abs/2606.01966",
+    "arxiv": "2606.01966",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Search for dark photons from Higgs boson decays in the gluon-gluon fusion channel in proton-proton collisions at $\\sqrt{s}=13.6$ TeV with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2606.14362",
+    "arxiv": "2606.14362",
+    "doi": "10.1007/jhep10(2026)270",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "JetParticle-JEPA: An Efficient Self-Supervised Representation Learning method for Jet Tagging in High-Energy Physics",
+    "url": "https://arxiv.org/abs/2606.14813",
+    "arxiv": "2606.14813",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Reconfigurable Computing Challenge: Transformer for Jet Tagging on Versal AI Engines",
+    "url": "https://arxiv.org/abs/2606.17500",
+    "arxiv": "2606.17500",
+    "doi": "10.1109/fccm68464.2026.00078",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "data"
+    ]
+  },
+  {
+    "title": "Relativistic Hydrodynamics and Vorticity Dynamics in High-Energy Heavy-Ion Collisions: A Collective Flow Perspective",
+    "url": "https://arxiv.org/abs/2607.04273",
+    "arxiv": "2607.04273",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Measurement of the $b$-jet identification efficiency in dileptonic $t\\bar{t}$ events using proton-proton collision data at $\\sqrt{s}=13.6$ TeV collected with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2607.05322",
+    "arxiv": "2607.05322",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Simultaneous efficiency measurements of $b$- and $c$-jets in $t\\bar{t}$ events from $\\sqrt{s}=13.6$ TeV $pp$ collision data collected with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2607.06199",
+    "arxiv": "2607.06199",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "First Demonstration of a Hybrid Cherenkov and Scintillation Detector in a Proof-of-Principle Axion Search at a Beam Dump",
+    "url": "https://arxiv.org/abs/2607.07476",
+    "arxiv": "2607.07476",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Benchmarking Machine Learning Architectures for ttH Multilepton Signal Sensitivity",
+    "url": "https://arxiv.org/abs/2607.18022",
+    "arxiv": "2607.18022",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Probing the limits on anomalous quartic gauge couplings via $ZZγ$ production in the $\\ell\\ellννγ$ channel at FCC-hh",
+    "url": "https://arxiv.org/abs/2607.25935",
+    "arxiv": "2607.25935",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Impact of Higgs precision measurements at the LHC and FCC-ee on the spectrum of composite Higgs models",
+    "url": "https://arxiv.org/abs/2608.01353",
+    "arxiv": "2608.01353",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Virtues and Vices of Equivariant Transformers",
+    "url": "https://arxiv.org/abs/2608.02735",
+    "arxiv": "2608.02735",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "High energy probes of Higgs self-coupling via $W$ boson fusion at future lepton colliders",
+    "url": "https://arxiv.org/abs/2608.05096",
+    "arxiv": "2608.05096",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Performance of heavy-flavour jet identification in the CMS high-level trigger in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
+    "url": "https://arxiv.org/abs/2608.18331",
+    "arxiv": "2608.18331",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Know What You Don't Flow",
+    "url": "https://arxiv.org/abs/2608.21509",
+    "arxiv": "2608.21509",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Efficient binned profile likelihood minimization for precision measurements with RABBIT",
+    "url": "https://arxiv.org/abs/2608.26376",
+    "arxiv": "2608.26376",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Bottomonium suppression with a machine-learning-informed Debye mass",
+    "url": "https://arxiv.org/abs/2609.09047",
+    "arxiv": "2609.09047",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "\"Transforming\" LHCb: self-supervised maps of heavy-flavour decays",
+    "url": "https://arxiv.org/abs/2609.09275",
+    "arxiv": "2609.09275",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "data"
+    ]
+  },
+  {
+    "title": "Decoding Heavy Top-Philic Resonances at the HL-LHC: From Parton Kinematics to Deep Learning Signatures",
+    "url": "https://arxiv.org/abs/2609.10130",
+    "arxiv": "2609.10130",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Search for a light pseudoscalar Higgs boson in final states with boosted muon pairs and tau lepton pairs in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+    "url": "https://arxiv.org/abs/2609.12683",
+    "arxiv": "2609.12683",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Calibration of electromagnetic shower features in the CMS calorimeter with machine-learning techniques",
+    "url": "https://arxiv.org/abs/2609.15377",
+    "arxiv": "2609.15377",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Point-cloud generative models for fast calorimeter simulation across particles and geometries",
+    "url": "https://arxiv.org/abs/2609.30403",
+    "arxiv": "2609.30403",
+    "doi": "10.22323/1.541.0064",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Covariant Contrastive Learning for Uncertainty-Aware Anomaly Detection",
+    "url": "https://arxiv.org/abs/2609.35755",
+    "arxiv": "2609.35755",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Boosted top tagging via lepton-in-jet topology for vector-like quark searches in FCC-hh",
+    "url": "https://arxiv.org/abs/2610.05104",
+    "arxiv": "2610.05104",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "A machine-learning method for the estimation of the background from jets misidentified as hadronic tau lepton decays",
+    "url": "https://arxiv.org/abs/2610.13634",
+    "arxiv": "2610.13634",
+    "doi": "10.1088/1748-0221/21/11/p11012",
+    "topics": [
+      "higgs",
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Disappearing Tracks from Electroweak Vector Dark Matter at the LHC",
+    "url": "https://arxiv.org/abs/2610.14182",
+    "arxiv": "2610.14182",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Sample-Size Scalability and Representation Sensitivity of Quantum Machine Learning Models for Higgs Boson Event Classification",
+    "url": "https://arxiv.org/abs/2610.14533",
+    "arxiv": "2610.14533",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "A GOOFy Three Higgs Doublet Model",
+    "url": "https://arxiv.org/abs/2610.36163",
+    "arxiv": "2610.36163",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Two-loop QCD contribution to the quark-initiated production of a top-antitop quark pair and a Higgs boson at the LHC",
+    "url": "https://arxiv.org/abs/2610.40266",
+    "arxiv": "2610.40266",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Combinatorial Residual Network: a decay-chain-aware classifier without explicit jet assignment",
+    "url": "https://arxiv.org/abs/2610.40749",
+    "arxiv": "2610.40749",
+    "doi": "",
+    "topics": [
+      "higgs",
+      "simulation"
+    ],
+    "signals": [
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "Study of enhancing the signal-background separation for the Higgs boson production in association with a single top-quark in $pp$ collisions at the LHC",
+    "url": "https://arxiv.org/abs/2611.04802",
+    "arxiv": "2611.04802",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Top Spin and CP from Equivariant Transformers",
+    "url": "https://arxiv.org/abs/2611.05463",
+    "arxiv": "2611.05463",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "AlphaHits: Full-Event Tracking and Reconstruction Towards a Hit-Level Foundation Model",
+    "url": "https://arxiv.org/abs/2611.13222",
+    "arxiv": "2611.13222",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Benchmarking Machine-Learning Top Taggers from JetClass to a Full-Simulation $Z'\\to t\\bar{t}$ Search: Transfer, Extrapolation, Sensitivity and Inference Cost",
+    "url": "https://arxiv.org/abs/2611.15274",
+    "arxiv": "2611.15274",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "MID: a muon detector for the ALICE 3 upgrade project",
+    "url": "https://arxiv.org/abs/2611.17363",
+    "arxiv": "2611.17363",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Search for Heavy Charged Higgs Bosons in Boosted Top and Bottom Quark Final States at a 1.4 TeV Future Lepton Collider",
+    "url": "https://arxiv.org/abs/2611.24241",
+    "arxiv": "2611.24241",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Reconstructing the depth of first interaction in extensive air showers from fluorescence detector profiles with a physics-motivated neural network",
+    "url": "https://arxiv.org/abs/2611.30661",
+    "arxiv": "2611.30661",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Proceedings of \"Machine learning for trigger, reconstruction and generation\" LHCP26, 20/05/2026",
+    "url": "https://arxiv.org/abs/2611.31311",
+    "arxiv": "2611.31311",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Probing Strong First-Order Electroweak Phase Transitions in the Inverted Type-I Two-Higgs-Doublet Model at the HL-LHC and ILC",
+    "url": "https://arxiv.org/abs/2612.05045",
+    "arxiv": "2612.05045",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors",
+    "url": "https://arxiv.org/abs/2612.06529",
+    "arxiv": "2612.06529",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Compact Transformer Models for Muon Hit Filtering",
+    "url": "https://arxiv.org/abs/2612.07334",
+    "arxiv": "2612.07334",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations",
+    "url": "https://arxiv.org/abs/2612.10576",
+    "arxiv": "2612.10576",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Detector-Aware Feature-Set-Embedding Attention Networks for Particle Identification in ALICE Run 3 Pb-Pb Collisions",
+    "url": "https://arxiv.org/abs/2612.16384",
+    "arxiv": "2612.16384",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Boosting Top-to-charm Higgs decays with Manifold Learning",
+    "url": "https://arxiv.org/abs/2612.18268",
+    "arxiv": "2612.18268",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Prospects for Observing Rare $t\\bar{t}W^{+}W^{-}$ Production at the LHC",
+    "url": "https://arxiv.org/abs/2612.25468",
+    "arxiv": "2612.25468",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "New bounds on flavor-changing $tqqq$ four-quark interactions from ATLAS single-top measurements",
+    "url": "https://arxiv.org/abs/2612.29509",
+    "arxiv": "2612.29509",
+    "doi": "",
+    "topics": [
+      "simulation"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
   }
 ]
