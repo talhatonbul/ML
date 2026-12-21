@@ -17,9 +17,11 @@ on:
         type: choice
         options: [mixed, pool, new]
         default: mixed
+  schedule:
+    - cron: '2,12,22,32,42,52 * * * *'
   push:
     branches: [main]
-    paths: ['literature/scan-request.txt']
+    paths: ['.github/workflows/lhc-pool.yml']
 permissions:
   contents: read
 concurrency:
@@ -27,19 +29,41 @@ concurrency:
   cancel-in-progress: false
 jobs:
   test:
+    outputs:
+      active: ${{ steps.lease.outputs.active }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          ref: main
+      - name: Check agent request
+        id: lease
+        shell: python
+        run: |
+          import os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          def active(value, now):
+              try:
+                  t = datetime.fromisoformat(value.strip().replace("Z","+00:00"))
+                  return 0 <= (now - t).total_seconds() < 4500
+              except (TypeError, ValueError):
+                  return False
+          now = datetime.now(timezone.utc)
+          value = Path("literature/scan-request.txt").read_text()
+          ok = os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch" or active(value, now)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              print("active="+str(ok).lower(),file=f)
+          print("Scan enabled:",ok)
       - run: python3 -m unittest discover -s literature
       - name: Test PDF conversion on a local sample
         run: |
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
           python3 literature/smoke.py
   collect:
-    if: github.ref == 'refs/heads/main' && github.repository == 'talhatonbul/ML'
+    if: needs.test.outputs.active == 'true' && github.ref == 'refs/heads/main' && github.repository == 'talhatonbul/ML'
     needs: test
     runs-on: ubuntu-latest
     permissions:
@@ -63,4 +87,12 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh LHC literature pool'
+          git fetch origin main
+          if ! git diff --quiet HEAD FETCH_HEAD -- literature/scan-request.txt; then
+            if grep -q '^STOP' <(git show FETCH_HEAD:literature/scan-request.txt); then
+              echo "Agent stopped scanning"
+              exit 0
+            fi
+          fi
+          git rebase FETCH_HEAD
           git push origin HEAD:main
