@@ -1,0 +1,32 @@
+name: LHC literature pool
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 14 * * *'
+  push:
+    branches: [main]
+    paths: ['literature/collect.py']
+permissions:
+  contents: write
+concurrency:
+  group: lhc-pool
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event_name != 'schedule' || github.repository == 'talhatonbul/ML'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest discover -s literature
+      - run: python3 literature/collect.py
+      - name: Save only the public bibliography
+        run: |
+          git add -- literature/pool.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh LHC literature pool'
+          git push origin HEAD:main
