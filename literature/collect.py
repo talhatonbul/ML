@@ -27,7 +27,7 @@ SIGNALS = {
 def request(url, params):
     req = urllib.request.Request(url + "?" + urllib.parse.urlencode(params),
                                  headers={"User-Agent": "LHC-literature-pool/1.0 (github.com/talhatonbul/ML)"})
-    with urllib.request.urlopen(req, timeout=25) as res:
+    with urllib.request.urlopen(req, timeout=12) as res:
         return res.read(8000000)
 
 def query(field, terms):
@@ -85,30 +85,129 @@ def merge(rows, topic, record):
                      topics=sorted(topics), signals=sorted(signals)))
     return True
 
-def main():
-    rows = json.loads(POOL.read_text("utf8")) if POOL.exists() else []
-    page = 2 + dt.date.today().toordinal() % 8
-    success = 0
-    for topic, terms in TOPICS.items():
-        for p in (1, page):
-            for source in ("inspire", "arxiv"):
+import argparse
+import random
+import signal
+from evidence import analyze, pdf, sample
+
+class Deadline(BaseException):
+    pass
+
+def stop(*args):
+    raise Deadline()
+
+def save(path, value):
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    tmp.replace(path)
+
+def scan(limit, minutes, mode, root, seed):
+    if not 1 <= limit <= 200 or not 1 <= minutes <= 30:
+        raise ValueError("Use 1–200 papers and 1–30 minutes")
+    pool = root/"pool.json"
+    index = root/"evidence.json"
+    rows = json.loads(pool.read_text("utf8")) if pool.exists() else []
+    cards = json.loads(index.read_text("utf8")) if index.exists() else {}
+    rng = random.Random(seed)
+    backlog = [r for r in rows if r["url"] not in cards]
+    rng.shuffle(backlog)
+    retry = [r for r in rows if r["url"] in cards and cards[r["url"]]["scope"]!="pdf"]
+    rng.shuffle(retry)
+    known = {v for r in rows for v in (r["arxiv"],r["doi"]) if v}
+    fresh, batch = [], []
+    topics = list(TOPICS)
+    rng.shuffle(topics)
+    start = time.monotonic()
+    end = start+minutes*60
+    def check():
+        if time.monotonic()>=end:
+            stop()
+    def discover():
+        for topic in topics:
+            for source in ("arxiv","inspire"):
+                check()
                 time.sleep(4)
                 try:
-                    count = sum(merge(rows, topic, rec) for rec in fetch(terms, source, p))
-                except Exception as err:
-                    print("::warning::", topic, source, type(err).__name__)
-                    continue
-                print(topic, p, source, count)
-                if count:
-                    success += count
-                    break
-    if not success:
-        raise SystemExit("No valid metadata. Existing pool preserved.")
-    rows.sort(key=lambda r: r["url"])
-    tmp = POOL.with_suffix(".tmp")
-    tmp.write_text(json.dumps(rows, ensure_ascii=False, indent=2)+"\n", encoding="utf8")
-    tmp.replace(POOL)
-    print("Unique records:", len(rows))
+                    before = len(fresh)
+                    for rec in fetch(TOPICS[topic],source,rng.choice([1,1,2,3,4,5,6,7,8])):
+                        check()
+                        item = []
+                        if not merge(item,topic,rec):
+                            continue
+                        r = item[0]
+                        ids = {r["arxiv"],r["doi"]}-{""}
+                        if ids & known:
+                            continue
+                        known.update(ids)
+                        fresh.append((r,rec[3]))
+                        if len(fresh)>=limit or len(fresh)-before>=(limit+4)//5:
+                            break
+                    if len(fresh)>before:
+                        break
+                except Exception as exc:
+                    print("Metadata unavailable",topic,source,type(exc).__name__)
+            if len(fresh)>=limit or time.monotonic()-start>minutes*15:
+                break
+    def process(r,abstract,new):
+        check()
+        pages = []
+        if r["arxiv"]:
+            try:
+                time.sleep(4)
+                check()
+                pages = pdf(r["arxiv"])
+            except Exception as exc:
+                print("PDF unavailable",r["arxiv"],type(exc).__name__)
+        item = analyze(r["title"],abstract,pages)
+        check()
+        url = r["url"]
+        if url in cards and cards[url]["axes"]["coverage"]>=item["axes"]["coverage"]:
+            item = cards[url]
+        item.update(url=url,topics=r["topics"],title=r["title"])
+        if new:
+            rows.append(r)
+        cards[url]=item
+        batch.append(item)
+        print(len(batch),url,item["scope"],flush=True)
+    alarm = hasattr(signal,"setitimer")
+    reason = "available records exhausted"
+    try:
+        if alarm:
+            signal.signal(signal.SIGALRM,stop)
+            signal.setitimer(signal.ITIMER_REAL,minutes*60)
+        if mode!="pool":
+            discover()
+        if mode=="new":
+            backlog = retry = []
+        while len(batch)<limit and (fresh or backlog or retry):
+            if fresh and (not backlog or len(batch)%2==0):
+                r,abstract=fresh.pop(0)
+                process(r,abstract,True)
+            else:
+                process((backlog or retry).pop(),"",False)
+        if len(batch)==limit:
+            reason="paper limit"
+    except Deadline:
+        reason="time limit"
+    finally:
+        if alarm:
+            signal.setitimer(signal.ITIMER_REAL,0)
+    if not batch:
+        raise SystemExit("No completed papers. Files preserved. Check network or change mode.")
+    rows.sort(key=lambda r:r["url"])
+    queue = sample(batch,min(100,max(10,(len(batch)+1)//2)),seed)
+    report = dict(stop=reason,processed=len(batch),pdf_count=sum(c["scope"]=="pdf" for c in batch),
+                  pool_size=len(rows),queue=[dict(entry,**{k:cards[entry["url"]][k] for k in ("title","topics","scope","axes","groups")}) for entry in queue])
+    save(pool,rows)
+    save(index,cards)
+    save(root/"queue.json",report)
+    print({k:v for k,v in report.items() if k!="queue"})
+    return report
 
-if __name__ == "__main__":
-    main()
+if __name__=="__main__":
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--limit",type=int,default=50)
+    parser.add_argument("--minutes",type=int,default=10)
+    parser.add_argument("--mode",choices=["mixed","pool","new"],default="mixed")
+    args=parser.parse_args()
+    scan(args.limit,args.minutes,args.mode,POOL.parent,time.time_ns())
