@@ -12,6 +12,16 @@
     ]
   },
   {
+    "title": "Radiolysis of ammonia-containing ices by energetic, heavy and highly charged ions inside dense astrophysical environments",
+    "url": "https://arxiv.org/abs/0910.3595",
+    "arxiv": "0910.3595",
+    "doi": "10.1051/0004-6361/200912274",
+    "topics": [
+      "trigger"
+    ],
+    "signals": []
+  },
+  {
     "title": "Measurement of the effective $B_s^0 \\rightarrow K^+ K^-$ lifetime",
     "url": "https://arxiv.org/abs/1207.5993",
     "arxiv": "1207.5993",
@@ -920,6 +930,18 @@
     ]
   },
   {
+    "title": "Persistent feature reconstruction of resident space objects (RSOs) within inverse synthetic aperture radar (ISAR) images",
+    "url": "https://arxiv.org/abs/2512.15618",
+    "arxiv": "2512.15618",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
     "title": "Economical Jet Taggers -- Equivariant, Slim, and Quantized",
     "url": "https://arxiv.org/abs/2512.17011",
     "arxiv": "2512.17011",
@@ -929,6 +951,45 @@
     ],
     "signals": [
       "control"
+    ]
+  },
+  {
+    "title": "Beyond Weight Adaptation: Feature-Space Domain Injection for Cross-Modal Ship Re-Identification",
+    "url": "https://arxiv.org/abs/2512.20892",
+    "arxiv": "2512.20892",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control",
+      "data"
+    ]
+  },
+  {
+    "title": "Vision-based Goal-Reaching Control for Mobile Robots Using a Hierarchical Learning Framework",
+    "url": "https://arxiv.org/abs/2601.00610",
+    "arxiv": "2601.00610",
+    "doi": "10.1016/j.robot.2026.105710",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "How to Trust Learned Loop Amplitudes",
+    "url": "https://arxiv.org/abs/2601.00950",
+    "arxiv": "2601.00950",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
     ]
   },
   {
@@ -943,6 +1004,16 @@
       "comparison",
       "control"
     ]
+  },
+  {
+    "title": "High-resolution measurement of sea ice mechanical characteristics using Distributed Acoustic Sensing",
+    "url": "https://arxiv.org/abs/2601.10858",
+    "arxiv": "2601.10858",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
   },
   {
     "title": "Machine learning techniques for jet reconstruction at LHCb and application to the search for $H \\to b \\bar{b}$ and $H \\to c \\bar{c}$ in $\\sqrt{s}=13$ TeV $pp$ collisions",
@@ -968,6 +1039,26 @@
     ]
   },
   {
+    "title": "Full event interpretation with machine-learning-based particle-flow reconstruction in the CMS detector",
+    "url": "https://arxiv.org/abs/2601.17554",
+    "arxiv": "2601.17554",
+    "doi": "10.1140/epjc/s10052-026-15754-5",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Physics Objects in CMS Run 3",
+    "url": "https://arxiv.org/abs/2601.19431",
+    "arxiv": "2601.19431",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
     "title": "Oscillating Resonances: Imprints of ultralight dark matter at colliders",
     "url": "https://arxiv.org/abs/2601.19844",
     "arxiv": "2601.19844",
@@ -976,6 +1067,43 @@
       "simulation"
     ],
     "signals": []
+  },
+  {
+    "title": "Calibration-Free Induced Magnetic Field Indoor and Outdoor Positioning via Data-Driven Modeling",
+    "url": "https://arxiv.org/abs/2602.00817",
+    "arxiv": "2602.00817",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Establishing a relationship between the cosmological 21 cm power spectrum and interferometric closure phases",
+    "url": "https://arxiv.org/abs/2602.04965",
+    "arxiv": "2602.04965",
+    "doi": "10.1051/0004-6361/202557511",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Multi-Modal Track Reconstruction using Graph Neural Networks at Belle II",
+    "url": "https://arxiv.org/abs/2602.10897",
+    "arxiv": "2602.10897",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "control"
+    ]
   },
   {
     "title": "Inclusive Flavour Tagging at LHCb",
@@ -1790,6 +1918,50 @@
     ],
     "signals": [
       "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Searching for L-Violating Supersymmetry at the LHC",
+    "url": "https://doi.org/10.1007/s100520100863",
+    "arxiv": "",
+    "doi": "10.1007/s100520100863",
+    "topics": [
+      "trigger"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Using a neural network approach for muon reconstruction and triggering",
+    "url": "https://doi.org/10.1016/j.nima.2004.07.091",
+    "arxiv": "",
+    "doi": "10.1016/j.nima.2004.07.091",
+    "topics": [
+      "trigger"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Are protons still dominant at the knee of the cosmic-ray energy spectrum?",
+    "url": "https://doi.org/10.1016/j.physletb.2005.10.048",
+    "arxiv": "",
+    "doi": "10.1016/j.physletb.2005.10.048",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Momentum Reconstruction and Triggering in the TALAS Detector",
+    "url": "https://doi.org/10.1063/1.1405263",
+    "arxiv": "",
+    "doi": "10.1063/1.1405263",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
       "control"
     ]
   }

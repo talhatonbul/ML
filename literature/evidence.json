@@ -24468,5 +24468,1616 @@
       "reconstruction"
     ],
     "title": "PUMA-Former: Uncertainty-Aware Agentic Computation Offloading in MEO-LEO Satellite Networks With Incomplete Information"
+  },
+  "https://arxiv.org/abs/0910.3595": {
+    "scope": "pdf",
+    "axes": {
+      "question": 2,
+      "access": 0,
+      "behavior": 1,
+      "comparison": 1,
+      "coverage": 2
+    },
+    "groups": {
+      "metrics": [
+        "efficiency",
+        "resolution"
+      ],
+      "question": [
+        "assumption",
+        "shift"
+      ],
+      "behavior": [
+        "subgroup"
+      ],
+      "comparison": [
+        "baseline"
+      ]
+    },
+    "locations": {
+      "efficiency": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "assumption": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "shift": [
+        2,
+        10
+      ],
+      "resolution": [
+        2
+      ],
+      "Fig. 1.": [
+        2
+      ],
+      "Fig 1.": [
+        2
+      ],
+      "subgroup": [
+        3,
+        5,
+        6
+      ],
+      "Table 1.": [
+        3
+      ],
+      "Figure 2b.": [
+        3
+      ],
+      "Fig. 2.": [
+        3
+      ],
+      "Table 2.": [
+        4
+      ],
+      "baseline": [
+        5
+      ],
+      "Table 3.": [
+        5
+      ],
+      "Fig. 3.": [
+        5
+      ],
+      "Fig. 4.": [
+        6
+      ],
+      "Fig. 5.": [
+        7
+      ],
+      "Fig. 6a.": [
+        7
+      ],
+      "Fig. 6b.": [
+        8
+      ],
+      "Table 4.": [
+        8
+      ],
+      "Fig. 6.": [
+        8
+      ],
+      "Fig. 7.": [
+        9
+      ],
+      "Table 5.": [
+        10
+      ]
+    },
+    "url": "https://arxiv.org/abs/0910.3595",
+    "topics": [
+      "trigger"
+    ],
+    "title": "Radiolysis of ammonia-containing ices by energetic, heavy and highly charged ions inside dense astrophysical environments"
+  },
+  "https://doi.org/10.1016/j.physletb.2005.10.048": {
+    "scope": "abstract",
+    "axes": {
+      "question": 1,
+      "access": 0,
+      "behavior": 0,
+      "comparison": 0,
+      "coverage": 1
+    },
+    "groups": {
+      "question": [
+        "shift"
+      ]
+    },
+    "locations": {
+      "shift": [
+        "abstract"
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.physletb.2005.10.048",
+    "topics": [
+      "trigger"
+    ],
+    "title": "Are protons still dominant at the knee of the cosmic-ray energy spectrum?"
+  },
+  "https://doi.org/10.1016/j.nima.2004.07.091": {
+    "scope": "abstract",
+    "axes": {
+      "question": 0,
+      "access": 0,
+      "behavior": 0,
+      "comparison": 0,
+      "coverage": 1
+    },
+    "groups": {
+      "metrics": [
+        "rejection"
+      ],
+      "experiments": [
+        "ATLAS"
+      ]
+    },
+    "locations": {
+      "rejection": [
+        "abstract"
+      ],
+      "ATLAS": [
+        "abstract"
+      ]
+    },
+    "url": "https://doi.org/10.1016/j.nima.2004.07.091",
+    "topics": [
+      "trigger"
+    ],
+    "title": "Using a neural network approach for muon reconstruction and triggering"
+  },
+  "https://doi.org/10.1007/s100520100863": {
+    "scope": "abstract",
+    "axes": {
+      "question": 0,
+      "access": 0,
+      "behavior": 0,
+      "comparison": 1,
+      "coverage": 1
+    },
+    "groups": {
+      "comparison": [
+        "generator"
+      ],
+      "experiments": [
+        "ATLAS"
+      ]
+    },
+    "locations": {
+      "generator": [
+        "abstract"
+      ],
+      "ATLAS": [
+        "abstract"
+      ]
+    },
+    "url": "https://doi.org/10.1007/s100520100863",
+    "topics": [
+      "trigger"
+    ],
+    "title": "Searching for L-Violating Supersymmetry at the LHC"
+  },
+  "https://doi.org/10.1063/1.1405263": {
+    "scope": "abstract",
+    "axes": {
+      "question": 0,
+      "access": 0,
+      "behavior": 0,
+      "comparison": 0,
+      "coverage": 1
+    },
+    "groups": {
+      "metrics": [
+        "efficiency"
+      ],
+      "experiments": [
+        "ATLAS"
+      ]
+    },
+    "locations": {
+      "efficiency": [
+        "abstract"
+      ],
+      "ATLAS": [
+        "abstract"
+      ]
+    },
+    "url": "https://doi.org/10.1063/1.1405263",
+    "topics": [
+      "trigger"
+    ],
+    "title": "Momentum Reconstruction and Triggering in the TALAS Detector"
+  },
+  "https://arxiv.org/abs/2602.10897": {
+    "scope": "pdf",
+    "axes": {
+      "question": 2,
+      "access": 1,
+      "behavior": 2,
+      "comparison": 1,
+      "coverage": 2
+    },
+    "groups": {
+      "models": [
+        "CNN",
+        "GNN"
+      ],
+      "question": [
+        "gap",
+        "shift"
+      ],
+      "comparison": [
+        "baseline"
+      ],
+      "metrics": [
+        "efficiency",
+        "error"
+      ],
+      "behavior": [
+        "inputs",
+        "subgroup"
+      ],
+      "access": [
+        "data"
+      ],
+      "datasets": [
+        "Zenodo"
+      ]
+    },
+    "locations": {
+      "GNN": [
+        "title",
+        "abstract",
+        1,
+        3
+      ],
+      "gap": [
+        "abstract",
+        1,
+        3,
+        5
+      ],
+      "baseline": [
+        "abstract",
+        1,
+        5,
+        6
+      ],
+      "efficiency": [
+        "abstract",
+        1,
+        3,
+        5
+      ],
+      "Figure 1:": [
+        2
+      ],
+      "fig. 1.": [
+        2
+      ],
+      "inputs": [
+        3,
+        7
+      ],
+      "Figure 2:": [
+        3
+      ],
+      "fig. 2.": [
+        3
+      ],
+      "subgroup": [
+        5,
+        6
+      ],
+      "error": [
+        5
+      ],
+      "fig. 3.": [
+        5
+      ],
+      "Table 1.": [
+        5
+      ],
+      "Figure 3:": [
+        6
+      ],
+      "shift": [
+        7
+      ],
+      "data": [
+        7
+      ],
+      "CNN": [
+        7
+      ],
+      "Zenodo": [
+        7
+      ]
+    },
+    "url": "https://arxiv.org/abs/2602.10897",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Multi-Modal Track Reconstruction using Graph Neural Networks at Belle II"
+  },
+  "https://arxiv.org/abs/2602.04965": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 1,
+      "behavior": 2,
+      "comparison": 2,
+      "coverage": 2
+    },
+    "groups": {
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "comparison": [
+        "baseline",
+        "check"
+      ],
+      "metrics": [
+        "efficiency",
+        "error",
+        "resolution"
+      ],
+      "behavior": [
+        "inputs",
+        "subgroup"
+      ],
+      "access": [
+        "code"
+      ]
+    },
+    "locations": {
+      "assumption": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "shift": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "baseline": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "check": [
+        2,
+        7,
+        8
+      ],
+      "error": [
+        2,
+        4,
+        8,
+        9
+      ],
+      "Fig. 1.": [
+        2
+      ],
+      "Fig. 2.": [
+        3
+      ],
+      "subgroup": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "Fig. 3.": [
+        5
+      ],
+      "resolution": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "Table 1.": [
+        6
+      ],
+      "code": [
+        7
+      ],
+      "inputs": [
+        7
+      ],
+      "efficiency": [
+        7,
+        8
+      ],
+      "Fig. 4.": [
+        7
+      ],
+      "gap": [
+        9
+      ],
+      "Fig. 5.": [
+        9
+      ],
+      "Fig. 6.": [
+        10
+      ],
+      "Fig. 7.": [
+        10
+      ],
+      "Fig. 8.": [
+        11
+      ],
+      "Fig. 9.": [
+        12
+      ]
+    },
+    "url": "https://arxiv.org/abs/2602.04965",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Establishing a relationship between the cosmological 21 cm power spectrum and interferometric closure phases"
+  },
+  "https://arxiv.org/abs/2602.00817": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 0,
+      "behavior": 2,
+      "comparison": 2,
+      "coverage": 2
+    },
+    "groups": {
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "behavior": [
+        "inputs",
+        "subgroup"
+      ],
+      "comparison": [
+        "baseline",
+        "check"
+      ],
+      "models": [
+        "CNN",
+        "DNN"
+      ],
+      "metrics": [
+        "error"
+      ]
+    },
+    "locations": {
+      "shift": [
+        "abstract",
+        1,
+        2,
+        5
+      ],
+      "inputs": [
+        "abstract",
+        1,
+        2,
+        5
+      ],
+      "baseline": [
+        "abstract",
+        1,
+        2,
+        4
+      ],
+      "check": [
+        "abstract",
+        1,
+        2,
+        7
+      ],
+      "gap": [
+        1,
+        8,
+        9
+      ],
+      "assumption": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "DNN": [
+        2
+      ],
+      "Fig. 1:": [
+        3
+      ],
+      "Fig. 3:": [
+        4
+      ],
+      "Fig. 2:": [
+        4
+      ],
+      "Fig. 3.": [
+        4
+      ],
+      "Fig. 4:": [
+        4
+      ],
+      "error": [
+        5
+      ],
+      "Fig. 5:": [
+        5
+      ],
+      "subgroup": [
+        7,
+        8
+      ],
+      "Fig. 8:": [
+        7
+      ],
+      "Fig. 6:": [
+        7
+      ],
+      "Fig. 7:": [
+        7
+      ],
+      "Fig. 9:": [
+        8
+      ],
+      "CNN": [
+        9
+      ]
+    },
+    "url": "https://arxiv.org/abs/2602.00817",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Calibration-Free Induced Magnetic Field Indoor and Outdoor Positioning via Data-Driven Modeling"
+  },
+  "https://arxiv.org/abs/2601.19431": {
+    "scope": "pdf",
+    "axes": {
+      "question": 2,
+      "access": 0,
+      "behavior": 0,
+      "comparison": 3,
+      "coverage": 2
+    },
+    "groups": {
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "question": [
+        "assumption",
+        "shift"
+      ],
+      "models": [
+        "CNN",
+        "DNN",
+        "GNN",
+        "Transformer"
+      ],
+      "metrics": [
+        "efficiency",
+        "error",
+        "rejection",
+        "resolution"
+      ],
+      "comparison": [
+        "baseline",
+        "check",
+        "generator"
+      ]
+    },
+    "locations": {
+      "CMS": [
+        "title",
+        "abstract",
+        1,
+        2
+      ],
+      "shift": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "Transformer": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "error": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "assumption": [
+        2
+      ],
+      "baseline": [
+        2,
+        5
+      ],
+      "efficiency": [
+        2,
+        3,
+        7
+      ],
+      "resolution": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "GNN": [
+        4
+      ],
+      "DNN": [
+        4,
+        9,
+        10
+      ],
+      "rejection": [
+        4
+      ],
+      "generator": [
+        5,
+        10,
+        11
+      ],
+      "ATLAS": [
+        5,
+        11
+      ],
+      "check": [
+        9,
+        10
+      ],
+      "CNN": [
+        9
+      ]
+    },
+    "url": "https://arxiv.org/abs/2601.19431",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Physics Objects in CMS Run 3"
+  },
+  "https://arxiv.org/abs/2601.17554": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 3,
+      "behavior": 3,
+      "comparison": 3,
+      "coverage": 2
+    },
+    "groups": {
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "comparison": [
+        "baseline",
+        "check",
+        "generator"
+      ],
+      "metrics": [
+        "efficiency",
+        "error",
+        "resolution"
+      ],
+      "models": [
+        "DNN",
+        "GNN",
+        "Transformer"
+      ],
+      "behavior": [
+        "ablation",
+        "inputs",
+        "subgroup"
+      ],
+      "access": [
+        "code",
+        "data",
+        "weights"
+      ],
+      "datasets": [
+        "Zenodo"
+      ]
+    },
+    "locations": {
+      "CMS": [
+        "title",
+        "abstract",
+        1,
+        3
+      ],
+      "assumption": [
+        "abstract",
+        1,
+        9,
+        12
+      ],
+      "baseline": [
+        "abstract",
+        1,
+        3,
+        8
+      ],
+      "resolution": [
+        "abstract",
+        1,
+        3,
+        7
+      ],
+      "shift": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "GNN": [
+        3,
+        5,
+        13,
+        26
+      ],
+      "Transformer": [
+        3,
+        4,
+        5,
+        11
+      ],
+      "efficiency": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "ATLAS": [
+        3,
+        25
+      ],
+      "inputs": [
+        5,
+        11,
+        12,
+        13
+      ],
+      "ablation": [
+        5,
+        10
+      ],
+      "subgroup": [
+        6,
+        7,
+        10,
+        15
+      ],
+      "generator": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "check": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "Table 1.": [
+        7
+      ],
+      "Table 1:": [
+        8
+      ],
+      "gap": [
+        9,
+        11,
+        15
+      ],
+      "Fig. 1.": [
+        9
+      ],
+      "Figure 1:": [
+        10
+      ],
+      "error": [
+        11,
+        12,
+        17,
+        18
+      ],
+      "Figure 2:": [
+        14
+      ],
+      "weights": [
+        15
+      ],
+      "Figure 3:": [
+        15
+      ],
+      "Fig. 4.": [
+        15
+      ],
+      "Figure 4:": [
+        16
+      ],
+      "Figure 5:": [
+        17
+      ],
+      "Figure 6:": [
+        18
+      ],
+      "Figure 7:": [
+        18
+      ],
+      "Figure 8:": [
+        19
+      ],
+      "Fig. 9.": [
+        20
+      ],
+      "Figure 9:": [
+        20
+      ],
+      "Figure 10:": [
+        22
+      ],
+      "DNN": [
+        28,
+        31
+      ],
+      "data": [
+        31
+      ],
+      "code": [
+        31
+      ],
+      "Zenodo": [
+        31
+      ]
+    },
+    "url": "https://arxiv.org/abs/2601.17554",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Full event interpretation with machine-learning-based particle-flow reconstruction in the CMS detector"
+  },
+  "https://arxiv.org/abs/2601.10858": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 1,
+      "behavior": 1,
+      "comparison": 1,
+      "coverage": 2
+    },
+    "groups": {
+      "metrics": [
+        "efficiency",
+        "error",
+        "resolution"
+      ],
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "comparison": [
+        "baseline"
+      ],
+      "access": [
+        "code"
+      ],
+      "behavior": [
+        "ablation"
+      ],
+      "models": [
+        "Transformer"
+      ]
+    },
+    "locations": {
+      "resolution": [
+        "title",
+        1,
+        4,
+        6
+      ],
+      "assumption": [
+        2,
+        3,
+        5,
+        9
+      ],
+      "shift": [
+        2,
+        3
+      ],
+      "efficiency": [
+        2,
+        5,
+        7,
+        9
+      ],
+      "FIG. 1.": [
+        4
+      ],
+      "Figure 2a.": [
+        4
+      ],
+      "FIG. 2.": [
+        6
+      ],
+      "Figure 5.": [
+        6
+      ],
+      "FIG. 3.": [
+        7
+      ],
+      "Figure 3b.": [
+        7
+      ],
+      "FIG. 4.": [
+        8
+      ],
+      "baseline": [
+        9
+      ],
+      "error": [
+        9
+      ],
+      "FIG. 5.": [
+        9
+      ],
+      "Figure 1.": [
+        9
+      ],
+      "code": [
+        10
+      ],
+      "ablation": [
+        10
+      ],
+      "Transformer": [
+        10
+      ],
+      "gap": [
+        11
+      ]
+    },
+    "url": "https://arxiv.org/abs/2601.10858",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "High-resolution measurement of sea ice mechanical characteristics using Distributed Acoustic Sensing"
+  },
+  "https://arxiv.org/abs/2601.00950": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 1,
+      "behavior": 3,
+      "comparison": 2,
+      "coverage": 2
+    },
+    "groups": {
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "metrics": [
+        "efficiency",
+        "error",
+        "rejection",
+        "resolution"
+      ],
+      "comparison": [
+        "baseline",
+        "check"
+      ],
+      "behavior": [
+        "ablation",
+        "inputs",
+        "subgroup"
+      ],
+      "models": [
+        "BDT",
+        "DNN",
+        "Transformer"
+      ],
+      "experiments": [
+        "ATLAS"
+      ],
+      "access": [
+        "code"
+      ]
+    },
+    "locations": {
+      "shift": [
+        "abstract",
+        1,
+        3,
+        4
+      ],
+      "error": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "efficiency": [
+        1,
+        3,
+        4,
+        11
+      ],
+      "assumption": [
+        4,
+        7,
+        8,
+        9
+      ],
+      "baseline": [
+        5,
+        6,
+        17,
+        19
+      ],
+      "inputs": [
+        6,
+        11,
+        22,
+        23
+      ],
+      "Transformer": [
+        7,
+        38
+      ],
+      "Figure 1:": [
+        8
+      ],
+      "Fig. 1.": [
+        8
+      ],
+      "gap": [
+        9,
+        27
+      ],
+      "Figure 2:": [
+        9
+      ],
+      "subgroup": [
+        13,
+        17,
+        18,
+        31
+      ],
+      "Fig. 3.": [
+        14
+      ],
+      "Figure 3:": [
+        14
+      ],
+      "Figure 4:": [
+        15
+      ],
+      "Fig. 4.": [
+        16
+      ],
+      "Figure 5:": [
+        16
+      ],
+      "ablation": [
+        17,
+        24
+      ],
+      "resolution": [
+        17
+      ],
+      "Fig. 5.": [
+        17
+      ],
+      "Fig. 6.": [
+        17
+      ],
+      "Fig. 7.": [
+        17
+      ],
+      "Figure 6:": [
+        18
+      ],
+      "Figure 7:": [
+        18
+      ],
+      "check": [
+        19
+      ],
+      "Table 1:": [
+        19
+      ],
+      "Figure 8:": [
+        19
+      ],
+      "Figure 9:": [
+        20
+      ],
+      "Fig. 8.": [
+        20
+      ],
+      "Fig. 9.": [
+        20
+      ],
+      "Fig. 10.": [
+        24
+      ],
+      "Figure 10:": [
+        25
+      ],
+      "Fig. 11.": [
+        25
+      ],
+      "Figure 11:": [
+        26
+      ],
+      "Fig. 12.": [
+        26
+      ],
+      "Figure 12:": [
+        27
+      ],
+      "Table 2:": [
+        28
+      ],
+      "Table 3:": [
+        30
+      ],
+      "Figure 13:": [
+        30
+      ],
+      "Figure 14:": [
+        31
+      ],
+      "Figure 15:": [
+        31
+      ],
+      "Figure 16:": [
+        32
+      ],
+      "Figure 17:": [
+        33
+      ],
+      "Fig. 17.": [
+        33
+      ],
+      "Figure 18:": [
+        34
+      ],
+      "Fig. 18.": [
+        34
+      ],
+      "Figure 19:": [
+        35
+      ],
+      "ATLAS": [
+        36,
+        39
+      ],
+      "BDT": [
+        37
+      ],
+      "DNN": [
+        37,
+        39
+      ],
+      "rejection": [
+        37
+      ],
+      "code": [
+        40
+      ]
+    },
+    "url": "https://arxiv.org/abs/2601.00950",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "How to Trust Learned Loop Amplitudes"
+  },
+  "https://arxiv.org/abs/2601.00610": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 0,
+      "behavior": 2,
+      "comparison": 2,
+      "coverage": 2
+    },
+    "groups": {
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "comparison": [
+        "baseline",
+        "check"
+      ],
+      "models": [
+        "DNN"
+      ],
+      "metrics": [
+        "efficiency",
+        "error",
+        "resolution"
+      ],
+      "behavior": [
+        "ablation",
+        "inputs"
+      ]
+    },
+    "locations": {
+      "assumption": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "shift": [
+        "abstract",
+        1,
+        2,
+        4
+      ],
+      "baseline": [
+        "abstract",
+        1,
+        10,
+        11
+      ],
+      "DNN": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "error": [
+        "abstract",
+        1,
+        2,
+        4
+      ],
+      "efficiency": [
+        1,
+        5,
+        13,
+        14
+      ],
+      "gap": [
+        2,
+        11
+      ],
+      "check": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "Fig. 2.": [
+        4
+      ],
+      "Fig. 1.": [
+        4
+      ],
+      "inputs": [
+        5,
+        9
+      ],
+      "Fig. 3.": [
+        6
+      ],
+      "Table 1.": [
+        7
+      ],
+      "Fig. 4.": [
+        7
+      ],
+      "resolution": [
+        8
+      ],
+      "Table 4.": [
+        9
+      ],
+      "Fig. 5.": [
+        9
+      ],
+      "Table 6.": [
+        9
+      ],
+      "ablation": [
+        10,
+        11,
+        12
+      ],
+      "Fig. 6.": [
+        10
+      ],
+      "Table 3.": [
+        11
+      ],
+      "Fig. 8.": [
+        12
+      ],
+      "Fig. 7.": [
+        12
+      ]
+    },
+    "url": "https://arxiv.org/abs/2601.00610",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Vision-based Goal-Reaching Control for Mobile Robots Using a Hierarchical Learning Framework"
+  },
+  "https://arxiv.org/abs/2512.20892": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 2,
+      "behavior": 2,
+      "comparison": 1,
+      "coverage": 2
+    },
+    "groups": {
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "access": [
+        "code",
+        "weights"
+      ],
+      "behavior": [
+        "ablation",
+        "inputs"
+      ],
+      "metrics": [
+        "efficiency"
+      ],
+      "experiments": [
+        "CMS"
+      ],
+      "comparison": [
+        "baseline"
+      ],
+      "models": [
+        "Transformer"
+      ]
+    },
+    "locations": {
+      "gap": [
+        "abstract",
+        1,
+        3,
+        4
+      ],
+      "code": [
+        "abstract",
+        1
+      ],
+      "weights": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "inputs": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "efficiency": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "CMS": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "shift": [
+        1,
+        5,
+        9
+      ],
+      "Fig. 1.": [
+        1
+      ],
+      "assumption": [
+        2,
+        3,
+        8
+      ],
+      "baseline": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "Fig. 2.": [
+        2
+      ],
+      "ablation": [
+        3,
+        7,
+        9
+      ],
+      "Transformer": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "Fig. 3.": [
+        4
+      ],
+      "Fig. 4.": [
+        5
+      ],
+      "Fig. 5.": [
+        9
+      ],
+      "Fig. 6.": [
+        10
+      ]
+    },
+    "url": "https://arxiv.org/abs/2512.20892",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Beyond Weight Adaptation: Feature-Space Domain Injection for Cross-Modal Ship Re-Identification"
+  },
+  "https://arxiv.org/abs/2512.15618": {
+    "scope": "pdf",
+    "axes": {
+      "question": 3,
+      "access": 1,
+      "behavior": 1,
+      "comparison": 2,
+      "coverage": 2
+    },
+    "groups": {
+      "question": [
+        "assumption",
+        "gap",
+        "shift"
+      ],
+      "metrics": [
+        "rejection",
+        "resolution"
+      ],
+      "access": [
+        "weights"
+      ],
+      "behavior": [
+        "inputs"
+      ],
+      "comparison": [
+        "baseline",
+        "check"
+      ],
+      "models": [
+        "Transformer"
+      ]
+    },
+    "locations": {
+      "shift": [
+        "abstract",
+        1,
+        2
+      ],
+      "resolution": [
+        "abstract",
+        1,
+        2,
+        3
+      ],
+      "gap": [
+        2
+      ],
+      "assumption": [
+        2,
+        5
+      ],
+      "weights": [
+        2
+      ],
+      "inputs": [
+        2,
+        4,
+        8
+      ],
+      "baseline": [
+        2,
+        6
+      ],
+      "Transformer": [
+        2,
+        8
+      ],
+      "rejection": [
+        2
+      ],
+      "Fig. 1.": [
+        4
+      ],
+      "Fig. 2.": [
+        4
+      ],
+      "Fig. 3.": [
+        4
+      ],
+      "Fig. 4.": [
+        5
+      ],
+      "Fig. 6.": [
+        6
+      ],
+      "Fig. 5.": [
+        6
+      ],
+      "Fig. 2b.": [
+        6
+      ],
+      "Fig. 7.": [
+        6
+      ],
+      "Fig. 8.": [
+        7
+      ],
+      "Fig. 9.": [
+        7
+      ],
+      "Fig. 9b.": [
+        7
+      ],
+      "check": [
+        8
+      ]
+    },
+    "url": "https://arxiv.org/abs/2512.15618",
+    "topics": [
+      "reconstruction"
+    ],
+    "title": "Persistent feature reconstruction of resident space objects (RSOs) within inverse synthetic aperture radar (ISAR) images"
   }
 }
