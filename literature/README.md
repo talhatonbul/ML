@@ -2,7 +2,9 @@
 
 [GitHub Actions üzerinden başlat](https://github.com/talhatonbul/ML/actions/workflows/lhc-pool.yml) → **Run workflow** → **main** → değerleri seç → **Run workflow**.
 
-Günlük tarama kapalıdır. Kod değişiklikleri yalnızca çevrimdışı testleri çalıştırır. Araştırma ajanı ayrı zamanlanır. Bu yazılım ChatGPT çağırmaz.
+GitHub Actions dakikası 02, 12, 22, 32, 42 ve 52 olan zamanlarda karma tarama için kontrol yapar. Başlangıçlar gecikebilir. İş akışı dosyası main üzerinde değiştiğinde de kontrol yapılır. Otomatik tarama için scan-request.txt içindeki UTC zaman damgasının 75 dakikadan yeni olması gerekir. Saatlik araştırma ajanı isteği yeniler. STOP, geçersiz tarih veya süresi dolan istek otomatik toplamayı engeller. Zamanlanmış testler yine çalışabilir. Elle başlatma bu koşuldan bağımsızdır.
+
+Otomatik tur en fazla 50 yayın veya 10 dakika tarar. Test, kurulum ve kaydetme süresi eklenir. Aynı anda tek çalışma yürür. Yazılım ChatGPT çağırmaz. Ajan birden fazla turu incelerken son örneklemin yanında birikimli pool.json ve evidence.json dosyalarını kullanır.
 
 | Girdi | Varsayılan | Anlamı |
 |---|---|---|
