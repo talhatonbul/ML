@@ -19,7 +19,7 @@ on:
         default: mixed
   push:
     branches: [main]
-    paths: ['literature/*.py', '.github/workflows/lhc-pool.yml']
+    paths: ['literature/scan-request.txt']
 permissions:
   contents: read
 concurrency:
@@ -39,7 +39,7 @@ jobs:
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
           python3 literature/smoke.py
   collect:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.repository == 'talhatonbul/ML'
     needs: test
     runs-on: ubuntu-latest
     permissions:
@@ -52,9 +52,9 @@ jobs:
       - run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
       - name: Scan with limits
         env:
-          LIMIT: ${{ inputs.limit }}
-          MINUTES: ${{ inputs.minutes }}
-          MODE: ${{ inputs.mode }}
+          LIMIT: ${{ inputs.limit || 50 }}
+          MINUTES: ${{ inputs.minutes || 10 }}
+          MODE: ${{ inputs.mode || 'mixed' }}
         run: python3 literature/collect.py --limit "$LIMIT" --minutes "$MINUTES" --mode "$MODE"
       - name: Save public metadata only
         run: |
