@@ -893,6 +893,19 @@
     ]
   },
   {
+    "title": "Identification of tau leptons using a convolutional neural network with domain adaptation",
+    "url": "https://arxiv.org/abs/2511.05468",
+    "arxiv": "2511.05468",
+    "doi": "10.1088/1748-0221/20/12/p12032",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
     "title": "Neural Fake Factor Estimation Using Data-Based Inference",
     "url": "https://arxiv.org/abs/2511.06972",
     "arxiv": "2511.06972",
@@ -902,6 +915,62 @@
     ],
     "signals": [
       "data"
+    ]
+  },
+  {
+    "title": "Bayesian model comparison and validation with Gaussian Process Regression for interferometric 21-cm signal recovery",
+    "url": "https://arxiv.org/abs/2511.10499",
+    "arxiv": "2511.10499",
+    "doi": "10.1093/mnras/stag878",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "WetExplorer: Automating Wetland Greenhouse-Gas Surveys with an Autonomous Mobile Robot",
+    "url": "https://arxiv.org/abs/2511.10864",
+    "arxiv": "2511.10864",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Enhancing Road Safety Through Multi-Camera Image Segmentation with Post-Encroachment Time Analysis",
+    "url": "https://arxiv.org/abs/2511.12018",
+    "arxiv": "2511.12018",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Search for higgsinos in compressed mass spectra using low-momentum tracks in $pp$ collisions at $\\sqrt{s}=13$ TeV with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2511.20042",
+    "arxiv": "2511.20042",
+    "doi": "10.1007/jhep06(2026)094",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Wavelet-Guided Water-Level Estimation for ISAC",
+    "url": "https://arxiv.org/abs/2511.20936",
+    "arxiv": "2511.20936",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
     ]
   },
   {
@@ -926,6 +995,54 @@
     ],
     "signals": [
       "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Recent advancements in the tau reconstruction and identification techniques in CMS",
+    "url": "https://arxiv.org/abs/2512.07387",
+    "arxiv": "2512.07387",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Deep Sets and event-level maximum-likelihood estimation for fast pile-up jet rejection at the ATLAS High Level Trigger",
+    "url": "https://arxiv.org/abs/2512.10819",
+    "arxiv": "2512.10819",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Look everywhere effects in anomaly detection",
+    "url": "https://arxiv.org/abs/2512.13787",
+    "arxiv": "2512.13787",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "A wide-field, multi-line survey of CO in the Magellanic Clouds at parsec-scale resolution: characterising the molecular gas content with a 50-m single-dish submillimeter telescope",
+    "url": "https://arxiv.org/abs/2512.13911",
+    "arxiv": "2512.13911",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
       "control"
     ]
   },
@@ -1503,6 +1620,43 @@
     ]
   },
   {
+    "title": "Improving the CMS High Level Trigger tracking at the HL-LHC with novel and evolved heterogeneous algorithms",
+    "url": "https://arxiv.org/abs/2609.26376",
+    "arxiv": "2609.26376",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Enhanced track reconstruction at the HL-LHC",
+    "url": "https://arxiv.org/abs/2609.28043",
+    "arxiv": "2609.28043",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Integer Quantization of Graph Neural Networks for Real-Time FPGA Track Finding",
+    "url": "https://arxiv.org/abs/2609.28144",
+    "arxiv": "2609.28144",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
     "title": "Point-cloud generative models for fast calorimeter simulation across particles and geometries",
     "url": "https://arxiv.org/abs/2609.30403",
     "arxiv": "2609.30403",
@@ -1513,6 +1667,18 @@
     "signals": [
       "comparison",
       "control"
+    ]
+  },
+  {
+    "title": "Model-independent searches and anomaly detection at the CMS experiment",
+    "url": "https://arxiv.org/abs/2609.31739",
+    "arxiv": "2609.31739",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "comparison"
     ]
   },
   {
@@ -1528,6 +1694,16 @@
     ]
   },
   {
+    "title": "Full-event anomaly detection for new physics searches at the Electron-Ion Collider",
+    "url": "https://arxiv.org/abs/2610.00308",
+    "arxiv": "2610.00308",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": []
+  },
+  {
     "title": "Boosted top tagging via lepton-in-jet topology for vector-like quark searches in FCC-hh",
     "url": "https://arxiv.org/abs/2610.05104",
     "arxiv": "2610.05104",
@@ -1537,6 +1713,18 @@
     ],
     "signals": [
       "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "FPGA-based muon shower identification and graph neural network tracking algorithms for HL-LHC triggers",
+    "url": "https://arxiv.org/abs/2610.06379",
+    "arxiv": "2610.06379",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
       "control"
     ]
   },
@@ -1613,6 +1801,18 @@
     ],
     "signals": [
       "control",
+      "data"
+    ]
+  },
+  {
+    "title": "SCRAMJet: An Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger",
+    "url": "https://arxiv.org/abs/2611.00086",
+    "arxiv": "2611.00086",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
       "data"
     ]
   },
@@ -1718,6 +1918,18 @@
     "doi": "",
     "topics": [
       "reconstruction"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "FGPA-based advanced muon trigger algorithms for long-lived particle detection at the High-Luminosity LHC",
+    "url": "https://arxiv.org/abs/2611.30394",
+    "arxiv": "2611.30394",
+    "doi": "",
+    "topics": [
+      "trigger"
     ],
     "signals": [
       "control"
@@ -1896,6 +2108,18 @@
     "signals": []
   },
   {
+    "title": "Nanosecond unsupervised anomaly detection for real-time data selection in the CMS experiment at the CERN LHC",
+    "url": "https://arxiv.org/abs/2612.22273",
+    "arxiv": "2612.22273",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
     "title": "Prospects for Observing Rare $t\\bar{t}W^{+}W^{-}$ Production at the LHC",
     "url": "https://arxiv.org/abs/2612.25468",
     "arxiv": "2612.25468",
@@ -1906,6 +2130,18 @@
     "signals": [
       "comparison",
       "control"
+    ]
+  },
+  {
+    "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+    "url": "https://arxiv.org/abs/2612.29065",
+    "arxiv": "2612.29065",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "comparison"
     ]
   },
   {
