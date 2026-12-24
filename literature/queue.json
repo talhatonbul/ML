@@ -1,27 +1,178 @@
 {
   "stop": "available records exhausted",
-  "processed": 34,
-  "pdf_count": 18,
-  "pool_size": 189,
+  "processed": 58,
+  "pdf_count": 49,
+  "pool_size": 247,
   "queue": [
     {
       "lane": "audit",
-      "url": "https://doi.org/10.1063/1.1405263",
-      "title": "Momentum Reconstruction and Triggering in the TALAS Detector",
+      "url": "https://arxiv.org/abs/2012.06351",
+      "title": "New jet tagging techniques at CMS",
       "topics": [
-        "trigger"
+        "jets"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "CMS"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "comparison": [
+          "baseline",
+          "check"
+        ],
+        "metrics": [
+          "efficiency",
+          "error"
+        ],
+        "behavior": [
+          "subgroup"
+        ]
+      }
+    },
+    {
+      "lane": "audit",
+      "url": "https://doi.org/10.1016/j.nuclphysa.2004.10.006",
+      "title": "Photon production from a thermalized quark gluon plasma: quantum kinetics and nonperturbative aspects",
+      "topics": [
+        "jets"
       ],
       "scope": "abstract",
       "axes": {
-        "question": 0,
+        "question": 1,
         "access": 0,
         "behavior": 0,
         "comparison": 0,
         "coverage": 1
       },
       "groups": {
+        "question": [
+          "shift"
+        ],
         "metrics": [
-          "efficiency"
+          "error"
+        ]
+      }
+    },
+    {
+      "lane": "audit",
+      "url": "https://arxiv.org/abs/2606.07707",
+      "title": "Decoding Naturalistic Emotion Dynamics from the Brain: An LLM-Enhanced Regression Framework",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "abstract",
+      "axes": {
+        "question": 0,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "behavior": [
+          "inputs"
+        ],
+        "experiments": [
+          "ALICE"
+        ]
+      }
+    },
+    {
+      "lane": "audit",
+      "url": "https://arxiv.org/abs/2604.07738",
+      "title": "Optimizing Treatment Allocation to Maximize the Health of a Population",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "comparison": [
+          "baseline"
+        ],
+        "experiments": [
+          "CMS"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "behavior": [
+          "subgroup"
+        ],
+        "metrics": [
+          "efficiency",
+          "error"
+        ],
+        "models": [
+          "DNN"
+        ]
+      }
+    },
+    {
+      "lane": "incomplete",
+      "url": "https://arxiv.org/abs/2608.03798",
+      "title": "From phase transformation to amorphization: damage accumulation in Yb-implanted $β-Ga_2O_3$",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "abstract",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "shift"
+        ]
+      }
+    },
+    {
+      "lane": "incomplete",
+      "url": "https://arxiv.org/abs/2603.07170",
+      "title": "Class Visualizations and Activation Atlases for Enhancing Interpretability in Deep Learning-Based Computational Pathology",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "abstract",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "behavior": [
+          "inputs"
+        ],
+        "models": [
+          "Transformer"
         ],
         "experiments": [
           "ATLAS"
@@ -29,11 +180,11 @@
       }
     },
     {
-      "lane": "audit",
-      "url": "https://arxiv.org/abs/2501.08818",
-      "title": "Fingerprinting New Physics with Effective Field Theories",
+      "lane": "incomplete",
+      "url": "https://arxiv.org/abs/1702.01329",
+      "title": "Parton Radiation and Fragmentation from LHC to FCC-ee",
       "topics": [
-        "higgs"
+        "jets"
       ],
       "scope": "abstract",
       "axes": {
@@ -43,52 +194,14 @@
         "comparison": 0,
         "coverage": 1
       },
-      "groups": {
-        "metrics": [
-          "efficiency"
-        ]
-      }
-    },
-    {
-      "lane": "incomplete",
-      "url": "https://arxiv.org/abs/2607.07476",
-      "title": "First Demonstration of a Hybrid Cherenkov and Scintillation Detector in a Proof-of-Principle Axion Search at a Beam Dump",
-      "topics": [
-        "higgs"
-      ],
-      "scope": "title",
-      "axes": {
-        "question": 0,
-        "access": 0,
-        "behavior": 0,
-        "comparison": 0,
-        "coverage": 0
-      },
-      "groups": {}
-    },
-    {
-      "lane": "incomplete",
-      "url": "https://arxiv.org/abs/2310.17741",
-      "title": "Probing Light Fermiophobic Higgs Boson via diphoton jets at the HL-LHC",
-      "topics": [
-        "higgs"
-      ],
-      "scope": "title",
-      "axes": {
-        "question": 0,
-        "access": 0,
-        "behavior": 0,
-        "comparison": 0,
-        "coverage": 0
-      },
       "groups": {}
     },
     {
       "lane": "specialist",
-      "url": "https://arxiv.org/abs/2611.30394",
-      "title": "FGPA-based advanced muon trigger algorithms for long-lived particle detection at the High-Luminosity LHC",
+      "url": "https://arxiv.org/abs/2605.05004",
+      "title": "First Detection of Extensive Air Showers Using a Small-Aperture Fluorescence Telescope",
       "topics": [
-        "trigger"
+        "reconstruction"
       ],
       "scope": "pdf",
       "axes": {
@@ -104,348 +217,61 @@
           "gap",
           "shift"
         ],
+        "metrics": [
+          "efficiency",
+          "rejection",
+          "resolution"
+        ],
         "comparison": [
           "baseline",
           "check"
         ],
-        "models": [
-          "DNN",
-          "GNN"
-        ],
-        "metrics": [
-          "efficiency"
-        ],
-        "experiments": [
-          "CMS"
-        ],
         "behavior": [
-          "inputs"
+          "subgroup"
+        ],
+        "models": [
+          "CNN"
         ]
       }
     },
     {
       "lane": "specialist",
-      "url": "https://arxiv.org/abs/2611.00086",
-      "title": "SCRAMJet: An Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger",
+      "url": "https://arxiv.org/abs/2606.18749",
+      "title": "Toward Training-Free Zero-Shot Anomaly Detection in 3D Medical Images: A Batch-Based Approach Using 2D Foundation Models",
       "topics": [
         "trigger"
       ],
       "scope": "pdf",
       "axes": {
-        "question": 0,
+        "question": 3,
         "access": 3,
-        "behavior": 2,
-        "comparison": 2,
-        "coverage": 2
-      },
-      "groups": {
-        "models": [
-          "GNN",
-          "Transformer"
-        ],
-        "datasets": [
-          "JetClass",
-          "Zenodo"
-        ],
-        "access": [
-          "code",
-          "data",
-          "weights"
-        ],
-        "behavior": [
-          "ablation",
-          "inputs"
-        ],
-        "comparison": [
-          "baseline",
-          "check"
-        ],
-        "metrics": [
-          "AUC",
-          "efficiency"
-        ],
-        "experiments": [
-          "CMS"
-        ]
-      }
-    },
-    {
-      "lane": "specialist",
-      "url": "https://arxiv.org/abs/2609.31739",
-      "title": "Model-independent searches and anomaly detection at the CMS experiment",
-      "topics": [
-        "trigger"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 2,
-        "access": 0,
         "behavior": 3,
         "comparison": 2,
         "coverage": 2
       },
       "groups": {
-        "question": [
-          "assumption",
-          "shift"
-        ],
-        "experiments": [
-          "CMS"
-        ],
-        "behavior": [
-          "ablation",
-          "inputs",
-          "subgroup"
-        ],
         "models": [
           "AE",
           "CNN",
-          "DNN"
-        ],
-        "metrics": [
-          "efficiency",
-          "rejection"
-        ],
-        "comparison": [
-          "baseline",
-          "check"
-        ]
-      }
-    },
-    {
-      "lane": "priority",
-      "url": "https://arxiv.org/abs/2512.13787",
-      "title": "Look everywhere effects in anomaly detection",
-      "topics": [
-        "reconstruction"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 2,
-        "access": 2,
-        "behavior": 3,
-        "comparison": 3,
-        "coverage": 2
-      },
-      "groups": {
-        "comparison": [
-          "baseline",
-          "check",
-          "generator"
-        ],
-        "question": [
-          "assumption",
-          "shift"
-        ],
-        "models": [
-          "BDT",
-          "GBR"
-        ],
-        "metrics": [
-          "efficiency",
-          "error"
-        ],
-        "behavior": [
-          "ablation",
-          "inputs",
-          "subgroup"
-        ],
-        "access": [
-          "code",
-          "data"
-        ],
-        "datasets": [
-          "Zenodo"
-        ],
-        "experiments": [
-          "ATLAS",
-          "CMS"
-        ]
-      }
-    },
-    {
-      "lane": "priority",
-      "url": "https://arxiv.org/abs/2511.10499",
-      "title": "Bayesian model comparison and validation with Gaussian Process Regression for interferometric 21-cm signal recovery",
-      "topics": [
-        "reconstruction"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 3,
-        "access": 2,
-        "behavior": 3,
-        "comparison": 2,
-        "coverage": 2
-      },
-      "groups": {
-        "comparison": [
-          "baseline",
-          "check"
-        ],
-        "question": [
-          "assumption",
-          "gap",
-          "shift"
-        ],
-        "metrics": [
-          "efficiency",
-          "error",
-          "resolution"
-        ],
-        "models": [
-          "AE"
-        ],
-        "access": [
-          "code",
-          "data"
-        ],
-        "behavior": [
-          "ablation",
-          "inputs",
-          "subgroup"
-        ],
-        "datasets": [
-          "Zenodo"
-        ]
-      }
-    },
-    {
-      "lane": "priority",
-      "url": "https://arxiv.org/abs/2612.22273",
-      "title": "Nanosecond unsupervised anomaly detection for real-time data selection in the CMS experiment at the CERN LHC",
-      "topics": [
-        "trigger"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 3,
-        "access": 2,
-        "behavior": 2,
-        "comparison": 3,
-        "coverage": 2
-      },
-      "groups": {
-        "experiments": [
-          "ATLAS",
-          "CMS"
-        ],
-        "question": [
-          "assumption",
-          "gap",
-          "shift"
-        ],
-        "comparison": [
-          "baseline",
-          "check",
-          "generator"
-        ],
-        "behavior": [
-          "inputs",
-          "subgroup"
-        ],
-        "metrics": [
-          "AUC",
-          "efficiency",
-          "error",
-          "resolution"
-        ],
-        "models": [
-          "AE",
-          "BDT",
-          "CNN",
-          "DNN"
-        ],
-        "access": [
-          "code",
-          "data"
-        ],
-        "datasets": [
-          "Open Data"
-        ]
-      }
-    },
-    {
-      "lane": "priority",
-      "url": "https://arxiv.org/abs/2610.00308",
-      "title": "Full-event anomaly detection for new physics searches at the Electron-Ion Collider",
-      "topics": [
-        "trigger"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 2,
-        "access": 2,
-        "behavior": 3,
-        "comparison": 3,
-        "coverage": 2
-      },
-      "groups": {
-        "access": [
-          "data",
-          "weights"
-        ],
-        "models": [
-          "AE",
-          "BDT",
-          "GBR",
+          "DNN",
           "Transformer"
         ],
-        "question": [
-          "assumption",
-          "shift"
-        ],
-        "behavior": [
-          "ablation",
-          "inputs",
-          "subgroup"
-        ],
-        "comparison": [
-          "baseline",
-          "check",
-          "generator"
-        ],
-        "experiments": [
-          "ATLAS",
-          "CMS"
-        ],
         "metrics": [
-          "AUC",
           "efficiency",
-          "error",
-          "rejection"
-        ],
-        "datasets": [
-          "Zenodo"
-        ]
-      }
-    },
-    {
-      "lane": "priority",
-      "url": "https://arxiv.org/abs/2612.29065",
-      "title": "Stability of deep test-time-training memories: divergence and silent collapse",
-      "topics": [
-        "trigger"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 3,
-        "access": 2,
-        "behavior": 3,
-        "comparison": 2,
-        "coverage": 2
-      },
-      "groups": {
-        "question": [
-          "assumption",
-          "gap",
-          "shift"
+          "resolution"
         ],
         "experiments": [
           "ATLAS"
         ],
-        "models": [
-          "Transformer"
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
         ],
         "behavior": [
           "ablation",
@@ -455,45 +281,328 @@
         "comparison": [
           "baseline",
           "check"
-        ],
-        "access": [
-          "code",
-          "weights"
-        ],
-        "metrics": [
-          "efficiency"
         ]
       }
     },
     {
-      "lane": "priority",
-      "url": "https://arxiv.org/abs/2511.05468",
-      "title": "Identification of tau leptons using a convolutional neural network with domain adaptation",
+      "lane": "specialist",
+      "url": "https://arxiv.org/abs/2605.29876",
+      "title": "Exploring the High-Redshift 21-cm Signal via Self-Consistent Simulations using Artificial Neural Network Emulation",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 3,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "comparison": [
+          "baseline"
+        ],
+        "metrics": [
+          "efficiency",
+          "error",
+          "resolution"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "models": [
+          "Transformer"
+        ]
+      }
+    },
+    {
+      "lane": "specialist",
+      "url": "https://arxiv.org/abs/1709.08497",
+      "title": "Machine and deep learning techniques in heavy-ion collisions with ALICE",
+      "topics": [
+        "jets"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 1,
+        "access": 1,
+        "behavior": 1,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ALICE",
+          "CMS"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "models": [
+          "BDT",
+          "CNN",
+          "GBR"
+        ],
+        "behavior": [
+          "inputs"
+        ],
+        "metrics": [
+          "efficiency",
+          "error",
+          "rejection",
+          "resolution"
+        ],
+        "question": [
+          "shift"
+        ],
+        "access": [
+          "code"
+        ]
+      }
+    },
+    {
+      "lane": "specialist",
+      "url": "https://arxiv.org/abs/2606.21584",
+      "title": "When EER Hides Deployment Failure: Auditing Threshold Transfer and Unlabeled Score Calibration for Speech Deepfake Detectors",
       "topics": [
         "reconstruction"
       ],
       "scope": "pdf",
       "axes": {
         "question": 3,
-        "access": 0,
-        "behavior": 3,
-        "comparison": 3,
+        "access": 1,
+        "behavior": 1,
+        "comparison": 1,
         "coverage": 2
       },
       "groups": {
-        "models": [
-          "CNN",
-          "DNN"
+        "experiments": [
+          "CMS"
         ],
         "question": [
           "assumption",
           "gap",
           "shift"
         ],
+        "comparison": [
+          "baseline"
+        ],
+        "models": [
+          "Transformer"
+        ],
+        "metrics": [
+          "efficiency",
+          "rejection"
+        ],
+        "access": [
+          "weights"
+        ],
+        "behavior": [
+          "inputs"
+        ]
+      }
+    },
+    {
+      "lane": "specialist",
+      "url": "https://arxiv.org/abs/1904.08986",
+      "title": "FPGA-accelerated machine learning inference as a service for particle physics computing",
+      "topics": [
+        "jets"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 3,
+        "behavior": 2,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "models": [
+          "CNN",
+          "DNN"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "behavior": [
+          "inputs",
+          "subgroup"
+        ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "rejection"
+        ],
+        "datasets": [
+          "TrackML"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2606.14857",
+      "title": "Chopping and distilling variational autoencoders for real-time anomaly detection in high energy physics",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 3,
+        "behavior": 3,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "AE",
+          "BDT",
+          "CNN",
+          "DNN",
+          "GBR"
+        ],
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
         "behavior": [
           "ablation",
           "inputs",
           "subgroup"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "error",
+          "rejection"
+        ],
+        "datasets": [
+          "Zenodo"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/1912.12238",
+      "title": "A deep neural network to search for new long-lived particles decaying to jets",
+      "topics": [
+        "jets"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 2,
+        "behavior": 3,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "BDT",
+          "CNN",
+          "DNN"
+        ],
+        "metrics": [
+          "efficiency",
+          "error",
+          "rejection",
+          "resolution"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "access": [
+          "code",
+          "data"
+        ],
+        "datasets": [
+          "Zenodo"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2604.09809",
+      "title": "Particle transformers for identifying Lorentz-boosted Higgs bosons decaying to a pair of W bosons",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 2,
+        "behavior": 3,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "BDT",
+          "CNN",
+          "DNN",
+          "GBR",
+          "GNN",
+          "Transformer"
         ],
         "metrics": [
           "efficiency",
@@ -505,141 +614,75 @@
           "ATLAS",
           "CMS"
         ],
+        "access": [
+          "code",
+          "data"
+        ],
         "comparison": [
           "baseline",
           "check",
           "generator"
+        ],
+        "datasets": [
+          "Open Data"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
         ]
       }
     },
     {
       "lane": "priority",
-      "url": "https://arxiv.org/abs/2609.28144",
-      "title": "Integer Quantization of Graph Neural Networks for Real-Time FPGA Track Finding",
+      "url": "https://arxiv.org/abs/2008.10519",
+      "title": "Jet Flavour Classification Using DeepJet",
       "topics": [
-        "trigger"
+        "jets"
       ],
       "scope": "pdf",
       "axes": {
-        "question": 2,
-        "access": 3,
-        "behavior": 1,
-        "comparison": 2,
+        "question": 3,
+        "access": 2,
+        "behavior": 3,
+        "comparison": 3,
         "coverage": 2
       },
       "groups": {
-        "models": [
-          "DNN",
-          "GNN"
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
         ],
         "question": [
           "assumption",
-          "shift"
-        ],
-        "comparison": [
-          "baseline",
-          "check"
-        ],
-        "experiments": [
-          "CMS"
-        ],
-        "behavior": [
-          "inputs"
-        ],
-        "access": [
-          "code",
-          "data",
-          "weights"
-        ],
-        "metrics": [
-          "efficiency",
-          "error"
-        ],
-        "datasets": [
-          "Zenodo"
-        ]
-      }
-    },
-    {
-      "lane": "diversity",
-      "url": "https://arxiv.org/abs/2512.07387",
-      "title": "Recent advancements in the tau reconstruction and identification techniques in CMS",
-      "topics": [
-        "reconstruction"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 1,
-        "access": 0,
-        "behavior": 1,
-        "comparison": 1,
-        "coverage": 2
-      },
-      "groups": {
-        "experiments": [
-          "CMS"
-        ],
-        "models": [
-          "CNN",
-          "DNN",
-          "GNN",
-          "Transformer"
-        ],
-        "metrics": [
-          "efficiency",
-          "rejection"
-        ],
-        "question": [
-          "shift"
-        ],
-        "behavior": [
-          "subgroup"
-        ],
-        "comparison": [
-          "check"
-        ]
-      }
-    },
-    {
-      "lane": "diversity",
-      "url": "https://arxiv.org/abs/2609.28043",
-      "title": "Enhanced track reconstruction at the HL-LHC",
-      "topics": [
-        "trigger"
-      ],
-      "scope": "pdf",
-      "axes": {
-        "question": 2,
-        "access": 1,
-        "behavior": 1,
-        "comparison": 2,
-        "coverage": 2
-      },
-      "groups": {
-        "question": [
           "gap",
           "shift"
         ],
         "comparison": [
           "baseline",
-          "check"
+          "check",
+          "generator"
+        ],
+        "models": [
+          "CNN",
+          "DNN"
         ],
         "metrics": [
           "efficiency",
-          "resolution"
+          "error"
         ],
         "experiments": [
           "ATLAS",
           "CMS"
         ],
-        "behavior": [
-          "subgroup"
-        ],
-        "models": [
-          "GNN",
-          "Transformer"
-        ],
         "access": [
+          "code",
           "data"
         ],
         "datasets": [
@@ -648,35 +691,603 @@
       }
     },
     {
-      "lane": "diversity",
-      "url": "https://arxiv.org/abs/2412.04370",
-      "title": "Precision calibration of calorimeter signals in the ATLAS experiment using an uncertainty-aware neural network",
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2207.12411",
+      "title": "Systematic Quark/Gluon Identification with Ratios of Likelihoods",
       "topics": [
-        "higgs"
+        "jets"
       ],
-      "scope": "abstract",
+      "scope": "pdf",
       "axes": {
-        "question": 1,
-        "access": 0,
-        "behavior": 0,
-        "comparison": 1,
-        "coverage": 1
+        "question": 3,
+        "access": 2,
+        "behavior": 2,
+        "comparison": 3,
+        "coverage": 2
       },
       "groups": {
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "behavior": [
+          "inputs",
+          "subgroup"
+        ],
+        "models": [
+          "DNN",
+          "Transformer"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
         "metrics": [
-          "error"
+          "AUC",
+          "efficiency",
+          "rejection"
+        ],
+        "access": [
+          "code",
+          "data"
+        ],
+        "datasets": [
+          "Open Data"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2605.08302",
+      "title": "SGC-RML: A reliable and interpretable longitudinal assessment for PD in real-world DNS",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 2,
+        "behavior": 3,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "error",
+          "rejection",
+          "resolution"
         ],
         "experiments": [
           "ATLAS"
         ],
+        "comparison": [
+          "baseline",
+          "check"
+        ],
+        "models": [
+          "CNN",
+          "DNN",
+          "Transformer"
+        ],
+        "access": [
+          "data",
+          "weights"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2604.25604",
+      "title": "Search for electroweakinos in compressed-spectrum scenarios with low-momentum isolated tracks in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 1,
+        "behavior": 3,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
         "question": [
+          "assumption",
+          "gap",
           "shift"
         ],
         "comparison": [
-          "baseline"
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "metrics": [
+          "efficiency",
+          "error",
+          "rejection",
+          "resolution"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
         ],
         "models": [
           "DNN"
+        ],
+        "access": [
+          "data"
+        ],
+        "datasets": [
+          "HepData"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2603.08428",
+      "title": "End-to-end optimisation of HEP triggers",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 2,
+        "behavior": 2,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "behavior": [
+          "inputs",
+          "subgroup"
+        ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "resolution"
+        ],
+        "access": [
+          "data",
+          "weights"
+        ],
+        "datasets": [
+          "HepData",
+          "Open Data"
+        ],
+        "models": [
+          "AE",
+          "CNN",
+          "DNN",
+          "GNN"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2208.08372",
+      "title": "Evidence for intrinsic charm quarks in the proton",
+      "topics": [
+        "jets"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 2,
+        "access": 2,
+        "behavior": 3,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "metrics": [
+          "efficiency",
+          "error",
+          "resolution"
+        ],
+        "comparison": [
+          "baseline",
+          "generator"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "access": [
+          "code",
+          "data"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2603.08315",
+      "title": "Search for long-lived charginos and $τ$-sleptons using final states with a disappearing track in $pp$ collisions at $\\sqrt{s} = 13$ TeV with the ATLAS detector",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 0,
+        "behavior": 3,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS"
+        ],
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "metrics": [
+          "efficiency",
+          "error",
+          "rejection",
+          "resolution"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "models": [
+          "BDT",
+          "GBR"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2406.19076",
+      "title": "Refinable modeling for unbinned SMEFT analyses",
+      "topics": [
+        "higgs"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 1,
+        "behavior": 3,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "metrics": [
+          "efficiency",
+          "error"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "comparison": [
+          "check",
+          "generator"
+        ],
+        "models": [
+          "BDT"
+        ],
+        "access": [
+          "data"
+        ],
+        "datasets": [
+          "Open Data"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ]
+      }
+    },
+    {
+      "lane": "priority",
+      "url": "https://arxiv.org/abs/2609.22269",
+      "title": "Real-Time SiPM Pulse Deconvolution for a High-granularity Dual-readout Calorimeter with Neutral Networks",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 1,
+        "behavior": 3,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "comparison": [
+          "baseline",
+          "generator"
+        ],
+        "models": [
+          "CNN",
+          "DNN"
+        ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "resolution"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "experiments": [
+          "CMS"
+        ],
+        "access": [
+          "code"
+        ]
+      }
+    },
+    {
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2405.18834",
+      "title": "Exploring Exotic Decays of the Higgs Boson to Multi-Photons at the LHC via Multimodal Learning Approaches",
+      "topics": [
+        "higgs"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 3,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "comparison": [
+          "baseline",
+          "generator"
+        ],
+        "models": [
+          "CNN",
+          "GNN",
+          "Transformer"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "error",
+          "resolution"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ]
+      }
+    },
+    {
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2604.11648",
+      "title": "Filtering hits for speeding up online track reconstruction at hadron colliders",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 0,
+        "behavior": 2,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "models": [
+          "AE",
+          "CNN",
+          "GNN"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "comparison": [
+          "baseline",
+          "check"
+        ],
+        "metrics": [
+          "efficiency",
+          "rejection",
+          "resolution"
+        ],
+        "behavior": [
+          "inputs",
+          "subgroup"
+        ]
+      }
+    },
+    {
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2609.15295",
+      "title": "Knowledge Distillation of a Normalising Flow for Real-Time Anomaly Detection at LHC Level-1 Trigger",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 1,
+        "behavior": 2,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "comparison": [
+          "baseline",
+          "check"
+        ],
+        "metrics": [
+          "AUC",
+          "error",
+          "rejection",
+          "resolution"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "behavior": [
+          "inputs",
+          "subgroup"
+        ],
+        "models": [
+          "AE",
+          "CNN",
+          "DNN"
+        ],
+        "access": [
+          "data"
+        ],
+        "datasets": [
+          "Open Data",
+          "Zenodo"
+        ]
+      }
+    },
+    {
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2603.08667",
+      "title": "Characterization and upgrade of a quantum graph neural network for charged particle tracking",
+      "topics": [
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "axes": {
+        "question": 3,
+        "access": 2,
+        "behavior": 1,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "CNN",
+          "DNN",
+          "GNN",
+          "Transformer"
+        ],
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "behavior": [
+          "inputs"
+        ],
+        "metrics": [
+          "efficiency",
+          "error"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "datasets": [
+          "TrackML",
+          "Zenodo"
+        ],
+        "comparison": [
+          "check",
+          "generator"
+        ],
+        "access": [
+          "data",
+          "weights"
         ]
       }
     }

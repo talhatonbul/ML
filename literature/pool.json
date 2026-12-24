@@ -12,6 +12,16 @@
     ]
   },
   {
+    "title": "Hot and dense matter: from RHIC to LHC: Theoretical overview",
+    "url": "https://arxiv.org/abs/0902.2749",
+    "arxiv": "0902.2749",
+    "doi": "10.1016/j.nuclphysa.2009.05.026",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
     "title": "Radiolysis of ammonia-containing ices by energetic, heavy and highly charged ions inside dense astrophysical environments",
     "url": "https://arxiv.org/abs/0910.3595",
     "arxiv": "0910.3595",
@@ -119,6 +129,29 @@
     ]
   },
   {
+    "title": "Playing Tag with ANN: Boosted Top Identification with Pattern Recognition",
+    "url": "https://arxiv.org/abs/1501.05968",
+    "arxiv": "1501.05968",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "A New Phase of Matter: Quark-Gluon Plasma Beyond the Hagedorn Critical Temperature",
+    "url": "https://arxiv.org/abs/1501.06077",
+    "arxiv": "1501.06077",
+    "doi": "10.1007/978-3-319-17545-4_14",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
     "title": "$Herschel$ SPIRE-FTS observations of RCW 120",
     "url": "https://arxiv.org/abs/1504.06485",
     "arxiv": "1504.06485",
@@ -141,6 +174,16 @@
     ]
   },
   {
+    "title": "Parton Radiation and Fragmentation from LHC to FCC-ee",
+    "url": "https://arxiv.org/abs/1702.01329",
+    "arxiv": "1702.01329",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
     "title": "Accelerating Science with Generative Adversarial Networks: An Application to 3D Particle Showers in Multi-Layer Calorimeters",
     "url": "https://arxiv.org/abs/1705.02355",
     "arxiv": "1705.02355",
@@ -149,6 +192,61 @@
       "simulation"
     ],
     "signals": []
+  },
+  {
+    "title": "Inclusive Flavour Tagging Algorithm",
+    "url": "https://arxiv.org/abs/1705.08707",
+    "arxiv": "1705.08707",
+    "doi": "10.1088/1742-6596/762/1/012045",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Machine and deep learning techniques in heavy-ion collisions with ALICE",
+    "url": "https://arxiv.org/abs/1709.08497",
+    "arxiv": "1709.08497",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "FPGA-accelerated machine learning inference as a service for particle physics computing",
+    "url": "https://arxiv.org/abs/1904.08986",
+    "arxiv": "1904.08986",
+    "doi": "10.1007/s41781-019-0027-2",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Interpretability Study on Deep Learning for Jet Physics at the Large Hadron Collider",
+    "url": "https://arxiv.org/abs/1911.01872",
+    "arxiv": "1911.01872",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "A deep neural network to search for new long-lived particles decaying to jets",
+    "url": "https://arxiv.org/abs/1912.12238",
+    "arxiv": "1912.12238",
+    "doi": "10.1088/2632-2153/ab9023",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
   },
   {
     "title": "Identification of heavy, energetic, hadronically decaying particles using machine-learning techniques",
@@ -161,12 +259,86 @@
     "signals": []
   },
   {
+    "title": "Jet Flavour Classification Using DeepJet",
+    "url": "https://arxiv.org/abs/2008.10519",
+    "arxiv": "2008.10519",
+    "doi": "10.1088/1748-0221/15/12/p12012",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "New jet tagging techniques at CMS",
+    "url": "https://arxiv.org/abs/2012.06351",
+    "arxiv": "2012.06351",
+    "doi": "",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Higgs and top physics reconstruction challenges and opportunities at FCC-ee",
+    "url": "https://arxiv.org/abs/2107.05003",
+    "arxiv": "2107.05003",
+    "doi": "10.1140/epjp/s13360-021-02223-z",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
     "title": "A Cautionary Tale of Decorrelating Theory Uncertainties",
     "url": "https://arxiv.org/abs/2109.08159",
     "arxiv": "2109.08159",
     "doi": "",
     "topics": [
       "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Meta-learning and data augmentation for mass-generalised jet taggers",
+    "url": "https://arxiv.org/abs/2111.06047",
+    "arxiv": "2111.06047",
+    "doi": "10.1103/physrevd.105.094030",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Exploring the Universality of Hadronic Jet Classification",
+    "url": "https://arxiv.org/abs/2204.03812",
+    "arxiv": "2204.03812",
+    "doi": "10.1140/epjc/s10052-022-11084-4",
+    "topics": [
+      "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Systematic Quark/Gluon Identification with Ratios of Likelihoods",
+    "url": "https://arxiv.org/abs/2207.12411",
+    "arxiv": "2207.12411",
+    "doi": "10.1007/jhep12(2022)021",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Evidence for intrinsic charm quarks in the proton",
+    "url": "https://arxiv.org/abs/2208.08372",
+    "arxiv": "2208.08372",
+    "doi": "10.1038/s41586-022-04998-2",
+    "topics": [
+      "jets"
     ],
     "signals": []
   },
@@ -511,6 +683,29 @@
       "higgs"
     ],
     "signals": []
+  },
+  {
+    "title": "Exploring Exotic Decays of the Higgs Boson to Multi-Photons at the LHC via Multimodal Learning Approaches",
+    "url": "https://arxiv.org/abs/2405.18834",
+    "arxiv": "2405.18834",
+    "doi": "",
+    "topics": [
+      "higgs"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Refinable modeling for unbinned SMEFT analyses",
+    "url": "https://arxiv.org/abs/2406.19076",
+    "arxiv": "2406.19076",
+    "doi": "10.1088/2632-2153/ad9fd1",
+    "topics": [
+      "higgs"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
   },
   {
     "title": "Measurement of off-shell Higgs boson production in the $H^*\\rightarrow ZZ\\rightarrow 4\\ell$ decay channel using a neural simulation-based inference technique in 13 TeV $pp$ collisions with the ATLAS detector",
@@ -1246,6 +1441,50 @@
     ]
   },
   {
+    "title": "Class Visualizations and Activation Atlases for Enhancing Interpretability in Deep Learning-Based Computational Pathology",
+    "url": "https://arxiv.org/abs/2603.07170",
+    "arxiv": "2603.07170",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Search for long-lived charginos and $τ$-sleptons using final states with a disappearing track in $pp$ collisions at $\\sqrt{s} = 13$ TeV with the ATLAS detector",
+    "url": "https://arxiv.org/abs/2603.08315",
+    "arxiv": "2603.08315",
+    "doi": "10.1007/jhep07(2026)152",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "End-to-end optimisation of HEP triggers",
+    "url": "https://arxiv.org/abs/2603.08428",
+    "arxiv": "2603.08428",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Characterization and upgrade of a quantum graph neural network for charged particle tracking",
+    "url": "https://arxiv.org/abs/2603.08667",
+    "arxiv": "2603.08667",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
     "title": "B-jet Tagging Using a Hybrid Edge Convolution and Transformer Architecture",
     "url": "https://arxiv.org/abs/2603.21326",
     "arxiv": "2603.21326",
@@ -1269,6 +1508,19 @@
     "signals": []
   },
   {
+    "title": "Vision Transformers and Graph Neural Networks for Charged Particle Tracking in the ATLAS Muon Spectrometer",
+    "url": "https://arxiv.org/abs/2603.25793",
+    "arxiv": "2603.25793",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
     "title": "PQuantML: A Tool for End-to-End Hardware-aware Model Compression",
     "url": "https://arxiv.org/abs/2603.26595",
     "arxiv": "2603.26595",
@@ -1281,6 +1533,53 @@
     ]
   },
   {
+    "title": "Meta-Adaptive Beam Search Planning for Transformer-Based Reinforcement Learning Control of UAVs with Overhead Manipulators under Flight Disturbances",
+    "url": "https://arxiv.org/abs/2603.26612",
+    "arxiv": "2603.26612",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Optimizing Treatment Allocation to Maximize the Health of a Population",
+    "url": "https://arxiv.org/abs/2604.07738",
+    "arxiv": "2604.07738",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Particle transformers for identifying Lorentz-boosted Higgs bosons decaying to a pair of W bosons",
+    "url": "https://arxiv.org/abs/2604.09809",
+    "arxiv": "2604.09809",
+    "doi": "10.1007/jhep10(2026)167",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Filtering hits for speeding up online track reconstruction at hadron colliders",
+    "url": "https://arxiv.org/abs/2604.11648",
+    "arxiv": "2604.11648",
+    "doi": "10.1088/2632-2153/ae9352",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
     "title": "An AI-based Detector Simulation and Reconstruction Model for the ALEPH Experiment at LEP",
     "url": "https://arxiv.org/abs/2604.11834",
     "arxiv": "2604.11834",
@@ -1289,6 +1588,54 @@
       "simulation"
     ],
     "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Search for electroweakinos in compressed-spectrum scenarios with low-momentum isolated tracks in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+    "url": "https://arxiv.org/abs/2604.25604",
+    "arxiv": "2604.25604",
+    "doi": "10.1103/g4ym-rzkt",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Foreground Mitigation and Power Spectrum Analysis for Tianlai Full-Sky 21 cm Survey Observation",
+    "url": "https://arxiv.org/abs/2604.27465",
+    "arxiv": "2604.27465",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "First Detection of Extensive Air Showers Using a Small-Aperture Fluorescence Telescope",
+    "url": "https://arxiv.org/abs/2605.05004",
+    "arxiv": "2605.05004",
+    "doi": "10.33232/001c.166484",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Hardware-Free Polarization Stabilization for Measurement-Device-Independent Quantum Key Distribution via Correlated Twirling",
+    "url": "https://arxiv.org/abs/2605.07229",
+    "arxiv": "2605.07229",
+    "doi": "10.1140/epjqt/s40507-026-00589-6",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
       "control"
     ]
   },
@@ -1308,12 +1655,88 @@
     ]
   },
   {
+    "title": "Uncertainty Quantification for Cardiac Shape Reconstruction with Deep Signed Distance Functions via MCMC methods",
+    "url": "https://arxiv.org/abs/2605.07987",
+    "arxiv": "2605.07987",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "SGC-RML: A reliable and interpretable longitudinal assessment for PD in real-world DNS",
+    "url": "https://arxiv.org/abs/2605.08302",
+    "arxiv": "2605.08302",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Application of Machine Learning to 21 cm Cosmology",
+    "url": "https://arxiv.org/abs/2605.10105",
+    "arxiv": "2605.10105",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Mitigating residual foregrounds and systematic errors in SKA1-Low AA* EoR observations via Bayesian Gaussian Process Regression",
+    "url": "https://arxiv.org/abs/2605.10928",
+    "arxiv": "2605.10928",
+    "doi": "10.1088/1475-7516/2026/11/026",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
     "title": "DNN predictions for pp reference $p_\\mathrm{T}$ spectra at unmeasured $\\sqrt{s}$",
     "url": "https://arxiv.org/abs/2605.12490",
     "arxiv": "2605.12490",
     "doi": "",
     "topics": [
       "jets"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Double Metric Learning for Building Directed Graphs with Chain Connections for the ATLAS ITk Detector",
+    "url": "https://arxiv.org/abs/2605.14131",
+    "arxiv": "2605.14131",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Global Automation Atlas",
+    "url": "https://arxiv.org/abs/2605.17086",
+    "arxiv": "2605.17086",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Multi-species breath biomarker profiling with an ultra-broadband (2.9-11.5 μm) spectroscopic platform",
+    "url": "https://arxiv.org/abs/2605.20139",
+    "arxiv": "2605.20139",
+    "doi": "",
+    "topics": [
+      "reconstruction"
     ],
     "signals": []
   },
@@ -1354,6 +1777,18 @@
     "signals": []
   },
   {
+    "title": "Exploring the High-Redshift 21-cm Signal via Self-Consistent Simulations using Artificial Neural Network Emulation",
+    "url": "https://arxiv.org/abs/2605.29876",
+    "arxiv": "2605.29876",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
     "title": "Machine Learning Enhanced Detection of Higgs Chain Decays in Vector Boson Fusion",
     "url": "https://arxiv.org/abs/2606.00695",
     "arxiv": "2606.00695",
@@ -1376,6 +1811,40 @@
     "signals": [
       "comparison",
       "control"
+    ]
+  },
+  {
+    "title": "Observing the integrated and spatially resolved Sun with ultra-high spectral resolution",
+    "url": "https://arxiv.org/abs/2606.05811",
+    "arxiv": "2606.05811",
+    "doi": "10.1117/12.2560156",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "Decoding Naturalistic Emotion Dynamics from the Brain: An LLM-Enhanced Regression Framework",
+    "url": "https://arxiv.org/abs/2606.07707",
+    "arxiv": "2606.07707",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
+    "title": "Conformal calibration and look-elsewhere effect in anomaly detection for new-physics searches",
+    "url": "https://arxiv.org/abs/2606.13780",
+    "arxiv": "2606.13780",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison"
     ]
   },
   {
@@ -1402,6 +1871,16 @@
     ]
   },
   {
+    "title": "Chopping and distilling variational autoencoders for real-time anomaly detection in high energy physics",
+    "url": "https://arxiv.org/abs/2606.14857",
+    "arxiv": "2606.14857",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": []
+  },
+  {
     "title": "Reconfigurable Computing Challenge: Transformer for Jet Tagging on Versal AI Engines",
     "url": "https://arxiv.org/abs/2606.17500",
     "arxiv": "2606.17500",
@@ -1412,6 +1891,61 @@
     "signals": [
       "data"
     ]
+  },
+  {
+    "title": "Toward Training-Free Zero-Shot Anomaly Detection in 3D Medical Images: A Batch-Based Approach Using 2D Foundation Models",
+    "url": "https://arxiv.org/abs/2606.18749",
+    "arxiv": "2606.18749",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": []
+  },
+  {
+    "title": "HEPTv2: End-to-End Efficient Point Transformer for Charged Particle Reconstruction",
+    "url": "https://arxiv.org/abs/2606.20437",
+    "arxiv": "2606.20437",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "When EER Hides Deployment Failure: Auditing Threshold Transfer and Unlabeled Score Calibration for Speech Deepfake Detectors",
+    "url": "https://arxiv.org/abs/2606.21584",
+    "arxiv": "2606.21584",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
+  },
+  {
+    "title": "On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks",
+    "url": "https://arxiv.org/abs/2606.28996",
+    "arxiv": "2606.28996",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": [
+      "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Foreground Characterization and Mitigation in the Observations of the CD/EoR with the SKA",
+    "url": "https://arxiv.org/abs/2607.01048",
+    "arxiv": "2607.01048",
+    "doi": "",
+    "topics": [
+      "reconstruction"
+    ],
+    "signals": []
   },
   {
     "title": "Relativistic Hydrodynamics and Vorticity Dynamics in High-Energy Heavy-Ion Collisions: A Collective Flow Perspective",
@@ -1478,6 +2012,18 @@
     ]
   },
   {
+    "title": "Decorrelation of neural networks from particle lifetimes in the LHCb topological $b$ trigger",
+    "url": "https://arxiv.org/abs/2607.22281",
+    "arxiv": "2607.22281",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
     "title": "Probing the limits on anomalous quartic gauge couplings via $ZZγ$ production in the $\\ell\\ellννγ$ channel at FCC-hh",
     "url": "https://arxiv.org/abs/2607.25935",
     "arxiv": "2607.25935",
@@ -1512,6 +2058,18 @@
     "signals": []
   },
   {
+    "title": "From phase transformation to amorphization: damage accumulation in Yb-implanted $β-Ga_2O_3$",
+    "url": "https://arxiv.org/abs/2608.03798",
+    "arxiv": "2608.03798",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "comparison"
+    ]
+  },
+  {
     "title": "High energy probes of Higgs self-coupling via $W$ boson fusion at future lepton colliders",
     "url": "https://arxiv.org/abs/2608.05096",
     "arxiv": "2608.05096",
@@ -1520,6 +2078,18 @@
       "higgs"
     ],
     "signals": []
+  },
+  {
+    "title": "Parcel2Progression: An Anatomy-aware Longitudinal Framework for Alzheimer's Disease Diagnosis",
+    "url": "https://arxiv.org/abs/2608.08753",
+    "arxiv": "2608.08753",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control"
+    ]
   },
   {
     "title": "Performance of heavy-flavour jet identification in the CMS high-level trigger in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
@@ -1546,6 +2116,19 @@
     ]
   },
   {
+    "title": "Classical and Hybrid Quantum Machine Learning for Trigger-Like Event Selection on CMS Open Data: An Eight-Qubit, PCA-Constrained Benchmark",
+    "url": "https://arxiv.org/abs/2608.26224",
+    "arxiv": "2608.26224",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control",
+      "data"
+    ]
+  },
+  {
     "title": "Efficient binned profile likelihood minimization for precision measurements with RABBIT",
     "url": "https://arxiv.org/abs/2608.26376",
     "arxiv": "2608.26376",
@@ -1555,6 +2138,18 @@
     ],
     "signals": [
       "comparison",
+      "control"
+    ]
+  },
+  {
+    "title": "Real-time lepton identification at LHCb in Run 3 using Lipschitz neural networks",
+    "url": "https://arxiv.org/abs/2609.07903",
+    "arxiv": "2609.07903",
+    "doi": "10.1088/1748-0221/21/11/p11037",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
       "control"
     ]
   },
@@ -1608,6 +2203,18 @@
     ]
   },
   {
+    "title": "Knowledge Distillation of a Normalising Flow for Real-Time Anomaly Detection at LHC Level-1 Trigger",
+    "url": "https://arxiv.org/abs/2609.15295",
+    "arxiv": "2609.15295",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
     "title": "Calibration of electromagnetic shower features in the CMS calorimeter with machine-learning techniques",
     "url": "https://arxiv.org/abs/2609.15377",
     "arxiv": "2609.15377",
@@ -1618,6 +2225,28 @@
     "signals": [
       "comparison"
     ]
+  },
+  {
+    "title": "Real-Time SiPM Pulse Deconvolution for a High-granularity Dual-readout Calorimeter with Neutral Networks",
+    "url": "https://arxiv.org/abs/2609.22269",
+    "arxiv": "2609.22269",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
+    "title": "Charged-particle topology reconstruction with an in-liquid SiPM array",
+    "url": "https://arxiv.org/abs/2609.25532",
+    "arxiv": "2609.25532",
+    "doi": "",
+    "topics": [
+      "trigger"
+    ],
+    "signals": []
   },
   {
     "title": "Improving the CMS High Level Trigger tracking at the HL-LHC with novel and evolved heterogeneous algorithms",
@@ -2158,6 +2787,18 @@
     ]
   },
   {
+    "title": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning",
+    "url": "https://arxiv.org/abs/2612.37994",
+    "arxiv": "2612.37994",
+    "doi": "10.1016/j.proci.2026.106063",
+    "topics": [
+      "trigger"
+    ],
+    "signals": [
+      "control"
+    ]
+  },
+  {
     "title": "Searching for L-Violating Supersymmetry at the LHC",
     "url": "https://doi.org/10.1007/s100520100863",
     "arxiv": "",
@@ -2176,6 +2817,18 @@
       "trigger"
     ],
     "signals": []
+  },
+  {
+    "title": "Photon production from a thermalized quark gluon plasma: quantum kinetics and nonperturbative aspects",
+    "url": "https://doi.org/10.1016/j.nuclphysa.2004.10.006",
+    "arxiv": "",
+    "doi": "10.1016/j.nuclphysa.2004.10.006",
+    "topics": [
+      "jets"
+    ],
+    "signals": [
+      "comparison"
+    ]
   },
   {
     "title": "Are protons still dominant at the knee of the cosmic-ray energy spectrum?",
