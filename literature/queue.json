@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-25T17:14:12Z",
-  "seed": 1798218536128924657,
-  "stop": "paper limit",
-  "processed": 50,
-  "new_added": 23,
-  "duplicates_merged": 34,
-  "irrelevant_filtered": 10,
-  "pdf_count": 41,
-  "fulltext_count": 44,
-  "pool_size": 245,
+  "generated_at": "2026-12-25T17:38:09Z",
+  "seed": 1798219810745206432,
+  "stop": "available records exhausted",
+  "processed": 141,
+  "new_added": 115,
+  "duplicates_merged": 116,
+  "irrelevant_filtered": 11,
+  "pdf_count": 101,
+  "fulltext_count": 103,
+  "pool_size": 385,
   "sources_queried": {
     "inspire": {
-      "queries": 6,
-      "fetched": 95,
-      "errors": 1
+      "queries": 8,
+      "fetched": 200,
+      "errors": 0
     },
     "arxiv": {
       "queries": 3,
-      "fetched": 34,
+      "fetched": 40,
       "errors": 0
     },
     "cds": {
-      "queries": 2,
-      "fetched": 20,
+      "queries": 3,
+      "fetched": 40,
       "errors": 0
     },
     "hepdata": {
-      "queries": 2,
+      "queries": 3,
       "fetched": 0,
       "errors": 0
     },
     "cern_opendata": {
-      "queries": 2,
+      "queries": 3,
       "fetched": 2,
       "errors": 0
     },
     "zenodo": {
-      "queries": 2,
-      "fetched": 10,
+      "queries": 3,
+      "fetched": 14,
       "errors": 0
     },
     "github": {
-      "queries": 2,
-      "fetched": 6,
+      "queries": 3,
+      "fetched": 4,
       "errors": 0
     }
   },
@@ -54,16 +54,343 @@
     "low_priority_audit": 15
   },
   "distribution_actual": {
-    "behavior_signals": 9,
-    "resource_access": 6,
-    "diversity": 4,
-    "incomplete_info": 2,
-    "low_priority_audit": 4
+    "behavior_signals": 25,
+    "resource_access": 18,
+    "diversity": 11,
+    "incomplete_info": 7,
+    "low_priority_audit": 10
   },
   "disclaimer": "Mechanical prioritization and 35/25/15/10/15 stratified sampling for agent review order only; not a scientific suitability score. Low-priority records are retained in pool.json.",
   "queue": [
     {
       "rank": 1,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2204.12313",
+      "title": "Reconstruction of decays to merged photons using end-to-end deep learning with domain continuation in the CMS detector",
+      "topics": [
+        "energy_momentum_regression"
+      ],
+      "scope": "html",
+      "fulltext_status": "fulltext_html",
+      "experiments": [
+        "CMS",
+        "ATLAS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 12,
+        "access": 2,
+        "question": 4,
+        "behavior": 7,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties",
+          "unexpected_results"
+        ],
+        "physics_problems": [
+          "calibration",
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "tracking"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "models": [
+          "CNN",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN"
+        ],
+        "datasets": [
+          "Open Data"
+        ],
+        "access": [
+          "code",
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties",
+        "unexpected_results"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 2,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2611.26291",
+      "title": "Who Moved My $Z$ Boson? Revealing Resonance Features Inside a Neural Network",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": [
+        "collision_data"
+      ],
+      "axes": {
+        "behavior_signals": 8,
+        "access": 3,
+        "question": 2,
+        "behavior": 6,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "feature_sensitivity",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "physics_problems": [
+          "jet_tagging",
+          "simulation_and_analysis"
+        ],
+        "datasets": [
+          "CERN Open Data",
+          "Open Data"
+        ],
+        "models": [
+          "Autoencoder",
+          "DNN_MLP",
+          "Generative_Flow_Diffusion",
+          "Transformer"
+        ],
+        "study_regime": [
+          "collision_data"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "feature_sensitivity",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": [
+        "https://opendata.cern.ch/",
+        "https://opendata.cern.ch/record/93919",
+        "https://opendata.cern.ch/record/93929"
+      ],
+      "code_links": [
+        "https://github.com/kurquia/shellsteer"
+      ],
+      "model_weight_links": [
+        "https://huggingface.co/pomidori73/"
+      ],
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 3,
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2611.31311",
+      "title": "Proceedings of \"Machine learning for trigger, reconstruction and generation\" LHCP26, 20/05/2026",
+      "topics": [
+        "jets"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "unknown",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 3,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "AE",
+          "CNN",
+          "DNN",
+          "GBR",
+          "GNN",
+          "Transformer"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "datasets": [
+          "CaloChallenge"
+        ],
+        "metrics": [
+          "efficiency",
+          "rejection",
+          "resolution"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "comparison": [
+          "baseline"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 4,
+      "lane": "incomplete_info",
+      "url": "https://arxiv.org/abs/2607.07476",
+      "title": "First Demonstration of a Hybrid Cherenkov and Scintillation Detector in a Proof-of-Principle Axion Search at a Beam Dump",
+      "topics": [
+        "higgs"
+      ],
+      "scope": "title",
+      "fulltext_status": "unknown",
+      "experiments": "unknown",
+      "study_regime": "unknown",
+      "axes": {
+        "question": 0,
+        "access": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 0
+      },
+      "groups": {},
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 5,
+      "lane": "low_priority_audit",
+      "url": "https://arxiv.org/abs/2607.05322",
+      "title": "Measurement of the $b$-jet identification efficiency in dileptonic $t\\bar{t}$ events using proton-proton collision data at $\\sqrt{s}=13.6$ TeV collected with the ATLAS detector",
+      "topics": [
+        "jets"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "unknown",
+      "experiments": [
+        "ALICE",
+        "ATLAS"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "metrics": [
+          "efficiency",
+          "error",
+          "rejection",
+          "resolution"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS"
+        ],
+        "behavior": [
+          "subgroup"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "models": [
+          "DNN",
+          "Transformer"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 6,
       "lane": "behavior_signals",
       "url": "https://arxiv.org/abs/2505.05532",
       "title": "Design and FPGA Implementation of WOMBAT: A Deep Neural Network Level-1 Trigger System for Jet Substructure Identification and Boosted $H\\rightarrow b\\bar{b}$ Tagging at the CMS Experiment",
@@ -153,10 +480,10 @@
       "dataset_links": "unknown",
       "code_links": "unknown",
       "model_weight_links": "unknown",
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 2,
+      "rank": 7,
       "lane": "resource_access",
       "url": "https://arxiv.org/abs/2503.03103",
       "title": "Fast Jet Tagging with MLP-Mixers on FPGAs",
@@ -241,20 +568,19 @@
         "https://doi.org/10.5281/zenodo.3602260",
         "https://doi.org/10.5281/zenodo.4507794"
       ],
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 3,
+      "rank": 8,
       "lane": "diversity",
-      "url": "https://arxiv.org/abs/2611.31311",
-      "title": "Proceedings of \"Machine learning for trigger, reconstruction and generation\" LHCP26, 20/05/2026",
+      "url": "https://arxiv.org/abs/2308.13611",
+      "title": "LLPNet: Graph Autoencoder for Triggering Light Long-Lived Particles at HL-LHC",
       "topics": [
-        "jets"
+        "higgs"
       ],
       "scope": "pdf",
       "fulltext_status": "unknown",
       "experiments": [
-        "ALICE",
         "ATLAS",
         "CMS",
         "LHCb"
@@ -263,21 +589,28 @@
       "axes": {
         "question": 2,
         "access": 0,
-        "behavior": 3,
-        "comparison": 1,
+        "behavior": 2,
+        "comparison": 3,
         "coverage": 2
       },
       "groups": {
         "models": [
           "AE",
+          "BDT",
           "CNN",
           "DNN",
           "GBR",
           "GNN",
           "Transformer"
         ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "error",
+          "rejection",
+          "resolution"
+        ],
         "experiments": [
-          "ALICE",
           "ATLAS",
           "CMS",
           "LHCb"
@@ -286,21 +619,14 @@
           "assumption",
           "shift"
         ],
-        "datasets": [
-          "CaloChallenge"
-        ],
-        "metrics": [
-          "efficiency",
-          "rejection",
-          "resolution"
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
         ],
         "behavior": [
-          "ablation",
           "inputs",
           "subgroup"
-        ],
-        "comparison": [
-          "baseline"
         ]
       },
       "behavior_signal_categories": [],
@@ -310,7 +636,7 @@
       "updated_in_last_run": false
     },
     {
-      "rank": 4,
+      "rank": 9,
       "lane": "incomplete_info",
       "url": "https://arxiv.org/abs/2310.17741",
       "title": "Probing Light Fermiophobic Higgs Boson via diphoton jets at the HL-LHC",
@@ -336,46 +662,54 @@
       "updated_in_last_run": false
     },
     {
-      "rank": 5,
+      "rank": 10,
       "lane": "low_priority_audit",
-      "url": "https://arxiv.org/abs/2401.07172",
-      "title": "CMS highlights on searches for new physics in final states with jets",
+      "url": "https://arxiv.org/abs/2512.10819",
+      "title": "Deep Sets and event-level maximum-likelihood estimation for fast pile-up jet rejection at the ATLAS High Level Trigger",
       "topics": [
-        "higgs"
+        "reconstruction"
       ],
       "scope": "pdf",
       "fulltext_status": "unknown",
       "experiments": [
-        "CMS",
-        "LHCb"
+        "ATLAS"
       ],
       "study_regime": "unknown",
       "axes": {
         "question": 2,
-        "access": 0,
-        "behavior": 1,
-        "comparison": 1,
+        "access": 1,
+        "behavior": 2,
+        "comparison": 3,
         "coverage": 2
       },
       "groups": {
-        "experiments": [
-          "CMS",
-          "LHCb"
-        ],
         "question": [
           "assumption",
           "shift"
         ],
-        "behavior": [
-          "subgroup"
-        ],
         "metrics": [
+          "efficiency",
           "error",
           "rejection",
           "resolution"
         ],
+        "experiments": [
+          "ATLAS"
+        ],
         "comparison": [
-          "baseline"
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "behavior": [
+          "inputs",
+          "subgroup"
+        ],
+        "access": [
+          "data"
+        ],
+        "datasets": [
+          "Zenodo"
         ]
       },
       "behavior_signal_categories": [],
@@ -385,81 +719,70 @@
       "updated_in_last_run": false
     },
     {
-      "rank": 6,
+      "rank": 11,
       "lane": "behavior_signals",
-      "url": "https://arxiv.org/abs/2506.14578",
-      "title": "Review of Machine Learning for Real-Time Analysis at the Large Hadron Collider experiments ALICE, ATLAS, CMS and LHCb",
+      "url": "https://arxiv.org/abs/2604.18613",
+      "title": "Lund Plane to Bloch (LP2B) Encoding for Object and Polarization Tagging with Quantum Jet Substructure",
       "topics": [
         "trigger"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
       "experiments": [
-        "ALICE",
-        "ATLAS",
-        "CMS",
-        "LHCb"
+        "ATLAS"
       ],
       "study_regime": [
-        "collision_data",
         "lhc_simulation"
       ],
       "axes": {
         "behavior_signals": 11,
-        "access": 2,
-        "question": 4,
-        "behavior": 6,
+        "access": 3,
+        "question": 3,
+        "behavior": 7,
         "comparison": 3,
         "coverage": 2
       },
       "groups": {
-        "experiments": [
-          "ALICE",
-          "ATLAS",
-          "CMS",
-          "LHCb"
-        ],
         "physics_problems": [
-          "anomaly_detection",
           "calibration",
           "event_classification",
           "jet_tagging",
           "particle_identification",
           "reconstruction",
-          "tracking",
           "trigger"
         ],
         "models": [
-          "Autoencoder",
           "BDT",
           "CNN",
           "DNN_MLP",
-          "DeepSets_PointCloud",
           "GNN",
-          "RNN",
+          "Quantum_Hybrid",
           "Transformer"
-        ],
-        "study_regime": [
-          "collision_data",
-          "lhc_simulation"
         ],
         "behavior_signals": [
           "ablation_experiment",
           "author_limitations",
-          "error_analysis",
+          "conditional_variation",
           "feature_sensitivity",
           "generalization_issues",
           "input_perturbation",
           "learned_physics_relations",
           "model_representations",
           "sim_data_discrepancy",
-          "systematic_uncertainties",
-          "unexpected_results"
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "experiments": [
+          "ATLAS"
         ],
         "datasets": [
           "Zenodo"
         ],
         "access": [
+          "code",
           "data",
           "weights"
         ]
@@ -467,23 +790,31 @@
       "behavior_signal_categories": [
         "ablation_experiment",
         "author_limitations",
-        "error_analysis",
+        "conditional_variation",
         "feature_sensitivity",
         "generalization_issues",
         "input_perturbation",
         "learned_physics_relations",
         "model_representations",
         "sim_data_discrepancy",
-        "systematic_uncertainties",
-        "unexpected_results"
+        "subgroup_behavior",
+        "systematic_uncertainties"
       ],
-      "dataset_links": "unknown",
-      "code_links": "unknown",
-      "model_weight_links": "unknown",
+      "dataset_links": [
+        "https://doi.org/10.5281/zenodo.2602515",
+        "https://doi.org/10.5281/zenodo.4443152"
+      ],
+      "code_links": [
+        "http://github.com/jax-ml/jax"
+      ],
+      "model_weight_links": [
+        "https://doi.org/10.5281/zenodo.2602515",
+        "https://doi.org/10.5281/zenodo.4443152"
+      ],
       "updated_in_last_run": true
     },
     {
-      "rank": 7,
+      "rank": 12,
       "lane": "resource_access",
       "url": "https://arxiv.org/abs/2507.08867",
       "title": "Mind the Gap: Navigating Inference with Optimal Transport Maps",
@@ -578,90 +909,76 @@
         "https://zenodo.org/records/18920733",
         "https://zenodo.org/records/6619768"
       ],
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 8,
+      "rank": 13,
       "lane": "diversity",
-      "url": "https://arxiv.org/abs/2607.16144",
-      "title": "Learning Standard Model structure from LHC data with Riemannian flow matching",
+      "url": "https://arxiv.org/abs/0909.3039",
+      "title": "Multivariate Techniques for Identifying Diffractive Interactions at the LHC",
       "topics": [
-        "trigger"
+        "event_classification"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
       "experiments": [
+        "ALICE",
         "ATLAS",
-        "CMS"
+        "CMS",
+        "LHCb",
+        "TOTEM"
       ],
       "study_regime": [
-        "benchmark",
-        "collision_data",
         "lhc_simulation"
       ],
       "axes": {
-        "behavior_signals": 7,
-        "access": 2,
-        "question": 1,
-        "behavior": 6,
+        "behavior_signals": 8,
+        "access": 0,
+        "question": 2,
+        "behavior": 5,
         "comparison": 1,
         "coverage": 2
       },
       "groups": {
-        "experiments": [
-          "ATLAS",
-          "CMS"
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "learned_physics_relations",
+          "model_representations",
+          "systematic_uncertainties"
         ],
         "physics_problems": [
-          "anomaly_detection",
-          "calibration",
-          "jet_tagging",
-          "parameter_estimation",
-          "particle_identification",
-          "reconstruction",
-          "simulation_and_analysis",
-          "tracking"
+          "event_classification",
+          "reconstruction"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb",
+          "TOTEM"
         ],
         "models": [
           "DNN_MLP",
-          "DeepSets_PointCloud",
-          "Generative_Flow_Diffusion",
-          "RNN",
+          "Symbolic_Linear",
           "Transformer"
-        ],
-        "datasets": [
-          "CERN Open Data",
-          "CaloChallenge",
-          "LHC Olympics",
-          "Open Data"
-        ],
-        "behavior_signals": [
-          "ablation_experiment",
-          "author_limitations",
-          "error_analysis",
-          "feature_sensitivity",
-          "input_perturbation",
-          "learned_physics_relations",
-          "model_representations"
-        ],
-        "study_regime": [
-          "benchmark",
-          "collision_data",
-          "lhc_simulation"
-        ],
-        "access": [
-          "data",
-          "weights"
         ]
       },
       "behavior_signal_categories": [
-        "ablation_experiment",
         "author_limitations",
+        "conditional_variation",
         "error_analysis",
         "feature_sensitivity",
-        "input_perturbation",
+        "generalization_issues",
         "learned_physics_relations",
-        "model_representations"
+        "model_representations",
+        "systematic_uncertainties"
       ],
       "dataset_links": "unknown",
       "code_links": "unknown",
@@ -669,64 +986,32 @@
       "updated_in_last_run": true
     },
     {
-      "rank": 9,
+      "rank": 14,
       "lane": "incomplete_info",
-      "url": "https://arxiv.org/abs/2607.07476",
-      "title": "First Demonstration of a Hybrid Cherenkov and Scintillation Detector in a Proof-of-Principle Axion Search at a Beam Dump",
+      "url": "https://doi.org/10.1063/1.1405263",
+      "title": "Momentum Reconstruction and Triggering in the TALAS Detector",
       "topics": [
-        "higgs"
+        "trigger"
       ],
-      "scope": "title",
+      "scope": "abstract",
       "fulltext_status": "unknown",
-      "experiments": "unknown",
+      "experiments": [
+        "ATLAS"
+      ],
       "study_regime": "unknown",
       "axes": {
         "question": 0,
         "access": 0,
         "behavior": 0,
         "comparison": 0,
-        "coverage": 0
-      },
-      "groups": {},
-      "behavior_signal_categories": [],
-      "dataset_links": "unknown",
-      "code_links": "unknown",
-      "model_weight_links": "unknown",
-      "updated_in_last_run": false
-    },
-    {
-      "rank": 10,
-      "lane": "low_priority_audit",
-      "url": "https://arxiv.org/abs/0902.2749",
-      "title": "Hot and dense matter: from RHIC to LHC: Theoretical overview",
-      "topics": [
-        "jets"
-      ],
-      "scope": "pdf",
-      "fulltext_status": "unknown",
-      "experiments": "unknown",
-      "study_regime": "unknown",
-      "axes": {
-        "question": 2,
-        "access": 0,
-        "behavior": 2,
-        "comparison": 1,
-        "coverage": 2
+        "coverage": 1
       },
       "groups": {
-        "comparison": [
-          "baseline"
-        ],
-        "question": [
-          "assumption",
-          "shift"
-        ],
-        "behavior": [
-          "inputs",
-          "subgroup"
-        ],
         "metrics": [
           "efficiency"
+        ],
+        "experiments": [
+          "ATLAS"
         ]
       },
       "behavior_signal_categories": [],
@@ -736,7 +1021,69 @@
       "updated_in_last_run": false
     },
     {
-      "rank": 11,
+      "rank": 15,
+      "lane": "low_priority_audit",
+      "url": "https://doi.org/10.1088/1742-6596/2438/1/012110",
+      "title": "The Open Data Detector Tracking System",
+      "topics": [
+        "tracking"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 2,
+        "access": 1,
+        "question": 0,
+        "behavior": 2,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "datasets": [
+          "Open Data",
+          "Zenodo"
+        ],
+        "physics_problems": [
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking"
+        ],
+        "models": [
+          "Transformer"
+        ],
+        "experiments": [
+          "ATLAS"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "input_perturbation",
+          "subgroup_behavior"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "input_perturbation",
+        "subgroup_behavior"
+      ],
+      "dataset_links": [
+        "https://doi.org/10.5281/zenodo.6445359"
+      ],
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 16,
       "lane": "behavior_signals",
       "url": "https://arxiv.org/abs/2606.14813",
       "title": "JetParticle-JEPA: An Efficient Self-Supervised Representation Learning method for Jet Tagging in High-Energy Physics",
@@ -819,10 +1166,10 @@
       "dataset_links": "unknown",
       "code_links": "unknown",
       "model_weight_links": "unknown",
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 12,
+      "rank": 17,
       "lane": "resource_access",
       "url": "https://arxiv.org/abs/2503.09428",
       "title": "FPGA Implementation of a CNN-based Topological Trigger for HL-LHC",
@@ -904,13 +1251,13 @@
       "model_weight_links": [
         "https://doi.org/10.5281/zenodo.1201549"
       ],
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 13,
+      "rank": 18,
       "lane": "diversity",
-      "url": "https://arxiv.org/abs/2308.13611",
-      "title": "LLPNet: Graph Autoencoder for Triggering Light Long-Lived Particles at HL-LHC",
+      "url": "https://arxiv.org/abs/2612.18268",
+      "title": "Boosting Top-to-charm Higgs decays with Manifold Learning",
       "topics": [
         "higgs"
       ],
@@ -918,26 +1265,26 @@
       "fulltext_status": "unknown",
       "experiments": [
         "ATLAS",
-        "CMS",
-        "LHCb"
+        "CMS"
       ],
       "study_regime": "unknown",
       "axes": {
-        "question": 2,
+        "question": 3,
         "access": 0,
-        "behavior": 2,
+        "behavior": 3,
         "comparison": 3,
         "coverage": 2
       },
       "groups": {
-        "models": [
-          "AE",
-          "BDT",
-          "CNN",
-          "DNN",
-          "GBR",
-          "GNN",
-          "Transformer"
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
         ],
         "metrics": [
           "AUC",
@@ -946,23 +1293,22 @@
           "rejection",
           "resolution"
         ],
+        "models": [
+          "AE",
+          "BDT",
+          "DNN",
+          "GBR",
+          "GNN",
+          "Transformer"
+        ],
         "experiments": [
           "ATLAS",
-          "CMS",
-          "LHCb"
-        ],
-        "question": [
-          "assumption",
-          "shift"
+          "CMS"
         ],
         "comparison": [
           "baseline",
           "check",
           "generator"
-        ],
-        "behavior": [
-          "inputs",
-          "subgroup"
         ]
       },
       "behavior_signal_categories": [],
@@ -972,104 +1318,147 @@
       "updated_in_last_run": false
     },
     {
-      "rank": 14,
-      "lane": "low_priority_audit",
-      "url": "https://arxiv.org/abs/2601.19844",
-      "title": "Oscillating Resonances: Imprints of ultralight dark matter at colliders",
+      "rank": 19,
+      "lane": "incomplete_info",
+      "url": "https://doi.org/10.17181/j63sx-7a496",
+      "title": "Expanding Access to Unconventional Signatures at the CMS Experiment: Search for Inelastic Dark Matter with Soft Displaced Electrons and Real-Time Reconstruction with Low-Latency Machine Learning",
       "topics": [
-        "simulation"
+        "trigger"
       ],
-      "scope": "pdf",
-      "fulltext_status": "unknown",
+      "scope": "abstract",
+      "fulltext_status": "abstract_only",
       "experiments": [
-        "LHCb"
-      ],
-      "study_regime": "unknown",
-      "axes": {
-        "question": 3,
-        "access": 0,
-        "behavior": 1,
-        "comparison": 1,
-        "coverage": 2
-      },
-      "groups": {
-        "experiments": [
-          "LHCb"
-        ],
-        "metrics": [
-          "efficiency",
-          "error",
-          "resolution"
-        ],
-        "question": [
-          "assumption",
-          "gap",
-          "shift"
-        ],
-        "behavior": [
-          "subgroup"
-        ],
-        "comparison": [
-          "baseline"
-        ]
-      },
-      "behavior_signal_categories": [],
-      "dataset_links": "unknown",
-      "code_links": "unknown",
-      "model_weight_links": "unknown",
-      "updated_in_last_run": false
-    },
-    {
-      "rank": 15,
-      "lane": "behavior_signals",
-      "url": "https://arxiv.org/abs/2306.03637",
-      "title": "Anomaly detection search for new resonances decaying into a Higgs boson and a generic new particle $X$ in hadronic final states using $\\sqrt{s} = 13$ TeV $pp$ collisions with the ATLAS detector",
-      "topics": [
-        "event_classification"
-      ],
-      "scope": "html",
-      "fulltext_status": "fulltext_html",
-      "experiments": [
-        "ATLAS",
         "CMS"
       ],
       "study_regime": [
-        "benchmark",
+        "collision_data"
+      ],
+      "axes": {
+        "behavior_signals": 0,
+        "access": 0,
+        "question": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "experiments": [
+          "CMS"
+        ],
+        "physics_problems": [
+          "trigger"
+        ],
+        "study_regime": [
+          "collision_data"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 20,
+      "lane": "low_priority_audit",
+      "url": "https://arxiv.org/abs/1911.02501",
+      "title": "Bayesian Optimization for machine learning algorithms in the context of Higgs searches at the CMS experiment",
+      "topics": [
+        "energy_momentum_regression"
+      ],
+      "scope": "abstract",
+      "fulltext_status": "abstract_only",
+      "experiments": [
+        "CMS"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "behavior_signals": 0,
+        "access": 0,
+        "question": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "experiments": [
+          "CMS"
+        ],
+        "physics_problems": [
+          "energy_momentum_regression"
+        ],
+        "models": [
+          "DNN_MLP"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 21,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2506.14578",
+      "title": "Review of Machine Learning for Real-Time Analysis at the Large Hadron Collider experiments ALICE, ATLAS, CMS and LHCb",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": [
         "collision_data",
         "lhc_simulation"
       ],
       "axes": {
-        "behavior_signals": 10,
+        "behavior_signals": 11,
         "access": 2,
-        "question": 2,
-        "behavior": 7,
-        "comparison": 2,
+        "question": 4,
+        "behavior": 6,
+        "comparison": 3,
         "coverage": 2
       },
       "groups": {
         "experiments": [
+          "ALICE",
           "ATLAS",
-          "CMS"
+          "CMS",
+          "LHCb"
         ],
         "physics_problems": [
           "anomaly_detection",
           "calibration",
-          "energy_momentum_regression",
           "event_classification",
           "jet_tagging",
-          "parameter_estimation",
+          "particle_identification",
           "reconstruction",
-          "simulation_and_analysis",
           "tracking",
           "trigger"
         ],
+        "models": [
+          "Autoencoder",
+          "BDT",
+          "CNN",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN",
+          "RNN",
+          "Transformer"
+        ],
         "study_regime": [
-          "benchmark",
           "collision_data",
           "lhc_simulation"
         ],
         "behavior_signals": [
-          "conditional_variation",
+          "ablation_experiment",
+          "author_limitations",
           "error_analysis",
           "feature_sensitivity",
           "generalization_issues",
@@ -1077,25 +1466,20 @@
           "learned_physics_relations",
           "model_representations",
           "sim_data_discrepancy",
-          "subgroup_behavior",
-          "systematic_uncertainties"
-        ],
-        "models": [
-          "Autoencoder",
-          "DNN_MLP",
-          "Likelihood_SBI",
-          "RNN"
+          "systematic_uncertainties",
+          "unexpected_results"
         ],
         "datasets": [
-          "LHC Olympics"
+          "Zenodo"
         ],
         "access": [
-          "code",
-          "data"
+          "data",
+          "weights"
         ]
       },
       "behavior_signal_categories": [
-        "conditional_variation",
+        "ablation_experiment",
+        "author_limitations",
         "error_analysis",
         "feature_sensitivity",
         "generalization_issues",
@@ -1103,16 +1487,16 @@
         "learned_physics_relations",
         "model_representations",
         "sim_data_discrepancy",
-        "subgroup_behavior",
-        "systematic_uncertainties"
+        "systematic_uncertainties",
+        "unexpected_results"
       ],
       "dataset_links": "unknown",
       "code_links": "unknown",
       "model_weight_links": "unknown",
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 16,
+      "rank": 22,
       "lane": "resource_access",
       "url": "https://arxiv.org/abs/2507.04535",
       "title": "da4ml: Distributed Arithmetic for Real-time Neural Networks on FPGAs",
@@ -1185,81 +1569,96 @@
       "model_weight_links": [
         "https://doi.org/10.5281/zenodo.17566090"
       ],
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 17,
+      "rank": 23,
       "lane": "diversity",
-      "url": "https://arxiv.org/abs/2601.16802",
-      "title": "Machine learning techniques for jet reconstruction at LHCb and application to the search for $ H\\to b\\overline{b} $ and $ H\\to c\\overline{c} $ in $ \\sqrt{s}=13 $ TeV pp collisions",
+      "url": "https://arxiv.org/abs/2609.32874",
+      "title": "Machine learning for the LHC physics program: a 2025–2026 stocktake",
       "topics": [
-        "calibration",
-        "jet_tagging"
+        "calibration"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
       "experiments": [
+        "ALICE",
         "ATLAS",
         "CMS",
         "LHCb"
       ],
       "study_regime": [
-        "collision_data",
+        "benchmark",
         "lhc_simulation"
       ],
       "axes": {
         "behavior_signals": 8,
-        "access": 0,
-        "question": 2,
-        "behavior": 5,
+        "access": 2,
+        "question": 4,
+        "behavior": 4,
         "comparison": 2,
         "coverage": 2
       },
       "groups": {
         "experiments": [
+          "ALICE",
           "ATLAS",
           "CMS",
           "LHCb"
         ],
         "physics_problems": [
+          "anomaly_detection",
           "calibration",
           "event_classification",
           "jet_tagging",
-          "particle_identification",
+          "parameter_estimation",
           "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
           "trigger"
         ],
         "models": [
-          "BDT",
           "DNN_MLP",
           "GNN",
+          "Generative_Flow_Diffusion",
+          "Likelihood_SBI",
           "Quantum_Hybrid",
           "Transformer"
         ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "feature_sensitivity",
+          "learned_physics_relations",
+          "model_representations",
+          "sim_data_discrepancy",
+          "systematic_uncertainties",
+          "unexpected_results"
+        ],
         "study_regime": [
-          "collision_data",
+          "benchmark",
           "lhc_simulation"
         ],
-        "behavior_signals": [
-          "conditional_variation",
-          "feature_sensitivity",
-          "generalization_issues",
-          "input_perturbation",
-          "learned_physics_relations",
-          "sim_data_discrepancy",
-          "subgroup_behavior",
-          "systematic_uncertainties"
+        "datasets": [
+          "CaloChallenge",
+          "JetClass",
+          "Open Data",
+          "Zenodo"
+        ],
+        "access": [
+          "data",
+          "weights"
         ]
       },
       "behavior_signal_categories": [
-        "conditional_variation",
+        "ablation_experiment",
+        "author_limitations",
         "feature_sensitivity",
-        "generalization_issues",
-        "input_perturbation",
         "learned_physics_relations",
+        "model_representations",
         "sim_data_discrepancy",
-        "subgroup_behavior",
-        "systematic_uncertainties"
+        "systematic_uncertainties",
+        "unexpected_results"
       ],
       "dataset_links": "unknown",
       "code_links": "unknown",
@@ -1267,52 +1666,32 @@
       "updated_in_last_run": true
     },
     {
-      "rank": 18,
-      "lane": "low_priority_audit",
-      "url": "https://arxiv.org/abs/2401.07289",
-      "title": "Analysis of the $gg\\to H\\to hh\\to4τ$ process in the 2HDM lepton specific model at the LHC",
+      "rank": 24,
+      "lane": "incomplete_info",
+      "url": "https://doi.org/10.1016/j.nima.2004.07.091",
+      "title": "Using a neural network approach for muon reconstruction and triggering",
       "topics": [
-        "higgs"
+        "trigger"
       ],
-      "scope": "pdf",
+      "scope": "abstract",
       "fulltext_status": "unknown",
       "experiments": [
-        "ATLAS",
-        "CMS",
-        "LHCb"
+        "ATLAS"
       ],
       "study_regime": "unknown",
       "axes": {
-        "question": 2,
+        "question": 0,
         "access": 0,
-        "behavior": 2,
-        "comparison": 2,
-        "coverage": 2
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
       },
       "groups": {
-        "experiments": [
-          "ATLAS",
-          "CMS",
-          "LHCb"
-        ],
-        "question": [
-          "assumption",
-          "shift"
-        ],
-        "comparison": [
-          "baseline",
-          "generator"
-        ],
         "metrics": [
-          "efficiency",
-          "resolution"
+          "rejection"
         ],
-        "behavior": [
-          "inputs",
-          "subgroup"
-        ],
-        "models": [
-          "BDT"
+        "experiments": [
+          "ATLAS"
         ]
       },
       "behavior_signal_categories": [],
@@ -1322,12 +1701,392 @@
       "updated_in_last_run": false
     },
     {
-      "rank": 19,
+      "rank": 25,
+      "lane": "low_priority_audit",
+      "url": "https://doi.org/10.5281/zenodo.4730157",
+      "title": "TrackML Throughput Phase",
+      "topics": [
+        "particle_identification"
+      ],
+      "scope": "abstract",
+      "fulltext_status": "abstract_only",
+      "experiments": "unknown",
+      "study_regime": [
+        "benchmark"
+      ],
+      "axes": {
+        "behavior_signals": 0,
+        "access": 1,
+        "question": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "physics_problems": [
+          "tracking"
+        ],
+        "study_regime": [
+          "benchmark"
+        ],
+        "datasets": [
+          "TrackML"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": [
+        "https://zenodo.org/records/4730157",
+        "https://doi.org/10.5281/zenodo.4730157"
+      ],
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 26,
       "lane": "behavior_signals",
-      "url": "https://arxiv.org/abs/2607.08175",
-      "title": "Transformer-based machine learning using low-level calorimeter signals for collimated photon identification at collider experiments",
+      "url": "https://arxiv.org/abs/2603.16414",
+      "title": "Measurement of the |V$_{cb}$| element of the CKM matrix in $ t\\overline{t} $ decays with the ATLAS detector",
+      "topics": [
+        "event_classification"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 1,
+        "question": 3,
+        "behavior": 6,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "physics_problems": [
+          "calibration",
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "learned_physics_relations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties",
+          "unexpected_results"
+        ],
+        "models": [
+          "DNN_MLP",
+          "Generative_Flow_Diffusion",
+          "Likelihood_SBI",
+          "RNN",
+          "Transformer"
+        ],
+        "datasets": [
+          "Zenodo"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "learned_physics_relations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties",
+        "unexpected_results"
+      ],
+      "dataset_links": [
+        "https://www.hepdata.net/record/ins3130442"
+      ],
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 27,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2604.22293",
+      "title": "HGQ-LUT: Fast LUT-Aware Training and Efficient Architectures for DNN Inference",
       "topics": [
         "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 2,
+        "access": 3,
+        "question": 1,
+        "behavior": 1,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "BDT",
+          "DNN_MLP",
+          "GNN",
+          "RNN",
+          "Transformer"
+        ],
+        "physics_problems": [
+          "jet_tagging",
+          "particle_identification",
+          "trigger"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "model_representations"
+        ],
+        "experiments": [
+          "ATLAS"
+        ],
+        "datasets": [
+          "Zenodo"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "model_representations"
+      ],
+      "dataset_links": [
+        "https://doi.org/10.5281/zenodo.18165682",
+        "https://doi.org/10.5281/zenodo.3602260"
+      ],
+      "code_links": [
+        "https://github.com/MartaAndronic/NeuraLUT/tree/",
+        "https://github.com/calad0i/HGQ2"
+      ],
+      "model_weight_links": [
+        "https://doi.org/10.5281/zenodo.18165682",
+        "https://doi.org/10.5281/zenodo.3602260"
+      ],
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 28,
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2404.18992",
+      "title": "Unifying Simulation and Inference with Normalizing Flows",
+      "topics": [
+        "energy_momentum_regression"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 8,
+        "access": 2,
+        "question": 3,
+        "behavior": 4,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "anomaly_detection",
+          "calibration",
+          "energy_momentum_regression",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking"
+        ],
+        "models": [
+          "Autoencoder",
+          "BDT",
+          "CNN",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "Generative_Flow_Diffusion",
+          "Likelihood_SBI",
+          "Transformer"
+        ],
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "feature_sensitivity",
+          "generalization_issues",
+          "learned_physics_relations",
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "datasets": [
+          "CaloChallenge",
+          "Zenodo"
+        ],
+        "access": [
+          "code",
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "feature_sensitivity",
+        "generalization_issues",
+        "learned_physics_relations",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/IanPang/regression",
+        "https://github.com/heplbdl/CaloGAN/tree/two"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 29,
+      "lane": "incomplete_info",
+      "url": "https://doi.org/10.1088/1748-0221/17/02/c02026",
+      "title": "Machine learning for track reconstruction at the LHC",
+      "topics": [
+        "tracking"
+      ],
+      "scope": "abstract",
+      "fulltext_status": "abstract_only",
+      "experiments": "unknown",
+      "study_regime": "unknown",
+      "axes": {
+        "behavior_signals": 0,
+        "access": 0,
+        "question": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "physics_problems": [
+          "tracking"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 30,
+      "lane": "low_priority_audit",
+      "url": "https://arxiv.org/abs/1209.4845",
+      "title": "The LHCb Vertex Locator performance and Vertex Locator upgrade",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "unknown",
+      "experiments": [
+        "LHCb"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "question": 1,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "LHCb"
+        ],
+        "question": [
+          "shift"
+        ],
+        "behavior": [
+          "subgroup"
+        ],
+        "metrics": [
+          "efficiency",
+          "resolution"
+        ],
+        "comparison": [
+          "baseline"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 31,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2507.19205",
+      "title": "Physics-Informed Graph Neural Networks for Transverse Momentum Estimation in CMS Trigger Systems",
+      "topics": [
+        "energy_momentum_regression"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
@@ -1336,20 +2095,22 @@
         "CMS"
       ],
       "study_regime": [
-        "collision_data",
         "lhc_simulation"
       ],
       "axes": {
         "behavior_signals": 10,
-        "access": 3,
+        "access": 2,
         "question": 1,
         "behavior": 8,
         "comparison": 2,
         "coverage": 2
       },
       "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
         "physics_problems": [
-          "calibration",
           "energy_momentum_regression",
           "event_classification",
           "jet_tagging",
@@ -1363,8 +2124,9 @@
           "BDT",
           "CNN",
           "DNN_MLP",
-          "DeepSets_PointCloud",
           "GNN",
+          "Generative_Flow_Diffusion",
+          "RNN",
           "Transformer"
         ],
         "behavior_signals": [
@@ -1379,21 +2141,15 @@
           "model_representations",
           "subgroup_behavior"
         ],
-        "experiments": [
-          "ATLAS",
-          "CMS"
-        ],
         "study_regime": [
-          "collision_data",
           "lhc_simulation"
         ],
         "datasets": [
-          "Zenodo"
+          "Open Data"
         ],
         "access": [
           "code",
-          "data",
-          "weights"
+          "data"
         ]
       },
       "behavior_signal_categories": [
@@ -1408,15 +2164,17 @@
         "model_representations",
         "subgroup_behavior"
       ],
-      "dataset_links": "unknown",
+      "dataset_links": [
+        "https://www.kaggle.com/datasets/ekurtoglu/cms-dataset"
+      ],
       "code_links": [
-        "https://github.com/traveller59/spconv"
+        "https://github.com/Abrar2652/gnn-particle-momentum-cms-trigger"
       ],
       "model_weight_links": "unknown",
       "updated_in_last_run": true
     },
     {
-      "rank": 20,
+      "rank": 32,
       "lane": "resource_access",
       "url": "https://arxiv.org/abs/2608.26224",
       "title": "Classical and Hybrid Quantum Machine Learning for Trigger-Like Event Selection on CMS Open Data: An Eight-Qubit, PCA-Constrained Benchmark",
@@ -1495,61 +2253,190 @@
         "https://github.com/brucemiller/LaTeXML/wiki/Porting-LaTeX-packages-for-LaTeXML"
       ],
       "model_weight_links": "unknown",
-      "updated_in_last_run": true
+      "updated_in_last_run": false
     },
     {
-      "rank": 21,
-      "lane": "behavior_signals",
-      "url": "https://arxiv.org/abs/2605.21789",
-      "title": "Patch Hierarchical Attention Transformer for Efficient Particle Jet Tagging",
+      "rank": 33,
+      "lane": "diversity",
+      "url": "https://doi.org/10.22323/1.485.0665",
+      "title": "Deep learning techniques for high-precision neutral meson reconstruction in the LHCf experiment",
       "topics": [
-        "trigger"
+        "event_classification"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
       "experiments": [
-        "ATLAS",
-        "CMS"
+        "LHCf"
       ],
       "study_regime": [
-        "benchmark",
         "lhc_simulation"
       ],
       "axes": {
-        "behavior_signals": 9,
-        "access": 3,
-        "question": 1,
+        "behavior_signals": 2,
+        "access": 0,
+        "question": 0,
+        "behavior": 2,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "LHCf"
+        ],
+        "physics_problems": [
+          "event_classification"
+        ],
+        "behavior_signals": [
+          "error_analysis",
+          "feature_sensitivity"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ]
+      },
+      "behavior_signal_categories": [
+        "error_analysis",
+        "feature_sensitivity"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 34,
+      "lane": "incomplete_info",
+      "url": "https://doi.org/10.17181/s6tpg-1hy39",
+      "title": "Search for Resonant SH Production in the $b\\bar{b}W^+W^-$ Fully Hadronic Final State Using a Neural-Network-Based Event-Level Discriminant at $\\sqrt{s} = 13.6$ TeV with the ATLAS Detector",
+      "topics": [
+        "jet_tagging"
+      ],
+      "scope": "abstract",
+      "fulltext_status": "abstract_only",
+      "experiments": [
+        "ATLAS"
+      ],
+      "study_regime": [
+        "collision_data"
+      ],
+      "axes": {
+        "behavior_signals": 0,
+        "access": 0,
+        "question": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS"
+        ],
+        "physics_problems": [
+          "jet_tagging"
+        ],
+        "study_regime": [
+          "collision_data"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 35,
+      "lane": "low_priority_audit",
+      "url": "https://arxiv.org/abs/2308.16722",
+      "title": "Mapping properties of the quark gluon plasma in Pb-Pb and Xe-Xe collisions at energies available at the CERN Large Hadron Collider",
+      "topics": [
+        "higgs"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "unknown",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "metrics": [
+          "efficiency",
+          "error",
+          "resolution"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS"
+        ],
+        "behavior": [
+          "subgroup"
+        ],
+        "comparison": [
+          "baseline",
+          "check"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 36,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2611.24270",
+      "title": "A fully differential charged-particle phase-space measurement of $Z$+jets production in $pp$ collisions at $\\sqrt{s}=13$ TeV with the ATLAS detector",
+      "topics": [
+        "parameter_estimation"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 2,
+        "question": 3,
         "behavior": 7,
         "comparison": 2,
         "coverage": 2
       },
       "groups": {
+        "experiments": [
+          "ATLAS"
+        ],
         "physics_problems": [
-          "energy_momentum_regression",
+          "calibration",
           "event_classification",
           "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
           "reconstruction",
-          "simulation_and_analysis",
-          "trigger"
-        ],
-        "models": [
-          "CNN",
-          "DNN_MLP",
-          "DeepSets_PointCloud",
-          "GNN",
-          "Transformer"
+          "tracking"
         ],
         "study_regime": [
-          "benchmark",
+          "collision_data",
           "lhc_simulation"
-        ],
-        "datasets": [
-          "JetClass",
-          "Zenodo"
-        ],
-        "experiments": [
-          "ATLAS",
-          "CMS"
         ],
         "behavior_signals": [
           "ablation_experiment",
@@ -1557,13 +2444,22 @@
           "conditional_variation",
           "error_analysis",
           "feature_sensitivity",
-          "generalization_issues",
-          "input_perturbation",
           "learned_physics_relations",
-          "model_representations"
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "models": [
+          "DNN_MLP",
+          "Likelihood_SBI",
+          "Transformer"
+        ],
+        "datasets": [
+          "CERN Open Data",
+          "Open Data"
         ],
         "access": [
-          "code",
           "data",
           "weights"
         ]
@@ -1574,28 +2470,917 @@
         "conditional_variation",
         "error_analysis",
         "feature_sensitivity",
+        "learned_physics_relations",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 37,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2607.19323",
+      "title": "Towards anomaly detection searches for new physics signatures including Higgs bosons with weakly supervised machine learning",
+      "topics": [
+        "anomaly_detection"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 8,
+        "access": 3,
+        "question": 1,
+        "behavior": 6,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "event_classification",
+          "jet_tagging",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "study_regime": [
+          "benchmark",
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "conditional_variation",
+          "feature_sensitivity",
+          "generalization_issues",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "models": [
+          "Autoencoder",
+          "BDT",
+          "DNN_MLP",
+          "Generative_Flow_Diffusion",
+          "Transformer"
+        ],
+        "datasets": [
+          "LHC Olympics",
+          "Zenodo"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "conditional_variation",
+        "feature_sensitivity",
+        "generalization_issues",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://gitlab.cern.ch/haxad/haxad_v2"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 38,
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2611.17354",
+      "title": "Hybrid Quantum-Classical Sequence Models for Sample-Efficient Energy Regression in Simulated Calorimeter Showers",
+      "topics": [
+        "energy_momentum_regression",
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 7,
+        "access": 1,
+        "question": 2,
+        "behavior": 5,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking"
+        ],
+        "models": [
+          "CNN",
+          "Generative_Flow_Diffusion",
+          "Quantum_Hybrid",
+          "RNN",
+          "Symbolic_Linear",
+          "Transformer"
+        ],
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "error_analysis",
+          "feature_sensitivity",
+          "input_perturbation",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "experiments": [
+          "CMS"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "error_analysis",
+        "feature_sensitivity",
+        "input_perturbation",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 39,
+      "lane": "low_priority_audit",
+      "url": "https://arxiv.org/abs/2610.14182",
+      "title": "Disappearing Tracks from Electroweak Vector Dark Matter at the LHC",
+      "topics": [
+        "higgs"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "unknown",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "question": 2,
+        "access": 1,
+        "behavior": 2,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "behavior": [
+          "inputs",
+          "subgroup"
+        ],
+        "metrics": [
+          "efficiency",
+          "error"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "comparison": [
+          "baseline",
+          "check"
+        ],
+        "access": [
+          "code"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 40,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2608.18245",
+      "title": "Search for anomalous couplings in WW and WZ production with single-lepton final states in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "topics": [
+        "jet_tagging"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "CMS",
+        "ATLAS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 1,
+        "question": 2,
+        "behavior": 7,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "models": [
+          "CNN",
+          "GNN",
+          "Transformer"
+        ],
+        "datasets": [
+          "HEPData"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
         "generalization_issues",
         "input_perturbation",
         "learned_physics_relations",
-        "model_representations"
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 41,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2609.04367",
+      "title": "Quantum Graph Neural Networks for Jet Tagging on Quantum Hardware",
+      "topics": [
+        "jet_tagging",
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 8,
+        "access": 3,
+        "question": 1,
+        "behavior": 7,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "event_classification",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "trigger"
+        ],
+        "models": [
+          "DeepSets_PointCloud",
+          "GNN",
+          "Quantum_Hybrid",
+          "Symbolic_Linear",
+          "Transformer"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "EnergyFlow",
+          "Open Data"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "http://github.com/jax-ml/jax"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 42,
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2606.14857",
+      "title": "Chopping and distilling variational autoencoders for real-time anomaly detection in high energy physics",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "unknown",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "question": 3,
+        "access": 3,
+        "behavior": 3,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "AE",
+          "BDT",
+          "CNN",
+          "DNN",
+          "GBR"
+        ],
+        "question": [
+          "assumption",
+          "gap",
+          "shift"
+        ],
+        "comparison": [
+          "baseline",
+          "check",
+          "generator"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "behavior": [
+          "ablation",
+          "inputs",
+          "subgroup"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ],
+        "metrics": [
+          "AUC",
+          "efficiency",
+          "error",
+          "rejection"
+        ],
+        "datasets": [
+          "Zenodo"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 43,
+      "lane": "low_priority_audit",
+      "url": "https://arxiv.org/abs/2510.15151",
+      "title": "Enhancing di-jet resonance searches via a final-state radiation jet tagging algorithm",
+      "topics": [
+        "jets"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "unknown",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "question": 2,
+        "access": 0,
+        "behavior": 1,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "behavior": [
+          "inputs"
+        ],
+        "models": [
+          "DNN",
+          "Transformer"
+        ],
+        "metrics": [
+          "efficiency",
+          "rejection",
+          "resolution"
+        ],
+        "question": [
+          "assumption",
+          "shift"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "comparison": [
+          "baseline",
+          "generator"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 44,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2211.08353",
+      "title": "LHC EFT WG Report: Experimental Measurements and Observables",
+      "topics": [
+        "parameter_estimation"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 1,
+        "question": 3,
+        "behavior": 6,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "event_classification",
+          "parameter_estimation",
+          "tracking"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties",
+          "unexpected_results"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "models": [
+          "BDT",
+          "Transformer"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "conditional_variation",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties",
+        "unexpected_results"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 45,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2412.01600",
+      "title": "An implementation of neural simulation-based inference for parameter estimation in ATLAS",
+      "topics": [
+        "parameter_estimation"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 8,
+        "access": 2,
+        "question": 2,
+        "behavior": 6,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "event_classification",
+          "parameter_estimation",
+          "reconstruction",
+          "simulation_and_analysis",
+          "trigger"
+        ],
+        "models": [
+          "BDT",
+          "Generative_Flow_Diffusion",
+          "Likelihood_SBI",
+          "Transformer"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "Zenodo"
+        ],
+        "access": [
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties"
       ],
       "dataset_links": [
-        "https://doi.org/10.5281/zenodo.2603256",
-        "https://doi.org/10.5281/zenodo.3164691",
-        "https://doi.org/10.5281/zenodo.3602260"
+        "https://doi.org/10.5281/zenodo"
       ],
-      "code_links": [
-        "https://github.com/aaronw5/PHAT-JeT"
-      ],
+      "code_links": "unknown",
       "model_weight_links": [
-        "https://doi.org/10.5281/zenodo.2603256",
-        "https://doi.org/10.5281/zenodo.3164691",
-        "https://doi.org/10.5281/zenodo.3602260"
+        "https://doi.org/10.5281/zenodo"
       ],
       "updated_in_last_run": true
     },
     {
-      "rank": 22,
+      "rank": 46,
+      "lane": "diversity",
+      "url": "https://arxiv.org/abs/2409.20413",
+      "title": "Novel machine learning applications at the LHC",
+      "topics": [
+        "parameter_estimation"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 7,
+        "access": 2,
+        "question": 2,
+        "behavior": 5,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "calibration",
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "models": [
+          "Autoencoder",
+          "GNN",
+          "Generative_Flow_Diffusion",
+          "Transformer"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "feature_sensitivity",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "datasets": [
+          "Open Data",
+          "Zenodo"
+        ],
+        "access": [
+          "code",
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "feature_sensitivity",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 47,
+      "lane": "low_priority_audit",
+      "url": "https://doi.org/10.5281/zenodo.4269287",
+      "title": "Using deep learning for particle identification and energy estimation in CMS HGCAL L1 trigger",
+      "topics": [
+        "particle_identification"
+      ],
+      "scope": "abstract",
+      "fulltext_status": "abstract_only",
+      "experiments": [
+        "CMS"
+      ],
+      "study_regime": "unknown",
+      "axes": {
+        "behavior_signals": 0,
+        "access": 1,
+        "question": 0,
+        "behavior": 0,
+        "comparison": 0,
+        "coverage": 1
+      },
+      "groups": {
+        "experiments": [
+          "CMS"
+        ],
+        "physics_problems": [
+          "energy_momentum_regression",
+          "particle_identification",
+          "trigger"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [],
+      "dataset_links": [
+        "https://zenodo.org/records/4269287",
+        "https://doi.org/10.5281/zenodo.4269287"
+      ],
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 48,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2610.33140",
+      "title": "Search for nonresonant production of strongly coupled dark matter in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "topics": [
+        "anomaly_detection"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "CMS",
+        "ATLAS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 1,
+        "question": 4,
+        "behavior": 5,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "anomaly_detection",
+          "calibration",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "trigger"
+        ],
+        "models": [
+          "Autoencoder",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties",
+          "unexpected_results"
+        ],
+        "datasets": [
+          "HEPData"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties",
+        "unexpected_results"
+      ],
+      "dataset_links": [
+        "https://www.hepdata.net/record/ins3218942"
+      ],
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 49,
       "lane": "resource_access",
       "url": "https://arxiv.org/abs/2508.14898",
       "title": "Lorentz-Equivariance without Limitations",
@@ -1691,16 +3476,626 @@
       "updated_in_last_run": false
     },
     {
-      "rank": 23,
+      "rank": 50,
+      "lane": "diversity",
+      "url": "https://doi.org/10.22323/1.541.0077",
+      "title": "Machine Learning for trigger, reconstruction and generation",
+      "topics": [
+        "anomaly_detection",
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 4,
+        "access": 1,
+        "question": 1,
+        "behavior": 2,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "physics_problems": [
+          "anomaly_detection",
+          "event_classification",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "models": [
+          "Autoencoder",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN",
+          "Generative_Flow_Diffusion",
+          "Transformer"
+        ],
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "CaloChallenge"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "generalization_issues",
+          "learned_physics_relations",
+          "subgroup_behavior"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "generalization_issues",
+        "learned_physics_relations",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 51,
       "lane": "behavior_signals",
-      "url": "https://arxiv.org/abs/2503.13092",
-      "title": "A Downstream and vertexing algorithm for Long Lived Particles (LLP) selection at the first High-level trigger (HLT1) of LHCb",
+      "url": "https://arxiv.org/abs/2609.06686",
+      "title": "Likelihood-Based Unsupervised Anomaly Detection in CMS Dijet Events",
+      "topics": [
+        "anomaly_detection",
+        "jet_tagging",
+        "reconstruction"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 1,
+        "question": 3,
+        "behavior": 6,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "anomaly_detection",
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "trigger"
+        ],
+        "models": [
+          "Autoencoder",
+          "BDT",
+          "Generative_Flow_Diffusion",
+          "Likelihood_SBI",
+          "Transformer"
+        ],
+        "datasets": [
+          "CERN Open Data",
+          "HiggsML",
+          "LHC Olympics",
+          "Open Data",
+          "Zenodo"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties",
+          "unexpected_results"
+        ],
+        "study_regime": [
+          "benchmark",
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties",
+        "unexpected_results"
+      ],
+      "dataset_links": [
+        "https://opendata.cern.ch/record/274"
+      ],
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 52,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2607.27501",
+      "title": "A Lightweight Foundation Model for Collider Physics with Multi-Domain Adaptation",
       "topics": [
         "trigger"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
       "experiments": [
+        "ATLAS"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 7,
+        "access": 3,
+        "question": 1,
+        "behavior": 5,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "reconstruction",
+          "trigger"
+        ],
+        "models": [
+          "Autoencoder",
+          "DNN_MLP",
+          "GNN",
+          "Transformer"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "unexpected_results"
+        ],
+        "experiments": [
+          "ATLAS"
+        ],
+        "datasets": [
+          "Open Data"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "unexpected_results"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/SLAC-Julia-Group/NEXUS"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 53,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2306.03637",
+      "title": "Anomaly detection search for new resonances decaying into a Higgs boson and a generic new particle $X$ in hadronic final states using $\\sqrt{s} = 13$ TeV $pp$ collisions with the ATLAS detector",
+      "topics": [
+        "event_classification"
+      ],
+      "scope": "html",
+      "fulltext_status": "fulltext_html",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 2,
+        "question": 2,
+        "behavior": 7,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "anomaly_detection",
+          "calibration",
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "study_regime": [
+          "benchmark",
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "models": [
+          "Autoencoder",
+          "DNN_MLP",
+          "Likelihood_SBI",
+          "RNN"
+        ],
+        "datasets": [
+          "LHC Olympics"
+        ],
+        "access": [
+          "code",
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 54,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2612.35926",
+      "title": "Affordable Symmetries for Ultrafast Jet Tagging",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark"
+      ],
+      "axes": {
+        "behavior_signals": 7,
+        "access": 3,
+        "question": 1,
+        "behavior": 6,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "event_classification",
+          "jet_tagging",
+          "reconstruction",
+          "trigger"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "conditional_variation",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior"
+        ],
+        "experiments": [
+          "CMS"
+        ],
+        "models": [
+          "BDT",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN",
+          "Transformer"
+        ],
+        "study_regime": [
+          "benchmark"
+        ],
+        "datasets": [
+          "JetClass",
+          "Zenodo"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "conditional_variation",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/bb511/jet_tagging_gdl"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 55,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2607.08175",
+      "title": "Transformer-based machine learning using low-level calorimeter signals for collimated photon identification at collider experiments",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 10,
+        "access": 3,
+        "question": 1,
+        "behavior": 8,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "calibration",
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "models": [
+          "BDT",
+          "CNN",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN",
+          "Transformer"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "Zenodo"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/traveller59/spconv"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 56,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2610.40749",
+      "title": "Combinatorial Residual Network: a decay-chain-aware classifier without explicit jet assignment",
+      "topics": [
+        "event_classification",
+        "simulation_and_analysis"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 7,
+        "access": 3,
+        "question": 1,
+        "behavior": 5,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis"
+        ],
+        "experiments": [
+          "CMS"
+        ],
+        "models": [
+          "BDT",
+          "DNN_MLP",
+          "Transformer"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "JetClass",
+          "Zenodo"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/",
+        "https://github.com/cms-cmu/CoReNet"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 57,
+      "lane": "behavior_signals",
+      "url": "https://cds.cern.ch/record/2802605",
+      "title": "Search for Heavy $ZZ$ Resonances in the 4$\\ell$ Final State with the ATLAS Detector and Identifying Muons in the ATLAS Calorimeter using Machine Learning",
+      "topics": [
+        "energy_momentum_regression"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS",
         "LHCb"
       ],
       "study_regime": [
@@ -1708,18 +4103,23 @@
         "lhc_simulation"
       ],
       "axes": {
-        "behavior_signals": 8,
+        "behavior_signals": 9,
         "access": 0,
         "question": 3,
-        "behavior": 4,
+        "behavior": 5,
         "comparison": 2,
         "coverage": 2
       },
       "groups": {
         "experiments": [
+          "ATLAS",
+          "CMS",
           "LHCb"
         ],
         "physics_problems": [
+          "calibration",
+          "energy_momentum_regression",
+          "event_classification",
           "parameter_estimation",
           "particle_identification",
           "reconstruction",
@@ -1732,21 +4132,29 @@
         ],
         "behavior_signals": [
           "author_limitations",
+          "error_analysis",
           "feature_sensitivity",
           "generalization_issues",
           "input_perturbation",
-          "model_representations",
+          "learned_physics_relations",
           "sim_data_discrepancy",
           "subgroup_behavior",
           "systematic_uncertainties"
+        ],
+        "models": [
+          "CNN",
+          "DNN_MLP",
+          "RNN",
+          "Transformer"
         ]
       },
       "behavior_signal_categories": [
         "author_limitations",
+        "error_analysis",
         "feature_sensitivity",
         "generalization_issues",
         "input_perturbation",
-        "model_representations",
+        "learned_physics_relations",
         "sim_data_discrepancy",
         "subgroup_behavior",
         "systematic_uncertainties"
@@ -1757,28 +4165,701 @@
       "updated_in_last_run": true
     },
     {
-      "rank": 24,
+      "rank": 58,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2612.25133",
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "topics": [
+        "calibration"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 6,
+        "access": 3,
+        "question": 0,
+        "behavior": 6,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "models": [
+          "DNN_MLP",
+          "GNN",
+          "Transformer"
+        ],
+        "physics_problems": [
+          "jet_tagging",
+          "reconstruction",
+          "tracking"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "Open Data",
+          "TrackML",
+          "Zenodo"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "conditional_variation",
+          "error_analysis",
+          "input_perturbation",
+          "model_representations",
+          "subgroup_behavior"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "conditional_variation",
+        "error_analysis",
+        "input_perturbation",
+        "model_representations",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/OpenDataDetector/Track-And-Field-Public"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 59,
       "lane": "behavior_signals",
-      "url": "https://arxiv.org/abs/2605.08302",
-      "title": "SGC-RML: A reliable and interpretable longitudinal assessment for PD in real-world DNS",
+      "url": "https://arxiv.org/abs/2210.13213",
+      "title": "Future of computing at the Large Hadron Collider",
+      "topics": [
+        "tracking"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 0,
+        "question": 1,
+        "behavior": 7,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "physics_problems": [
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "models": [
+          "BDT",
+          "CNN",
+          "DNN_MLP",
+          "GNN",
+          "Generative_Flow_Diffusion",
+          "RNN",
+          "Symbolic_Linear",
+          "Transformer"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 60,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2610.00308",
+      "title": "Full-event anomaly detection for new physics searches at the Electron-Ion Collider",
+      "topics": [
+        "anomaly_detection"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 6,
+        "access": 2,
+        "question": 2,
+        "behavior": 4,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis"
+        ],
+        "models": [
+          "Autoencoder",
+          "BDT",
+          "DeepSets_PointCloud",
+          "Generative_Flow_Diffusion",
+          "Likelihood_SBI",
+          "Transformer"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "LHC Olympics",
+          "Zenodo"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "feature_sensitivity",
+          "learned_physics_relations",
+          "model_representations",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "access": [
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "feature_sensitivity",
+        "learned_physics_relations",
+        "model_representations",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": [
+        "https://doi.org/10.5281/zenodo"
+      ],
+      "code_links": "unknown",
+      "model_weight_links": [
+        "https://doi.org/10.5281/zenodo"
+      ],
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 61,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2607.11016",
+      "title": "Search for dark matter in a signature with a four-prong large-radius jet in proton-proton collisions at $ \\sqrt{s}=13 $ TeV",
+      "topics": [
+        "jet_tagging"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "CMS",
+        "ATLAS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 2,
+        "question": 3,
+        "behavior": 5,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "models": [
+          "DNN_MLP",
+          "GNN"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "conditional_variation",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "sim_data_discrepancy",
+          "systematic_uncertainties"
+        ],
+        "datasets": [
+          "HEPData"
+        ],
+        "access": [
+          "code",
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "conditional_variation",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "sim_data_discrepancy",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": [
+        "https://www.hepdata.net/record/ins3185064"
+      ],
+      "code_links": [
+        "https://github.com/cms-sw/cmssw"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 62,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2606.26089",
+      "title": "Parnassus: A GPU-enabled, Python-based Package for Fast Particle Detector Simulation and Reconstruction",
       "topics": [
         "reconstruction"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
       "experiments": [
-        "ATLAS"
+        "ATLAS",
+        "CMS"
       ],
-      "study_regime": "unknown",
+      "study_regime": [
+        "lhc_simulation"
+      ],
       "axes": {
-        "behavior_signals": 8,
-        "access": 2,
+        "behavior_signals": 5,
+        "access": 3,
         "question": 1,
+        "behavior": 3,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "subgroup_behavior"
+        ],
+        "models": [
+          "Generative_Flow_Diffusion",
+          "Transformer"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/parnassus-hep/parnassus",
+        "https://github.com/scikit-hep/uproot5"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 63,
+      "lane": "behavior_signals",
+      "url": "https://doi.org/10.18154/rwth-2023-11969",
+      "title": "Measurement of the differential dileptonic $\\text{t}\\bar{\\text{t}}$ cross section in a BSM phase space with the CMS detector using the full LHC Run 2 data set",
+      "topics": [
+        "parameter_estimation"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ALICE",
+        "ATLAS",
+        "CMS",
+        "LHCb"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 0,
+        "question": 3,
+        "behavior": 5,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ALICE",
+          "ATLAS",
+          "CMS",
+          "LHCb"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "physics_problems": [
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "particle_identification",
+          "reconstruction",
+          "tracking"
+        ],
+        "models": [
+          "DNN_MLP",
+          "Transformer"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "conditional_variation",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "sim_data_discrepancy",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 64,
+      "lane": "resource_access",
+      "url": "https://arxiv.org/abs/2610.29439",
+      "title": "How Far Can Foundation Models Be Distilled for Efficient Jet Tagging?",
+      "topics": [
+        "jet_tagging",
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": "unknown",
+      "study_regime": [
+        "benchmark"
+      ],
+      "axes": {
+        "behavior_signals": 4,
+        "access": 3,
+        "question": 0,
+        "behavior": 4,
+        "comparison": 0,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "event_classification",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "trigger"
+        ],
+        "models": [
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN",
+          "Generative_Flow_Diffusion",
+          "Transformer"
+        ],
+        "study_regime": [
+          "benchmark"
+        ],
+        "datasets": [
+          "JetClass"
+        ],
+        "behavior_signals": [
+          "error_analysis",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "error_analysis",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/JayAgarwal25/distilling-jet-taggers"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 65,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2308.12724",
+      "title": "Jet Energy Calibration with Deep Learning as a Kubeflow Pipeline",
+      "topics": [
+        "energy_momentum_regression"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 2,
+        "question": 2,
         "behavior": 6,
         "comparison": 2,
         "coverage": 2
       },
       "groups": {
+        "physics_problems": [
+          "calibration",
+          "energy_momentum_regression",
+          "jet_tagging",
+          "parameter_estimation",
+          "reconstruction",
+          "simulation_and_analysis",
+          "trigger"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "datasets": [
+          "CERN Open Data",
+          "Open Data",
+          "Zenodo"
+        ],
+        "models": [
+          "CNN",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN",
+          "Generative_Flow_Diffusion",
+          "RNN",
+          "Transformer"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "learned_physics_relations",
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior"
+        ],
+        "access": [
+          "code",
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "learned_physics_relations",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 66,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2610.13437",
+      "title": "Local Diagnostics of Learned Event Representations for Anomaly Detection at the HL-LHC",
+      "topics": [
+        "anomaly_detection"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 3,
+        "question": 1,
+        "behavior": 7,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "reconstruction",
+          "simulation_and_analysis",
+          "trigger"
+        ],
+        "models": [
+          "Autoencoder",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "Generative_Flow_Diffusion",
+          "Symbolic_Linear",
+          "Transformer"
+        ],
         "behavior_signals": [
           "ablation_experiment",
           "author_limitations",
@@ -1786,21 +4867,25 @@
           "feature_sensitivity",
           "generalization_issues",
           "input_perturbation",
+          "learned_physics_relations",
           "model_representations",
           "subgroup_behavior"
         ],
-        "models": [
-          "BDT",
-          "CNN",
-          "DNN_MLP",
-          "RNN",
-          "Transformer"
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
         ],
-        "physics_problems": [
-          "simulation_and_analysis",
-          "tracking"
+        "datasets": [
+          "ADC2021",
+          "JetClass",
+          "LHC Olympics"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
         ],
         "access": [
+          "code",
           "data",
           "weights"
         ]
@@ -1812,6 +4897,7 @@
         "feature_sensitivity",
         "generalization_issues",
         "input_perturbation",
+        "learned_physics_relations",
         "model_representations",
         "subgroup_behavior"
       ],
@@ -1821,16 +4907,17 @@
       "updated_in_last_run": true
     },
     {
-      "rank": 25,
+      "rank": 67,
       "lane": "behavior_signals",
-      "url": "https://arxiv.org/abs/2410.17038",
-      "title": "Performance of the CMS high-level trigger during LHC Run 2",
+      "url": "https://arxiv.org/abs/2601.13640",
+      "title": "Enhanced sensitivity to the H → Zγ → ℓ$^{+}$ℓ$^{−}$γ decay at the LHC using machine learning and novel kinematic observables",
       "topics": [
-        "trigger"
+        "event_classification"
       ],
       "scope": "pdf",
       "fulltext_status": "fulltext_pdf",
       "experiments": [
+        "ATLAS",
         "CMS"
       ],
       "study_regime": [
@@ -1838,39 +4925,40 @@
         "lhc_simulation"
       ],
       "axes": {
-        "behavior_signals": 8,
+        "behavior_signals": 9,
         "access": 0,
-        "question": 3,
-        "behavior": 5,
-        "comparison": 1,
+        "question": 2,
+        "behavior": 6,
+        "comparison": 2,
         "coverage": 2
       },
       "groups": {
-        "experiments": [
-          "CMS"
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "conditional_variation",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "subgroup_behavior",
+          "systematic_uncertainties"
         ],
         "physics_problems": [
           "calibration",
-          "energy_momentum_regression",
           "event_classification",
           "jet_tagging",
+          "parameter_estimation",
           "particle_identification",
           "reconstruction",
-          "tracking",
-          "trigger"
+          "simulation_and_analysis"
         ],
         "models": [
-          "Transformer"
+          "BDT"
         ],
-        "behavior_signals": [
-          "author_limitations",
-          "conditional_variation",
-          "error_analysis",
-          "feature_sensitivity",
-          "learned_physics_relations",
-          "sim_data_discrepancy",
-          "subgroup_behavior",
-          "systematic_uncertainties"
+        "experiments": [
+          "ATLAS",
+          "CMS"
         ],
         "study_regime": [
           "collision_data",
@@ -1878,10 +4966,95 @@
         ]
       },
       "behavior_signal_categories": [
+        "ablation_experiment",
         "author_limitations",
         "conditional_variation",
-        "error_analysis",
         "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "subgroup_behavior",
+        "systematic_uncertainties"
+      ],
+      "dataset_links": "unknown",
+      "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 68,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2504.07710",
+      "title": "Constraining off-shell Higgs boson production and the Higgs boson total width using WW → ℓνℓν final states with the ATLAS detector",
+      "topics": [
+        "parameter_estimation"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "collision_data",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 1,
+        "question": 3,
+        "behavior": 5,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "study_regime": [
+          "collision_data",
+          "lhc_simulation"
+        ],
+        "physics_problems": [
+          "calibration",
+          "event_classification",
+          "jet_tagging",
+          "parameter_estimation",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "sim_data_discrepancy",
+          "subgroup_behavior",
+          "systematic_uncertainties"
+        ],
+        "models": [
+          "BDT",
+          "DNN_MLP",
+          "Likelihood_SBI",
+          "Transformer"
+        ],
+        "datasets": [
+          "HEPData"
+        ],
+        "access": [
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
         "learned_physics_relations",
         "sim_data_discrepancy",
         "subgroup_behavior",
@@ -1889,6 +5062,261 @@
       ],
       "dataset_links": "unknown",
       "code_links": "unknown",
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 69,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2611.32261",
+      "title": "A quantum-inspired spiking variational autoencoder for robust anomaly detection at the LHC",
+      "topics": [
+        "anomaly_detection"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": "unknown",
+      "study_regime": [
+        "benchmark"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 2,
+        "question": 2,
+        "behavior": 6,
+        "comparison": 3,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "anomaly_detection",
+          "calibration",
+          "event_classification",
+          "reconstruction",
+          "simulation_and_analysis"
+        ],
+        "models": [
+          "Autoencoder",
+          "Quantum_Hybrid",
+          "Symbolic_Linear",
+          "Transformer"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "model_representations",
+          "sim_data_discrepancy",
+          "subgroup_behavior"
+        ],
+        "datasets": [
+          "LHC Olympics",
+          "Zenodo"
+        ],
+        "study_regime": [
+          "benchmark"
+        ],
+        "access": [
+          "code",
+          "data"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "model_representations",
+        "sim_data_discrepancy",
+        "subgroup_behavior"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/deanbrand/QSVAE"
+      ],
+      "model_weight_links": "unknown",
+      "updated_in_last_run": true
+    },
+    {
+      "rank": 70,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/2605.21789",
+      "title": "Patch Hierarchical Attention Transformer for Efficient Particle Jet Tagging",
+      "topics": [
+        "trigger"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "benchmark",
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 9,
+        "access": 3,
+        "question": 1,
+        "behavior": 7,
+        "comparison": 2,
+        "coverage": 2
+      },
+      "groups": {
+        "physics_problems": [
+          "energy_momentum_regression",
+          "event_classification",
+          "jet_tagging",
+          "reconstruction",
+          "simulation_and_analysis",
+          "trigger"
+        ],
+        "models": [
+          "CNN",
+          "DNN_MLP",
+          "DeepSets_PointCloud",
+          "GNN",
+          "Transformer"
+        ],
+        "study_regime": [
+          "benchmark",
+          "lhc_simulation"
+        ],
+        "datasets": [
+          "JetClass",
+          "Zenodo"
+        ],
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "behavior_signals": [
+          "ablation_experiment",
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "input_perturbation",
+          "learned_physics_relations",
+          "model_representations"
+        ],
+        "access": [
+          "code",
+          "data",
+          "weights"
+        ]
+      },
+      "behavior_signal_categories": [
+        "ablation_experiment",
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "input_perturbation",
+        "learned_physics_relations",
+        "model_representations"
+      ],
+      "dataset_links": [
+        "https://doi.org/10.5281/zenodo.2603256",
+        "https://doi.org/10.5281/zenodo.3164691",
+        "https://doi.org/10.5281/zenodo.3602260"
+      ],
+      "code_links": [
+        "https://github.com/aaronw5/PHAT-JeT"
+      ],
+      "model_weight_links": [
+        "https://doi.org/10.5281/zenodo.2603256",
+        "https://doi.org/10.5281/zenodo.3164691",
+        "https://doi.org/10.5281/zenodo.3602260"
+      ],
+      "updated_in_last_run": false
+    },
+    {
+      "rank": 71,
+      "lane": "behavior_signals",
+      "url": "https://arxiv.org/abs/1912.06794",
+      "title": "Calorimetry with deep learning: particle simulation and reconstruction for collider physics",
+      "topics": [
+        "energy_momentum_regression"
+      ],
+      "scope": "pdf",
+      "fulltext_status": "fulltext_pdf",
+      "experiments": [
+        "ATLAS",
+        "CMS"
+      ],
+      "study_regime": [
+        "lhc_simulation"
+      ],
+      "axes": {
+        "behavior_signals": 8,
+        "access": 1,
+        "question": 2,
+        "behavior": 5,
+        "comparison": 1,
+        "coverage": 2
+      },
+      "groups": {
+        "experiments": [
+          "ATLAS",
+          "CMS"
+        ],
+        "physics_problems": [
+          "energy_momentum_regression",
+          "jet_tagging",
+          "particle_identification",
+          "reconstruction",
+          "simulation_and_analysis",
+          "tracking",
+          "trigger"
+        ],
+        "behavior_signals": [
+          "author_limitations",
+          "conditional_variation",
+          "error_analysis",
+          "feature_sensitivity",
+          "generalization_issues",
+          "model_representations",
+          "subgroup_behavior",
+          "unexpected_results"
+        ],
+        "models": [
+          "BDT",
+          "CNN",
+          "DNN_MLP",
+          "Generative_Flow_Diffusion",
+          "Transformer"
+        ],
+        "study_regime": [
+          "lhc_simulation"
+        ],
+        "access": [
+          "code"
+        ]
+      },
+      "behavior_signal_categories": [
+        "author_limitations",
+        "conditional_variation",
+        "error_analysis",
+        "feature_sensitivity",
+        "generalization_issues",
+        "model_representations",
+        "subgroup_behavior",
+        "unexpected_results"
+      ],
+      "dataset_links": "unknown",
+      "code_links": [
+        "https://github.com/",
+        "https://github.com/BucketOfFish/Triforce_CaloML"
+      ],
       "model_weight_links": "unknown",
       "updated_in_last_run": true
     }
