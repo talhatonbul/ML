@@ -79,6 +79,7 @@ jobs:
           LIMIT: ${{ inputs.limit || 50 }}
           MINUTES: ${{ inputs.minutes || 10 }}
           MODE: ${{ inputs.mode || 'mixed' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 literature/collect.py --limit "$LIMIT" --minutes "$MINUTES" --mode "$MODE"
       - name: Save public metadata only
         run: |

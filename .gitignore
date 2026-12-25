@@ -1,0 +1,9 @@
+# Python & temporary artifacts
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Private AI research agent archive (must NEVER be uploaded to public GitHub)
+lhc_research_archive/
+.private_research_archive/
+private_archive/
