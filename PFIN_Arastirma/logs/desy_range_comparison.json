@@ -1,0 +1,128 @@
+{
+  "desy_url": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+  "zenodo_url": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+  "compared_bytes": 10207904,
+  "compared_ranges": [
+    {
+      "start": 0,
+      "end": 524287,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 524288,
+      "end": 1048575,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 2097152,
+      "end": 2621439,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 85983232,
+      "end": 86507519,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 86507520,
+      "end": 87031807,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 87031808,
+      "end": 87556095,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 125304832,
+      "end": 125829119,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 172490752,
+      "end": 173015039,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 173015040,
+      "end": 173539327,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 173539328,
+      "end": 174063615,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 237502464,
+      "end": 238026751,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 258998272,
+      "end": 259522559,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 259522560,
+      "end": 260046847,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 260046848,
+      "end": 260571135,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 260571136,
+      "end": 261095423,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 261095424,
+      "end": 261619711,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 345505792,
+      "end": 346030079,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 346554368,
+      "end": 347078655,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 347078656,
+      "end": 347602943,
+      "bytes": 524288,
+      "same": true
+    },
+    {
+      "start": 347602944,
+      "end": 347849375,
+      "bytes": 246432,
+      "same": true
+    }
+  ],
+  "all_zenodo_pilot_ranges_matched": true
+}

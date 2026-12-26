@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "pilot_rows": 19000,
+  "distinct_pilot_jets": 1000,
+  "independent_baseline_jets": 3000,
+  "conditions": [
+    "B0",
+    "E1",
+    "E2",
+    "E3",
+    "P",
+    "D",
+    "R_E1_full",
+    "R_E3_AB",
+    "R_E3_other",
+    "R_P_AB",
+    "R_P_nodes",
+    "R_P_edges",
+    "R_full",
+    "padding",
+    "random_one",
+    "random_many",
+    "random_neighbors",
+    "E1_energy",
+    "E3_energy"
+  ],
+  "distinct_raw_momentum_rows": 4000,
+  "tested_padding_jets": 727,
+  "equal_desy_zenodo_bytes": 10207904
+}

@@ -1,0 +1,22 @@
+C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\stage4_run.py:248: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:214.)
+  same_pair = ~torch.from_numpy(m.energy_pair_differs.to_numpy())
+Stage 4: 16/12000 analysis jets
+Stage 4: 656/12000 analysis jets
+Stage 4: 1296/12000 analysis jets
+Stage 4: 1936/12000 analysis jets
+Stage 4: 2576/12000 analysis jets
+Stage 4: 3216/12000 analysis jets
+Stage 4: 3856/12000 analysis jets
+Stage 4: 4496/12000 analysis jets
+Stage 4: 5136/12000 analysis jets
+Stage 4: 5776/12000 analysis jets
+Stage 4: 6416/12000 analysis jets
+Stage 4: 7056/12000 analysis jets
+Stage 4: 7696/12000 analysis jets
+Stage 4: 8336/12000 analysis jets
+Stage 4: 8976/12000 analysis jets
+Stage 4: 9616/12000 analysis jets
+Stage 4: 10256/12000 analysis jets
+Stage 4: 10896/12000 analysis jets
+Stage 4: 11536/12000 analysis jets
+Stage 4: 12000/12000 analysis jets

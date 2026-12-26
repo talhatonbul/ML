@@ -1,0 +1,1311 @@
+{
+  "files": [
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/datasets/topdata/get_topdata.sh",
+      "bytes": 125,
+      "sha256": "ca8a93efaebda4cda84ae3234478c53b55aaa31fa63ce2787498d08c7e62c851",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/datasets/topdata/get_topdata.sh",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "69149ddfa3f6f953d74c55795cc79018bcc4a67b"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/datasets/topdata/topdata_preprocess.py",
+      "bytes": 4521,
+      "sha256": "b8746a0c0f7bce06f8826bb497b4876c6d9fcaa6aeb3b521d9328a040d2b9646",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/datasets/topdata/topdata_preprocess.py",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "6780ddc7243f4010d1cd4ad93a7d068e8ee6224b"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/evaluation/EvalTools.py",
+      "bytes": 37125,
+      "sha256": "b60592f7c6ade2cc5be108a3e4d90742456d3b74e4e1c66d1d64573e4e92de50",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/evaluation/EvalTools.py",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "ffdd093f45e26a6ae12c66c9a61a0f4b6097d02c"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/evaluation/PFIN-Explorer.ipynb",
+      "bytes": 173549,
+      "sha256": "0395f62d7d72820fafb41337f8e471a98f6bfdf901d9ab7018578dc7bdb757d2",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/evaluation/PFIN-Explorer.ipynb",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "cdca401637980ba266447979083608dc83cc52a6"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/model/PFINDataset.py",
+      "bytes": 8364,
+      "sha256": "44126e1f9d243a36b56a4b212fc512562d9787b844f97a08a18bb179232b616c",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/model/PFINDataset.py",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "27f48c098a7fcb2d5f23698959ba1c6941e6f5b0"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/model/trained_model_dicts/UQPFIN_topdata_nominal_1.0_baseline.json",
+      "bytes": 594,
+      "sha256": "0bce02d4f5a91669d3703c4899be30ef1437134aab476b5d154b47be0420e21c",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/model/trained_model_dicts/UQPFIN_topdata_nominal_1.0_baseline.json",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "11cac74f24efc9b95965918667df5874d9d22881"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/model/trained_models/UQPFIN_best_topdata_nominal_1.0_baseline",
+      "bytes": 395479,
+      "sha256": "91988408da67f9218417e5bf42ac32991b610538dc010670df7f429cd57430b8",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/model/trained_models/UQPFIN_best_topdata_nominal_1.0_baseline",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "f1edee53c9915e3c2d58f1060c2659c43c0b8d7f"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/model/UQPFIN.py",
+      "bytes": 12809,
+      "sha256": "9a75336022a9299a1171a9c80ee155ddb416759d10a9e28a7f568316e39e0442",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/model/UQPFIN.py",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "b668ec83d13e9dfbf35e940d63ec60f12c5dd124"
+    },
+    {
+      "path": "sources/2796c575b207b34d5833ee24e69011e6660132ba/README.md",
+      "bytes": 5545,
+      "sha256": "9329526e08b2a7be8fe7c1b83ce29d8e9fabdc71a99e8e464a071d8ccb968984",
+      "source": "https://raw.githubusercontent.com/FAIR4HEP/PFIN4UQAD/2796c575b207b34d5833ee24e69011e6660132ba/README.md",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba",
+      "verified_git_blob": "941e1496f94e992d4deacbc4cd1149fecc57688d"
+    },
+    {
+      "path": "models/UQPFIN_best_topdata_nominal_1.0_baseline",
+      "bytes": 395479,
+      "sha256": "91988408da67f9218417e5bf42ac32991b610538dc010670df7f429cd57430b8",
+      "source": "local copy of pinned UQPFIN_best_topdata_nominal_1.0_baseline",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba"
+    },
+    {
+      "path": "sources/github_tree.json",
+      "bytes": 99915,
+      "sha256": "b5b6b7ce1fa19576998ffe8783817519c381959064d3a9dc875bd7e8286fa535",
+      "source": "https://api.github.com/repos/FAIR4HEP/PFIN4UQAD/git/trees/2796c575b207b34d5833ee24e69011e6660132ba?recursive=1",
+      "revision": "2796c575b207b34d5833ee24e69011e6660132ba"
+    },
+    {
+      "path": "sources/zenodo_2603256.json",
+      "bytes": 6123,
+      "sha256": "4faa1dae2125dee7e9126f4943e89add4326ad78a977cff544071652b0040c63",
+      "source": "https://zenodo.org/api/records/2603256",
+      "revision": "v0 (2018_03_27)"
+    },
+    {
+      "path": "sources/desy_share.html",
+      "bytes": 71762,
+      "sha256": "c5564c18b9eceac04d0845b16881745affb18bf7e8b9dc2f9d018f5b96d1a97e",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6",
+      "revision": "v0"
+    },
+    {
+      "path": "sources/hf_dataset.json",
+      "bytes": 1466,
+      "sha256": "edad9c85eed73806589f90bf7b923412236cd9f5ee85cccdc2ac958da4d1a5fb",
+      "source": "https://huggingface.co/api/datasets/dl4phys/top_tagging",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142"
+    },
+    {
+      "path": "sources/hf_tree.json",
+      "bytes": 2131,
+      "sha256": "aab863094dc2a284b42a7b7bfbb2280fd9ff06f96874f8e955295a4c7b257039",
+      "source": "https://huggingface.co/api/datasets/dl4phys/top_tagging/tree/61ff60cb76c1fabef90bc8013587f0fb6a4fa142?expand=true",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142"
+    },
+    {
+      "path": "sources/hf_data_card.md",
+      "bytes": 4232,
+      "sha256": "324d50ae86d699b7721ca201b6654bab37e0ec9b8d395474969ec1c58b7e4cda",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/raw/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/README.md",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142"
+    },
+    {
+      "path": "data/ranges/hdf5/0-524287.part",
+      "bytes": 524288,
+      "sha256": "2f33f0ffa5a3ddcd51710aa82d995d1057551f12f761d68e6467a869519420b6",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "0-524287"
+    },
+    {
+      "path": "data/ranges/hdf5/125304832-125829119.part",
+      "bytes": 524288,
+      "sha256": "c600b3daa05fcb79f1836d2ccfffeea88d05c2dd0de556080ff49b41653bc05d",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "125304832-125829119"
+    },
+    {
+      "path": "data/ranges/hdf5/172490752-173015039.part",
+      "bytes": 524288,
+      "sha256": "430ef494005b5dce169567f25e6e88da9f9816c0a736b7993b1eacf6e0561a0b",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "172490752-173015039"
+    },
+    {
+      "path": "data/ranges/hdf5/173015040-173539327.part",
+      "bytes": 524288,
+      "sha256": "289fca3dd316d0bc3173efde78380f839fc099caae8de67327861d3e0ce5077d",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "173015040-173539327"
+    },
+    {
+      "path": "data/ranges/hdf5/173539328-174063615.part",
+      "bytes": 524288,
+      "sha256": "ef7a6cc035cd4b84da854246ec4ce21c49fb1be688ae1f4ab922934600343b3b",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "173539328-174063615"
+    },
+    {
+      "path": "data/ranges/hdf5/2097152-2621439.part",
+      "bytes": 524288,
+      "sha256": "d7ef1ba713f650ea1f0c2ac0c128143f081405e057f5cdd09155ecfdf40148e9",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "2097152-2621439"
+    },
+    {
+      "path": "data/ranges/hdf5/237502464-238026751.part",
+      "bytes": 524288,
+      "sha256": "d92abf40f239e1109bcb25ff6ec2c883eccebbd59e458ac2308fd4390cf844fd",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "237502464-238026751"
+    },
+    {
+      "path": "data/ranges/hdf5/258998272-259522559.part",
+      "bytes": 524288,
+      "sha256": "9f7037d30b818d6649bad4784e6a5b60e1e215c98f52123eac672611b3342cc2",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "258998272-259522559"
+    },
+    {
+      "path": "data/ranges/hdf5/259522560-260046847.part",
+      "bytes": 524288,
+      "sha256": "daeaa1b1110b1126631b2524caee5036f41fef215e615340b5747ceb1a7a3c6e",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "259522560-260046847"
+    },
+    {
+      "path": "data/ranges/hdf5/260046848-260571135.part",
+      "bytes": 524288,
+      "sha256": "8995c8687be8910b9b5d09ffea0945d6e03a4a42af6c600ecca52ca12c9bfa55",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "260046848-260571135"
+    },
+    {
+      "path": "data/ranges/hdf5/260571136-261095423.part",
+      "bytes": 524288,
+      "sha256": "cdc1eb10365032a8143ff925eb8822e13305a43e729a65eda6e634ca16942689",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "260571136-261095423"
+    },
+    {
+      "path": "data/ranges/hdf5/261095424-261619711.part",
+      "bytes": 524288,
+      "sha256": "aaf0522a48c356905857735c42844c312cf857040df884f9a918f235a036b247",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "261095424-261619711"
+    },
+    {
+      "path": "data/ranges/hdf5/345505792-346030079.part",
+      "bytes": 524288,
+      "sha256": "028ed5c50634b02bb76720a400e4e5b33f8f9e1d0830be1172f0c40e7da28ff2",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "345505792-346030079"
+    },
+    {
+      "path": "data/ranges/hdf5/346554368-347078655.part",
+      "bytes": 524288,
+      "sha256": "2ddb0e2ffe3cc8b2571fd506a8e522458da2ad0cb1b36fb9e2baf94f49232001",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "346554368-347078655"
+    },
+    {
+      "path": "data/ranges/hdf5/347078656-347602943.part",
+      "bytes": 524288,
+      "sha256": "d5938d3c9a47e3a8afeac22e9acac3215a7e1e6305c43df6b860387c932b4af0",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "347078656-347602943"
+    },
+    {
+      "path": "data/ranges/hdf5/347602944-347849375.part",
+      "bytes": 246432,
+      "sha256": "a09fb3b9ddf2078ccab5a0f98a7686ea56567c4347e39b3314bfe6cb283dc69f",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "347602944-347849375"
+    },
+    {
+      "path": "data/ranges/hdf5/524288-1048575.part",
+      "bytes": 524288,
+      "sha256": "b8b1c8361f7475a728bce804079ed66b331ed6c87a19dc6e98937c76308eb956",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "524288-1048575"
+    },
+    {
+      "path": "data/ranges/hdf5/85983232-86507519.part",
+      "bytes": 524288,
+      "sha256": "704a8430bdfaf299fd45f2598fd7afcff7221be677ff068e2684fcd0ad01d4a8",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "85983232-86507519"
+    },
+    {
+      "path": "data/ranges/hdf5/86507520-87031807.part",
+      "bytes": 524288,
+      "sha256": "2493f94fc9282a56f4568f8f691827a46db0591e452e51d92f445a45ff29a1ed",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "86507520-87031807"
+    },
+    {
+      "path": "data/ranges/hdf5/87031808-87556095.part",
+      "bytes": 524288,
+      "sha256": "0d673f2482b3dc2478fce88db306b98568fd0fd6dc50e4f334b52c8e6a7bd5c7",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "87031808-87556095"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/0-524287.part",
+      "bytes": 524288,
+      "sha256": "2f33f0ffa5a3ddcd51710aa82d995d1057551f12f761d68e6467a869519420b6",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "0-524287"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/125304832-125829119.part",
+      "bytes": 524288,
+      "sha256": "c600b3daa05fcb79f1836d2ccfffeea88d05c2dd0de556080ff49b41653bc05d",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "125304832-125829119"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/172490752-173015039.part",
+      "bytes": 524288,
+      "sha256": "430ef494005b5dce169567f25e6e88da9f9816c0a736b7993b1eacf6e0561a0b",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "172490752-173015039"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/173015040-173539327.part",
+      "bytes": 524288,
+      "sha256": "289fca3dd316d0bc3173efde78380f839fc099caae8de67327861d3e0ce5077d",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "173015040-173539327"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/173539328-174063615.part",
+      "bytes": 524288,
+      "sha256": "ef7a6cc035cd4b84da854246ec4ce21c49fb1be688ae1f4ab922934600343b3b",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "173539328-174063615"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/2097152-2621439.part",
+      "bytes": 524288,
+      "sha256": "d7ef1ba713f650ea1f0c2ac0c128143f081405e057f5cdd09155ecfdf40148e9",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "2097152-2621439"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/237502464-238026751.part",
+      "bytes": 524288,
+      "sha256": "d92abf40f239e1109bcb25ff6ec2c883eccebbd59e458ac2308fd4390cf844fd",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "237502464-238026751"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/258998272-259522559.part",
+      "bytes": 524288,
+      "sha256": "9f7037d30b818d6649bad4784e6a5b60e1e215c98f52123eac672611b3342cc2",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "258998272-259522559"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/259522560-260046847.part",
+      "bytes": 524288,
+      "sha256": "daeaa1b1110b1126631b2524caee5036f41fef215e615340b5747ceb1a7a3c6e",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "259522560-260046847"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/260046848-260571135.part",
+      "bytes": 524288,
+      "sha256": "8995c8687be8910b9b5d09ffea0945d6e03a4a42af6c600ecca52ca12c9bfa55",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "260046848-260571135"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/260571136-261095423.part",
+      "bytes": 524288,
+      "sha256": "cdc1eb10365032a8143ff925eb8822e13305a43e729a65eda6e634ca16942689",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "260571136-261095423"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/261095424-261619711.part",
+      "bytes": 524288,
+      "sha256": "aaf0522a48c356905857735c42844c312cf857040df884f9a918f235a036b247",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "261095424-261619711"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/345505792-346030079.part",
+      "bytes": 524288,
+      "sha256": "028ed5c50634b02bb76720a400e4e5b33f8f9e1d0830be1172f0c40e7da28ff2",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "345505792-346030079"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/346554368-347078655.part",
+      "bytes": 524288,
+      "sha256": "2ddb0e2ffe3cc8b2571fd506a8e522458da2ad0cb1b36fb9e2baf94f49232001",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "346554368-347078655"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/347078656-347602943.part",
+      "bytes": 524288,
+      "sha256": "d5938d3c9a47e3a8afeac22e9acac3215a7e1e6305c43df6b860387c932b4af0",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "347078656-347602943"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/347602944-347849375.part",
+      "bytes": 246432,
+      "sha256": "a09fb3b9ddf2078ccab5a0f98a7686ea56567c4347e39b3314bfe6cb283dc69f",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "347602944-347849375"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/524288-1048575.part",
+      "bytes": 524288,
+      "sha256": "b8b1c8361f7475a728bce804079ed66b331ed6c87a19dc6e98937c76308eb956",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "524288-1048575"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/85983232-86507519.part",
+      "bytes": 524288,
+      "sha256": "704a8430bdfaf299fd45f2598fd7afcff7221be677ff068e2684fcd0ad01d4a8",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "85983232-86507519"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/86507520-87031807.part",
+      "bytes": 524288,
+      "sha256": "2493f94fc9282a56f4568f8f691827a46db0591e452e51d92f445a45ff29a1ed",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "86507520-87031807"
+    },
+    {
+      "path": "data/ranges/desy_hdf5/87031808-87556095.part",
+      "bytes": 524288,
+      "sha256": "0d673f2482b3dc2478fce88db306b98568fd0fd6dc50e4f334b52c8e6a7bd5c7",
+      "source": "https://desycloud.desy.de/index.php/s/llbX3zpLhazgPJ6/download?path=%2F&files=test.h5",
+      "revision": "v0",
+      "inclusive_range": "87031808-87556095"
+    },
+    {
+      "path": "data/ranges/parquet/0-524287.part",
+      "bytes": 524288,
+      "sha256": "c8f53ec078c65ddc14c8ee8180198cc12ed27c5eb2573871aba790cfbb762a49",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "0-524287"
+    },
+    {
+      "path": "data/ranges/parquet/1048576-1572863.part",
+      "bytes": 524288,
+      "sha256": "0e94f052c3f2e2eeca23390f8349093528106b230e904a59f431919c2ce42546",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "1048576-1572863"
+    },
+    {
+      "path": "data/ranges/parquet/10485760-11010047.part",
+      "bytes": 524288,
+      "sha256": "81cd5397edf98b3dc5e1f322d47f5eabfb3150201719f5aefbf5a5e7bb3f23aa",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "10485760-11010047"
+    },
+    {
+      "path": "data/ranges/parquet/11010048-11534335.part",
+      "bytes": 524288,
+      "sha256": "1ea72d7f06809c6563f8ce931b37377ccf5bda1f431f6c68d9cf25cf15f21d4d",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "11010048-11534335"
+    },
+    {
+      "path": "data/ranges/parquet/11534336-12058623.part",
+      "bytes": 524288,
+      "sha256": "38c609d25f7910738198f8e61b4c6cdf726ff33551bc6c0f9a1d0d790f26bba3",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "11534336-12058623"
+    },
+    {
+      "path": "data/ranges/parquet/12058624-12582911.part",
+      "bytes": 524288,
+      "sha256": "93da5521a4a0ee6af1a0cbac9a1d908c59c04f4884d4c1aa3f4a7912de20eb19",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "12058624-12582911"
+    },
+    {
+      "path": "data/ranges/parquet/12582912-13107199.part",
+      "bytes": 524288,
+      "sha256": "500acee049408423d8fc0904a40b12fb8918e9314f5f1c2a7fc6922eaae024ca",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "12582912-13107199"
+    },
+    {
+      "path": "data/ranges/parquet/13107200-13631487.part",
+      "bytes": 524288,
+      "sha256": "f87c46658b9c1277ea0e0642675410bdff2649341bdc8c874db10c9cd52bbc4f",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "13107200-13631487"
+    },
+    {
+      "path": "data/ranges/parquet/13631488-14155775.part",
+      "bytes": 524288,
+      "sha256": "33e2b6048b89586fec0be2defbc03e550a7034cf2355f1c96eae470457f725e4",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "13631488-14155775"
+    },
+    {
+      "path": "data/ranges/parquet/14155776-14680063.part",
+      "bytes": 524288,
+      "sha256": "0e9af4775651f4f9f01437b03112e6fc336e2d8ce8ce0c9eb9a5b70129a8df14",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "14155776-14680063"
+    },
+    {
+      "path": "data/ranges/parquet/14680064-15204351.part",
+      "bytes": 524288,
+      "sha256": "79dab275e2d78d7134e3d6ba105f03f224c886127cbc89123b07261d8cadd015",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "14680064-15204351"
+    },
+    {
+      "path": "data/ranges/parquet/15204352-15728639.part",
+      "bytes": 524288,
+      "sha256": "0909bb10a9224fb88f1a5e10c04c896aad1e2f6b8e99760ab8cec9bbd3e9e987",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "15204352-15728639"
+    },
+    {
+      "path": "data/ranges/parquet/1572864-2097151.part",
+      "bytes": 524288,
+      "sha256": "1733e26c72ff6d7cf24d816004aaaf84aaf3b9deb742714918cd7c4f91098e8f",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "1572864-2097151"
+    },
+    {
+      "path": "data/ranges/parquet/15728640-16252927.part",
+      "bytes": 524288,
+      "sha256": "1433a1df34f328506d825db7207a8958e245ed774c1b32eb961bfb1828d87392",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "15728640-16252927"
+    },
+    {
+      "path": "data/ranges/parquet/16252928-16777215.part",
+      "bytes": 524288,
+      "sha256": "475ab2bd5dd82ab5e792d599af1d167cf7c6f458c3a2489f3a85f4ad53cffca2",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "16252928-16777215"
+    },
+    {
+      "path": "data/ranges/parquet/16777216-17301503.part",
+      "bytes": 524288,
+      "sha256": "be40489edab681be01455606ea6ba0ae3653c38fe3c344e1b09f7c0e796bee07",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "16777216-17301503"
+    },
+    {
+      "path": "data/ranges/parquet/17301504-17825791.part",
+      "bytes": 524288,
+      "sha256": "9f12a274d6d5e7e6603f4f09df10094c24cb3ec1a788c850b54fa1babc43bccc",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "17301504-17825791"
+    },
+    {
+      "path": "data/ranges/parquet/17825792-18350079.part",
+      "bytes": 524288,
+      "sha256": "1f77b47b07d49c2431450a2146ef23dcabf34c72a7590dccdbf51ff1947f133e",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "17825792-18350079"
+    },
+    {
+      "path": "data/ranges/parquet/18350080-18874367.part",
+      "bytes": 524288,
+      "sha256": "4d563077cd7e7f079c86c18f9e8d859a4cd2a6e49f2a65cb6c7b4be381e30262",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "18350080-18874367"
+    },
+    {
+      "path": "data/ranges/parquet/18874368-19398655.part",
+      "bytes": 524288,
+      "sha256": "85be819e6238d0771ec0920df32951bc2fc4c2431e141d9e6217aab1133849b8",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "18874368-19398655"
+    },
+    {
+      "path": "data/ranges/parquet/19398656-19922943.part",
+      "bytes": 524288,
+      "sha256": "4c0c99e824994df1caa0fc855a86ba2183cbd656e06167222e30d806c5d53415",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "19398656-19922943"
+    },
+    {
+      "path": "data/ranges/parquet/19922944-20447231.part",
+      "bytes": 524288,
+      "sha256": "0a4f8d10d250f0d92e5108bc4c5ee5c8991387dff5487300573301f91a4ee475",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "19922944-20447231"
+    },
+    {
+      "path": "data/ranges/parquet/2097152-2621439.part",
+      "bytes": 524288,
+      "sha256": "239fe619f95e3562978cc96893d3fc21f5a0e4eb38aca16c63dc2259666b12c0",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "2097152-2621439"
+    },
+    {
+      "path": "data/ranges/parquet/2621440-3145727.part",
+      "bytes": 524288,
+      "sha256": "c095f7820d64b2d1103561cfcef25dbe6a2cb3265f708ad68dfe30c462137ac9",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "2621440-3145727"
+    },
+    {
+      "path": "data/ranges/parquet/26738688-27262975.part",
+      "bytes": 524288,
+      "sha256": "3c6f49a735b40e0424c7b1670cdfdd6de16142e9002cdcdd9fa8207ebfc03729",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "26738688-27262975"
+    },
+    {
+      "path": "data/ranges/parquet/27262976-27787263.part",
+      "bytes": 524288,
+      "sha256": "1e16a791b8003d87f73288d72e55f0753a3488140f9e048348316d08ca39c5f0",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "27262976-27787263"
+    },
+    {
+      "path": "data/ranges/parquet/27787264-28311551.part",
+      "bytes": 524288,
+      "sha256": "35c296cdd576797c883b34072cc1d8704101ff906fdf1b597409054679a5deb8",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "27787264-28311551"
+    },
+    {
+      "path": "data/ranges/parquet/28311552-28835839.part",
+      "bytes": 524288,
+      "sha256": "473a6bfdd568932ad1c34313fb4ce984884fa1b28f5cd847ae12bbc8ad72d242",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "28311552-28835839"
+    },
+    {
+      "path": "data/ranges/parquet/28835840-29360127.part",
+      "bytes": 524288,
+      "sha256": "6ab5448b80453c5f1271003e952e3bd83ce290032210dcf89ad56f070262e435",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "28835840-29360127"
+    },
+    {
+      "path": "data/ranges/parquet/3145728-3670015.part",
+      "bytes": 524288,
+      "sha256": "072f7bb83c48423c865a68788f6336096230c514767be9e0545180b59c0f18b5",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "3145728-3670015"
+    },
+    {
+      "path": "data/ranges/parquet/35651584-36175871.part",
+      "bytes": 524288,
+      "sha256": "8186d4b6526e92b63ff571bfe9f01d2516a4da16873bd2c6c9bc515a115e6bd1",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "35651584-36175871"
+    },
+    {
+      "path": "data/ranges/parquet/36175872-36700159.part",
+      "bytes": 524288,
+      "sha256": "b64746f80921cf99705a151b899c653de7dd1375eef197a54dffa1c0db0b8cb0",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "36175872-36700159"
+    },
+    {
+      "path": "data/ranges/parquet/3670016-4194303.part",
+      "bytes": 524288,
+      "sha256": "9b21bcc1a6541a48ce0a6b6bc48b201105a0f4b5918e3e8b3bb484fed6b5c782",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "3670016-4194303"
+    },
+    {
+      "path": "data/ranges/parquet/36700160-37224447.part",
+      "bytes": 524288,
+      "sha256": "de8a7fd62ad20844110cbf821c0588d86c26b210d231dac5e586a8a09e99237d",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "36700160-37224447"
+    },
+    {
+      "path": "data/ranges/parquet/37224448-37748735.part",
+      "bytes": 524288,
+      "sha256": "8b1011f6ed91d4b9e24ce6586c9156ca0e2b1ecd402158db42d4193a0de7f370",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "37224448-37748735"
+    },
+    {
+      "path": "data/ranges/parquet/37748736-38273023.part",
+      "bytes": 524288,
+      "sha256": "7ca8d553068991d99315f9346c1c39a75eed97762f3f695081cb18323cb06378",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "37748736-38273023"
+    },
+    {
+      "path": "data/ranges/parquet/4194304-4718591.part",
+      "bytes": 524288,
+      "sha256": "0a7b0dd4ca56201642ff152173124b07bd3ca7c1d0588ea44484bec8ec6a70b2",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "4194304-4718591"
+    },
+    {
+      "path": "data/ranges/parquet/44564480-45088767.part",
+      "bytes": 524288,
+      "sha256": "53cb6f44a3a4be8492f4af267b878c3c944913a4b98a4be65b123ba2780a06ff",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "44564480-45088767"
+    },
+    {
+      "path": "data/ranges/parquet/45088768-45613055.part",
+      "bytes": 524288,
+      "sha256": "49c02b990ada035d074201ef05bb4f2ef5a3e725b4c16d5622c0d27a53a7d2b4",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "45088768-45613055"
+    },
+    {
+      "path": "data/ranges/parquet/45613056-46137343.part",
+      "bytes": 524288,
+      "sha256": "2c6b6913acf773dc7d8585e7b708734263596b0dd59ecfdcc9740949a5543ee8",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "45613056-46137343"
+    },
+    {
+      "path": "data/ranges/parquet/46137344-46661631.part",
+      "bytes": 524288,
+      "sha256": "5a8e451ba2c50f0214671dd06555443aad5566fd39c1adac3e31eca9226ad49d",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "46137344-46661631"
+    },
+    {
+      "path": "data/ranges/parquet/46661632-47185919.part",
+      "bytes": 524288,
+      "sha256": "b6ee41d9070d48e4e45fe6fdea9fa59f90f7b8e18c205ec81f94fc5273a12675",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "46661632-47185919"
+    },
+    {
+      "path": "data/ranges/parquet/4718592-5242879.part",
+      "bytes": 524288,
+      "sha256": "d707f9119bc99f19642e38c980491c8b4e6d9035626ba18ceeb5bacb0f99ede9",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "4718592-5242879"
+    },
+    {
+      "path": "data/ranges/parquet/508559360-508996735.part",
+      "bytes": 437376,
+      "sha256": "89f1dc781bf137b4f9ae45d9154ada9f6fa48a4b13137bc884f8d3eb5fbbc4ab",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "508559360-508996735"
+    },
+    {
+      "path": "data/ranges/parquet/524288-1048575.part",
+      "bytes": 524288,
+      "sha256": "451a0de0277188b7ce217cca76d773845fb266fb0475e4de5c7481ff1c3d0157",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "524288-1048575"
+    },
+    {
+      "path": "data/ranges/parquet/5242880-5767167.part",
+      "bytes": 524288,
+      "sha256": "8515ef2184bd95048265194897a860e9b0eea9622a72da5134d0691624dc50e2",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "5242880-5767167"
+    },
+    {
+      "path": "data/ranges/parquet/53477376-54001663.part",
+      "bytes": 524288,
+      "sha256": "4118863d63994e15a4fb4c2f2fcb47b5c0cd18226a0501712f01b2b3ea360f16",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "53477376-54001663"
+    },
+    {
+      "path": "data/ranges/parquet/54001664-54525951.part",
+      "bytes": 524288,
+      "sha256": "5660b1bb8475044b590c07eecf58c4a224cfebd544c15b301440fc7e48dd9b87",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "54001664-54525951"
+    },
+    {
+      "path": "data/ranges/parquet/54525952-55050239.part",
+      "bytes": 524288,
+      "sha256": "ffad5f551df51162fb0a104b10ce324bc3bc25226c7f367c18d1c45fde84b818",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "54525952-55050239"
+    },
+    {
+      "path": "data/ranges/parquet/55050240-55574527.part",
+      "bytes": 524288,
+      "sha256": "2c85c5ec67c06e96ddaf918671e8f038fec5d14de144f6ed180318e316bf70e8",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "55050240-55574527"
+    },
+    {
+      "path": "data/ranges/parquet/55574528-56098815.part",
+      "bytes": 524288,
+      "sha256": "765b0b40a2a23e780a68a6709326260dca400cefdae157ecb67ded739738640e",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "55574528-56098815"
+    },
+    {
+      "path": "data/ranges/parquet/5767168-6291455.part",
+      "bytes": 524288,
+      "sha256": "9c0a94eb504e41c77a452e9f13ccbac4127683c798f59b0f8e3ecba9de3408f1",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "5767168-6291455"
+    },
+    {
+      "path": "data/ranges/parquet/62390272-62914559.part",
+      "bytes": 524288,
+      "sha256": "1a7b3c13ddf9dc0475fca8e17fa9f0ae2cb7b7070995aa18b3ee1ba32d907633",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "62390272-62914559"
+    },
+    {
+      "path": "data/ranges/parquet/6291456-6815743.part",
+      "bytes": 524288,
+      "sha256": "03dda0e528a68c8248459334543a9426ceea24902e7d3222bcb673b6433c90d0",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "6291456-6815743"
+    },
+    {
+      "path": "data/ranges/parquet/62914560-63438847.part",
+      "bytes": 524288,
+      "sha256": "cacfcb76dd17b7a47994d1dc46664b13313a5aaf1a9685bfb856f1904ff0e374",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "62914560-63438847"
+    },
+    {
+      "path": "data/ranges/parquet/63438848-63963135.part",
+      "bytes": 524288,
+      "sha256": "34fc323bf7e97525d685f0b25b9acb1ffb4ecb5e4628d8f6575adce64fcfb286",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "63438848-63963135"
+    },
+    {
+      "path": "data/ranges/parquet/6815744-7340031.part",
+      "bytes": 524288,
+      "sha256": "870e1d7b78b01dd4cbb494fd8d7d89575caff9b4adcf5f6b0d99e63d9ced88c0",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "6815744-7340031"
+    },
+    {
+      "path": "data/ranges/parquet/7340032-7864319.part",
+      "bytes": 524288,
+      "sha256": "9124a604d063499af3228cf682b9363f2a4dd218aa40fa1fbde6cf973510627c",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "7340032-7864319"
+    },
+    {
+      "path": "data/ranges/parquet/7864320-8388607.part",
+      "bytes": 524288,
+      "sha256": "f0bd7a066eca1f8b050c7ab4b679108b8bc776b99914cc9aa764457ea12c563e",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "7864320-8388607"
+    },
+    {
+      "path": "data/ranges/parquet/8388608-8912895.part",
+      "bytes": 524288,
+      "sha256": "e98e697181baee1ca202eadfaa8a69412f9c6d1c682c02a64d2e4633e4608e17",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "8388608-8912895"
+    },
+    {
+      "path": "data/ranges/parquet/8912896-9437183.part",
+      "bytes": 524288,
+      "sha256": "794d9bf0f7b29f0723d9e49297752f07f21c679374c725bb587317bc959c6f0d",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "8912896-9437183"
+    },
+    {
+      "path": "data/ranges/parquet/9437184-9961471.part",
+      "bytes": 524288,
+      "sha256": "e4fd196a6bd9fdcf8bd03c4eb4e96d0a7cea65788570b61286f948586009b872",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "9437184-9961471"
+    },
+    {
+      "path": "data/ranges/parquet/9961472-10485759.part",
+      "bytes": 524288,
+      "sha256": "f1f155735135b7c69d13c7ef1041132a4f2fd7a3bda53d02b37a0ba9aba04f5a",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "9961472-10485759"
+    },
+    {
+      "path": "tmp/test_footer_tail.part",
+      "bytes": 8,
+      "sha256": "f80fca7823001c33dad27c5794a225b31c0cb9a818e4d6a0d11c4237e0dbb9ff",
+      "source": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+      "revision": "61ff60cb76c1fabef90bc8013587f0fb6a4fa142",
+      "inclusive_range": "508996728-508996735"
+    },
+    {
+      "path": "tmp/zenodo_header.part",
+      "bytes": 8,
+      "sha256": "4ca2915fde0a9d1d5dd59e6f6e535c04337c9b4f05dbb4b38af0a5db3c50f933",
+      "source": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+      "revision": "v0 (2018_03_27)",
+      "inclusive_range": "0-7"
+    },
+    {
+      "path": "data/test_pilot_raw.parquet",
+      "bytes": 6138821,
+      "sha256": "e19b0b0159dea226eaff211c446faa3485789077eb9a801dd8a8156b44ab61b8",
+      "source": "Local selected columns from Zenodo HDF5 pilot windows"
+    },
+    {
+      "path": "data/test_pilot_processed.h5",
+      "bytes": 10960096,
+      "sha256": "881a03dee7bb63d3773d67458ee40d2ab5f7e10e7a03c45d83792ae31f3b9c03",
+      "source": "Local field computation using pinned TopData preprocessing"
+    }
+  ],
+  "pip_cached_wheel_archives": [
+    {
+      "path": "cache/http-v2/0/4/4/e/d/044edf3d8be70c063b87f10c3ace73949815b83ec10cc3d05f191ae5.body",
+      "bytes": 510583,
+      "sha256": "0c24d825592f8dee23e9fc869d7a129456481f6e7708def3091d04f68efafde6",
+      "name": "narwhals",
+      "version": "2.31.0",
+      "registry": "https://pypi.org/project/narwhals/2.31.0/"
+    },
+    {
+      "path": "cache/http-v2/0/7/6/0/8/07608e9949c1b543dbc3242f413b30bdee3c84b44c8d92dfe72f5db9.body",
+      "bytes": 2966198,
+      "sha256": "a1dedfe496cf57d0ff5f3874aaa87f618a61062e39d9cb6a8b809b87a8fe2ee9",
+      "name": "fonttools",
+      "version": "4.69.1",
+      "registry": "https://pypi.org/project/fonttools/4.69.1/"
+    },
+    {
+      "path": "cache/http-v2/0/f/c/e/1/0fce1c3a6f7e355e0fe3fc2057d0e5444ba303e78034f65c06b8296e.body",
+      "bytes": 3682141,
+      "sha256": "fb4555696340a0dceb16f48ae5b65479f6a92ca90190ffeafc41905f17f5e325",
+      "name": "hdf5plugin",
+      "version": "7.1.0",
+      "registry": "https://pypi.org/project/hdf5plugin/7.1.0/"
+    },
+    {
+      "path": "cache/http-v2/1/0/7/e/5/107e58cac6ec5c4f70c9e6c6585c1772bd284b8f4c3597a7f8332352.body",
+      "bytes": 234084,
+      "sha256": "6507a016976a75a15aee47809a34605de6244ccc056e6164bf9fb14b27eecad4",
+      "name": "contourpy",
+      "version": "1.4.0",
+      "registry": "https://pypi.org/project/contourpy/1.4.0/"
+    },
+    {
+      "path": "cache/http-v2/1/b/1/b/0/1b1b03ed31d325e1e6b3d05af609dd82977b1b42d7df9dbdcb250ee3.body",
+      "bytes": 32091,
+      "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "registry": "https://pypi.org/project/threadpoolctl/3.8.0/"
+    },
+    {
+      "path": "cache/http-v2/1/f/8/8/c/1f88c57e7eb274179a8763269f58541f25f817033a04d2ae0077a765.body",
+      "bytes": 29988292,
+      "sha256": "552752ccf60f7c7612862bb8c275d8b5b46a609a350180ba85882052159da2e4",
+      "name": "pyarrow",
+      "version": "27.0.0",
+      "registry": "https://pypi.org/project/pyarrow/27.0.0/"
+    },
+    {
+      "path": "cache/http-v2/2/0/a/c/5/20ac5679228fa5a5b29bb571484ef3922d4a9c28e1ce92cd8264c167.body",
+      "bytes": 1256108,
+      "sha256": "3e386e96793c8702ae83d17b853fb93d3e09ef82ec62722e61da5cd22376dcd8",
+      "name": "setuptools",
+      "version": "78.1.0",
+      "registry": "https://pypi.org/project/setuptools/78.1.0/"
+    },
+    {
+      "path": "cache/http-v2/2/a/1/d/0/2a1d094459f94dd699cdf626f455eefc8debe59f705038c6ec83cf64.body",
+      "bytes": 12573354,
+      "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68",
+      "name": "numpy",
+      "version": "2.5.5",
+      "registry": "https://pypi.org/project/numpy/2.5.5/"
+    },
+    {
+      "path": "cache/http-v2/2/b/1/d/2/2b1d293c3d18b4323770d2cd4fd26b0d9830fd0996d25d67d5bf7d2c.body",
+      "bytes": 92853,
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "name": "python_dateutil",
+      "version": "4.0.0",
+      "registry": "https://pypi.org/project/python_dateutil/4.0.0/"
+    },
+    {
+      "path": "cache/http-v2/3/d/2/3/a/3d23a5ad548471fdadffd54fe2363185ef4648db7c0bf11d16c83f16.body",
+      "bytes": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "registry": "https://pypi.org/project/mpmath/1.3.0/"
+    },
+    {
+      "path": "cache/http-v2/4/0/d/d/1/40dd1ddd968875b37da527b5cf84946a953d23b4599ad6051d2f650b.body",
+      "bytes": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "registry": "https://pypi.org/project/jinja2/3.1.6/"
+    },
+    {
+      "path": "cache/http-v2/4/4/5/7/9/445799ff7342598152dd161c913bd65eedbb6dcc1075ab3dcde34497.body",
+      "bytes": 8573387,
+      "sha256": "ee623d5083aea0b0aad57f4e87bc31986323a3b8be2512e70ad52d23a27d1920",
+      "name": "scikit_learn",
+      "version": "1.10.0",
+      "registry": "https://pypi.org/project/scikit_learn/1.10.0/"
+    },
+    {
+      "path": "cache/http-v2/4/f/0/4/5/4f04583835a042d34825bce39c007665f73399e85a4d067904dc0f76.body",
+      "bytes": 80326,
+      "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e",
+      "name": "tqdm",
+      "version": "4.70.2",
+      "registry": "https://pypi.org/project/tqdm/4.70.2/"
+    },
+    {
+      "path": "cache/http-v2/5/a/0/0/f/5a00f43491a8abf5be32464dacb5176f73341debc981169145de0bfa.body",
+      "bytes": 23377,
+      "sha256": "2e911c2918603f945c26ff21a3a838d12709223dc4ccf243407bce8b6e897b46",
+      "name": "torchinfo",
+      "version": "1.8.0",
+      "registry": "https://pypi.org/project/torchinfo/1.8.0/"
+    },
+    {
+      "path": "cache/http-v2/5/d/7/1/1/5d71129977527bd234477759f85c5a0f54727f0e8bdd9b183820246d.body",
+      "bytes": 22399,
+      "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "registry": "https://pypi.org/project/cloudpickle/3.1.3/"
+    },
+    {
+      "path": "cache/http-v2/5/d/e/7/4/5de74aa606aaf8588141cbe765382839ecb0982f091a947770ca6fa8.body",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "registry": "https://pypi.org/project/typing_extensions/4.16.0/"
+    },
+    {
+      "path": "cache/http-v2/6/c/6/e/e/6c6eeaf6757edbde690577822daacaba826c2b12ce67b57b33e8021d.body",
+      "bytes": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "name": "cycler",
+      "version": "0.12.1",
+      "registry": "https://pypi.org/project/cycler/0.12.1/"
+    },
+    {
+      "path": "cache/http-v2/6/e/9/5/e/6e95e98189bddf937993f3feb9469906abbc5e11ade1df01509091e4.body",
+      "bytes": 348210,
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "name": "tzdata",
+      "version": "2026.6",
+      "registry": "https://pypi.org/project/tzdata/2026.6/"
+    },
+    {
+      "path": "cache/http-v2/8/1/1/a/c/811acc7bc3c18a813b9c2d76ae97cfc0399639b38e2e79272c41058b.body",
+      "bytes": 140049,
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "name": "packaging",
+      "version": "26.4",
+      "registry": "https://pypi.org/project/packaging/26.4/"
+    },
+    {
+      "path": "cache/http-v2/8/7/8/a/c/878aca33a3985f3ba8cea259f3043b638a32bbdae4f379d773d30d2e.body",
+      "bytes": 2142205,
+      "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+      "name": "networkx",
+      "version": "3.7",
+      "registry": "https://pypi.org/project/networkx/3.7/"
+    },
+    {
+      "path": "cache/http-v2/8/e/2/9/8/8e298b3aad65bb2cb8b1efdc916061f3dfa86c293a27c0e424274bcd.body",
+      "bytes": 132039034,
+      "sha256": "ab73394017443d418755507c4a14558c4e3f8814ca15595448c4a75249cf9a30",
+      "name": "torch",
+      "version": "2.16.0+cpu",
+      "registry": "https://download.pytorch.org/whl/cpu/torch/"
+    },
+    {
+      "path": "cache/http-v2/9/6/6/a/d/966ad8fe5263c4fcd0e86d6037acbde3d5181563111087fc87c8186a.body",
+      "bytes": 7284777,
+      "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42",
+      "name": "pillow",
+      "version": "13.0.0",
+      "registry": "https://pypi.org/project/pillow/13.0.0/"
+    },
+    {
+      "path": "cache/http-v2/9/7/f/b/a/97fba4b3cffcbcf56dc6e77935071b6cf64bfeb13898d04dded3c426.body",
+      "bytes": 441183,
+      "sha256": "50c057d2928b337757944aff50d9da4f72666381f9f94f3684f490f1380bd3f7",
+      "name": "pypdf",
+      "version": "7.4.2",
+      "registry": "https://pypi.org/project/pypdf/7.4.2/"
+    },
+    {
+      "path": "cache/http-v2/9/d/b/3/2/9db32720d0d7691ba47872e3b028d66e9c424cae69a75cd7137fbbcc.body",
+      "bytes": 15113,
+      "sha256": "9a1abfdc021a164803f4d485104931fb8f8c1efd55bc6b748d2f5774e78b62c5",
+      "name": "markupsafe",
+      "version": "3.0.3",
+      "registry": "https://pypi.org/project/markupsafe/3.0.3/"
+    },
+    {
+      "path": "cache/http-v2/9/f/1/5/5/9f15568413f8e0a439c8179e012b36cc4169395b21d2fa088e76a951.body",
+      "bytes": 70758,
+      "sha256": "dc23390afe9f4ef9ac3bcc72a03a56eebbde03f4c571a32cb38f859cff9a6524",
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "registry": "https://pypi.org/project/kiwisolver/1.5.1/"
+    },
+    {
+      "path": "cache/http-v2/a/1/f/2/7/a1f273f438a07e867d4489cabc9551f6690a277b2895231e7ed57775.body",
+      "bytes": 10667825,
+      "sha256": "e76df95f47c5ea3b95267c0b7c155f0ee2837cdeb61d6404a593230ec3a20f3f",
+      "name": "pandas",
+      "version": "3.1.2",
+      "registry": "https://pypi.org/project/pandas/3.1.2/"
+    },
+    {
+      "path": "cache/http-v2/a/4/c/8/d/a4c8d3ef8479752b043d7d29a31adabd58ae19ae495b288c8715cd08.body",
+      "bytes": 9349539,
+      "sha256": "bc067c462a86f0e57bf52fc6e058d90171a5420007dac00c46e90153050c69a7",
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "registry": "https://pypi.org/project/matplotlib/3.11.2/"
+    },
+    {
+      "path": "cache/http-v2/a/7/0/9/4/a7094ed5a4cc16f47a5321a9f38285921c17bacfd72d0b4f42bc4cf5.body",
+      "bytes": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "name": "sympy",
+      "version": "1.14.0",
+      "registry": "https://pypi.org/project/sympy/1.14.0/"
+    },
+    {
+      "path": "cache/http-v2/b/3/8/7/2/b387268c2660026f87efbba30c37ee5e058a563298ed6aa08cbb600c.body",
+      "bytes": 3175509,
+      "sha256": "18f2bbcd545e6991412253b98727374c356d67caa920e68dc79eab36bf5fedad",
+      "name": "h5py",
+      "version": "3.16.0",
+      "registry": "https://pypi.org/project/h5py/3.16.0/"
+    },
+    {
+      "path": "cache/http-v2/b/5/4/e/a/b54eade00e727d0e01b64edefb097aab6c82f67ea34176b970ab50ac.body",
+      "bytes": 36622841,
+      "sha256": "559ed65f60c1af5a03f3912605a1b5114f522c7c32fb23c3376ae8f03219fe28",
+      "name": "scipy",
+      "version": "1.18.1",
+      "registry": "https://pypi.org/project/scipy/1.18.1/"
+    },
+    {
+      "path": "cache/http-v2/c/0/5/6/1/c05614955853aec332b348d64a48dfd23b1d8330b2988963e1880adf.body",
+      "bytes": 250431,
+      "sha256": "0f1ee9110f1af1516e3261b747b6b0e37329f441130399837c305e1d1344a091",
+      "name": "filelock",
+      "version": "4.6.1",
+      "registry": "https://pypi.org/project/filelock/4.6.1/"
+    },
+    {
+      "path": "cache/http-v2/d/a/6/c/e/da6ced626ff1a65ade4a251b055fb9438f33b99643659468525a6137.body",
+      "bytes": 124815,
+      "sha256": "908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac",
+      "name": "pyparsing",
+      "version": "3.3.4",
+      "registry": "https://pypi.org/project/pyparsing/3.3.4/"
+    },
+    {
+      "path": "cache/http-v2/e/1/3/3/6/e133652aa63b050ce98b6df151cfb82e4a4a074936713c6324bddd5a.body",
+      "bytes": 306115,
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+      "name": "joblib",
+      "version": "1.6.0",
+      "registry": "https://pypi.org/project/joblib/1.6.0/"
+    },
+    {
+      "path": "cache/http-v2/e/1/7/f/b/e17fbb43e51603036658fe03e225cfe5f672c0647477363082e598d4.body",
+      "bytes": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "registry": "https://pypi.org/project/colorama/0.4.6/"
+    },
+    {
+      "path": "cache/http-v2/e/f/e/4/e/efe4e1b5eb92732b04ca34dd66a4ffb8ad986d1ba410b612480cd718.body",
+      "bytes": 221738,
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "registry": "https://pypi.org/project/fsspec/2026.9.0/"
+    }
+  ],
+  "pip_installed": [
+    "Jinja2==3.1.6",
+    "MarkupSafe==3.0.3",
+    "cloudpickle==3.1.3",
+    "colorama==0.4.6",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "filelock==4.6.1",
+    "fonttools==4.69.1",
+    "fsspec==2026.9.0",
+    "h5py==3.16.0",
+    "hdf5plugin==7.1.0",
+    "joblib==1.6.0",
+    "kiwisolver==1.5.1",
+    "matplotlib==3.11.2",
+    "mpmath==1.3.0",
+    "narwhals==2.31.0",
+    "networkx==3.7",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pandas==3.1.2",
+    "pillow==13.0.0",
+    "pip==26.2.2",
+    "pyarrow==27.0.0",
+    "pyparsing==3.3.4",
+    "pypdf==7.4.2",
+    "python-dateutil==4.0.0",
+    "scikit-learn==1.10.0",
+    "scipy==1.18.1",
+    "setuptools==78.1.0",
+    "sympy==1.14.0",
+    "threadpoolctl==3.8.0",
+    "torch==2.16.0+cpu",
+    "torchinfo==1.8.0",
+    "tqdm==4.70.2",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6"
+  ],
+  "remote_complete_file_checksums": {
+    "Zenodo": {
+      "format": "MD5",
+      "digest": "13163479dee30a5fe546e4536cc3d04d",
+      "bytes": 347849376,
+      "verified_whole_file": false
+    },
+    "HuggingFace": {
+      "format": "SHA256 LFS OID",
+      "digest": "5948e80742f9e9eae9fdfc72be9c8c786bb6bdf6acedaeddebeb56c4da9e667e",
+      "bytes": 508996736,
+      "verified_whole_file": false
+    }
+  }
+}

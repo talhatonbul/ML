@@ -1,0 +1,30 @@
+{
+  "mean_random_many": [
+    "random_many",
+    "random_many_133",
+    "random_many_271"
+  ],
+  "mean_random_neighbors": [
+    "random_neighbors",
+    "random_neighbors_133",
+    "random_neighbors_271"
+  ],
+  "mean_plane_raw": [
+    "plane_raw_101",
+    "plane_raw_202",
+    "plane_raw_303",
+    "plane_raw_404"
+  ],
+  "mean_plane_norm": [
+    "plane_norm_101",
+    "plane_norm_202",
+    "plane_norm_303",
+    "plane_norm_404"
+  ],
+  "mean_direction_norm": [
+    "direction_norm_501",
+    "direction_norm_502",
+    "direction_norm_503",
+    "direction_norm_504"
+  ]
+}

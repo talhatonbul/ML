@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-26T15:46:09.695126+00:00",
+  "n": 10000,
+  "conditions": 42,
+  "raw_rows_validated": 420000,
+  "nominal_auc": 0.9837959600000001,
+  "E2_recovery_fraction": 0.9803695150115473,
+  "E2_decision_diagnostic_passed": true,
+  "H1_supported": false,
+  "H2_supported": true,
+  "H3_endpoints_supported": true,
+  "H3_direct_supported": true,
+  "fixed_subspace_supported": true,
+  "audit_status": "PASS",
+  "plan_sha256": "49df66f37ae25bb2ef5a518f8e645b5ffc5a1fb58a74adbb33de4a2719058aab"
+}

@@ -1,0 +1,10 @@
+(5500, 244) ttv  is_signal_new
+1    1                2845
+     0                2655
+Name: count, dtype: int64
+{'checkpoint_bytes': 395479, 'checkpoint_git_blob': 'f1edee53c9915e3c2d58f1060c2659c43c0b8d7f', 'checkpoint_sha256': '91988408da67f9218417e5bf42ac32991b610538dc010670df7f429cd57430b8', 'strict': True, 'keys': 26, 'missing': [], 'unexpected': [], 'parameter_count': 96806, 'config': {'outdir': './trained_models/', 'outdictdir': './trained_model_dicts/', 'Np': 60, 'n_phiI': 128, 'x_mode': 'sum', 'phi_nodes': '100,100,64', 'f_nodes': '64,100,100', 'epochs': 50, 'label': 'topdata_nominal_1.0_baseline', 'batch_size': 250, 'data_loc': '../datasets/', 'data_type': 'topdata', 'preload': False, 'preload_file': '', 'klcoef': 'nominal', 'massrange': 'AND:0,10000.', 'ptrange': 'AND:0,10000', 'etarange': 'AND:-6,6', 'skiplabels': '', 'batchmode': True, 'use_softmax': False, 'use_dropout': False, 'ndata': 0}}
+1.0 0.014181818181818183
+tensor([[293.1732,   0.0000],
+        [ 22.3838,   0.0000],
+        [197.0937,   0.0000],
+        [  0.6920,   0.0000]])

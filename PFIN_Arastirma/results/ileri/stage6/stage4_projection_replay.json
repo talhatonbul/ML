@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "n": 12000,
+  "max_abs": [
+    0.0,
+    0.0,
+    2.979507440770135e-08,
+    2.978210444926077e-08
+  ],
+  "columns": [
+    "e_QCD",
+    "e_top",
+    "p_top",
+    "u"
+  ],
+  "lost_top": 1089,
+  "recovered_top": 1060,
+  "E2_to_projection_mean_top_pp": 13.707238410770973,
+  "QCD_accept_rate": 0.059666666666666666
+}

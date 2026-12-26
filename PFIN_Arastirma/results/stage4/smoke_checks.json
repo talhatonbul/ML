@@ -1,0 +1,98 @@
+{
+  "n": 64,
+  "checks": {
+    "nominal": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "EvalTools_B0": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "EvalTools_P": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "R_full": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "R_E1_full": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "padding": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "R_E2_sum": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "R_P_sum": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    },
+    "R_D_sum": {
+      "e_max_abs": 0.0,
+      "p_max_abs": 0.0,
+      "u_max_abs": 0.0
+    }
+  },
+  "timing": [
+    {
+      "n": 16,
+      "wall_s": 1.3437010000052396,
+      "cpu_s": 1.796875,
+      "nominal_s": 0.03184009998221882,
+      "pilot_core_conditions_s": 0.14097330006188713,
+      "rss_mib": 594.51953125,
+      "peak_rss_mib": 595.55859375,
+      "private_bytes_mib": 858.20703125
+    },
+    {
+      "n": 16,
+      "wall_s": 0.5599019000073895,
+      "cpu_s": 1.09375,
+      "nominal_s": 0.026348099985625595,
+      "pilot_core_conditions_s": 0.16851840005256236,
+      "rss_mib": 581.76171875,
+      "peak_rss_mib": 598.58984375,
+      "private_bytes_mib": 859.01171875
+    },
+    {
+      "n": 16,
+      "wall_s": 0.5127733999979682,
+      "cpu_s": 1.0,
+      "nominal_s": 0.028344899998046458,
+      "pilot_core_conditions_s": 0.14940410014241934,
+      "rss_mib": 596.09375,
+      "peak_rss_mib": 598.58984375,
+      "private_bytes_mib": 859.26171875
+    },
+    {
+      "n": 16,
+      "wall_s": 0.5218069000111427,
+      "cpu_s": 1.03125,
+      "nominal_s": 0.027622599998721853,
+      "pilot_core_conditions_s": 0.15800319996196777,
+      "rss_mib": 581.67578125,
+      "peak_rss_mib": 598.58984375,
+      "private_bytes_mib": 859.19921875
+    }
+  ],
+  "run_s": 2.9690744999970775,
+  "memory": {
+    "rss_mib": 521.4765625,
+    "peak_rss_mib": 598.58984375,
+    "private_bytes_mib": 780.4375
+  }
+}

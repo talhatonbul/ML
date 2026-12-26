@@ -1,0 +1,21 @@
+{
+  "paper_2023": "https://doi.org/10.1088/2632-2153/ace0a1",
+  "paper_2025": "https://arxiv.org/html/2501.05656v1#S6",
+  "notebook_sha256": "0395f62d7d72820fafb41337f8e471a98f6bfdf901d9ab7018578dc7bdb757d2",
+  "public_notebook_lines": [
+    "optional_tag = 'nominal_1.0_baseline'",
+    "test_path = os.path.join(data_loc, dataset, \"test.h5\")",
+    "testloader = DataLoader(test_set, shuffle=False, batch_size=512, num_workers=1, pin_memory=True, persistent_workers=True)",
+    "latents, labels, intfeat, presoftmax, preds, masked_track, uncs = evaluator.evaluate(data_loader=testloader, mask_index=(i,j))",
+    "shifts[k//2][i,j] = removeOutliers(dresult[sig_indices, k+1]).mean()",
+    "shifts[k//2][j,i] = removeOutliers(dresult[bkg_indices, k]).mean()",
+    "dLRPs[k//2][i,j] = removeOutliers(dsoftmax[sig_indices, k+1]).mean()",
+    "dLRPs[k//2][j,i] = removeOutliers(dsoftmax[bkg_indices, k]).mean()",
+    "plt.savefig(\"figures/dpred_PFIN_{}_{}.pdf\".format(evaluator.label, k))",
+    "plt.savefig(\"figures/MAD_PFIN_{}_{}.pdf\".format(evaluator.label, k))",
+    "plt.savefig(\"figures/dAUC_PFIN_{}.pdf\".format(evaluator.label))",
+    "plt.savefig(\"figures/dUNC_PFIN_{}.pdf\".format(evaluator.label))"
+  ],
+  "public_notebook_max_test_rows_with_512_batch": 51712,
+  "finding": "Notebook points to the nominal EDL TopData baseline and public PairwiseEvaluator. Exact historical checkpoint bytes, row IDs, figure-build logs or linkage for either published figure are not established."
+}

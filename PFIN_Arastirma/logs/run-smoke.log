@@ -1,0 +1,1 @@
+{'stage': 'smoke', 'n': 8, 'auc': 1.0, 'run_loop_wall_s': 0.9453833999868948, 'memory': {'rss_mib': 435.37109375, 'peak_rss_mib': 435.375, 'private_bytes_mib': 943.453125}, 'equivalence_max_abs': {}}

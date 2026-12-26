@@ -1,0 +1,48 @@
+Stage 7 first batch passed forward, mask, padding and restore checks.
+16/10000; working-set peak 518 MiB
+656/10000; working-set peak 655 MiB
+1296/10000; working-set peak 656 MiB
+1936/10000; working-set peak 656 MiB
+2576/10000; working-set peak 658 MiB
+3216/10000; working-set peak 658 MiB
+3856/10000; working-set peak 658 MiB
+4496/10000; working-set peak 659 MiB
+5136/10000; working-set peak 660 MiB
+Traceback (most recent call last):
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_run.py", line 262, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_run.py", line 229, in main
+    table, actual = tabulate(model, trace, masks, maps, variants, batch, cal["threshold"])
+                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_run.py", line 111, in tabulate
+    pathways = evidence_path(e, e0, p, u, p0, u0)
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\stage4_run.py", line 209, in evidence_path
+    np.testing.assert_allclose(du, (u - u0).numpy(), atol=2e-7, rtol=0)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\.venv\Lib\site-packages\numpy\testing\_private\utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\.venv\Lib\site-packages\numpy\testing\_private\utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=2e-07
+
+Mismatched elements: 1 / 16 (6.25%)
+Mismatch at index:
+ [13]: -0.0013714149331180792 (ACTUAL), -0.0013712048530578613 (DESIRED)
+Max absolute difference among violations: 2.1008006e-07
+Max relative difference among violations: 0.00015321
+ ACTUAL: array([ 6.724448e-04,  1.503915e-01,  6.013510e-02,  1.012452e-03,
+        3.915518e-02,  8.319960e-05,  1.113663e-02, -2.451953e-01,
+        2.707843e-02, -8.364458e-03, -1.213034e-02,  3.626469e-03,
+        5.216173e-02, -1.371415e-03,  2.893443e-03, -2.198032e-03])
+ DESIRED: array([ 6.724447e-04,  1.503915e-01,  6.013513e-02,  1.012444e-03,
+        3.915519e-02,  8.320063e-05,  1.113663e-02, -2.451953e-01,
+        2.707844e-02, -8.364454e-03, -1.213035e-02,  3.626473e-03,...

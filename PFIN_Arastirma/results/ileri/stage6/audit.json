@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-26T15:36:41.829961+00:00",
+  "time_s": 27.806722799985437,
+  "plan_sha256": "49df66f37ae25bb2ef5a518f8e645b5ffc5a1fb58a74adbb33de4a2719058aab",
+  "model": {
+    "checkpoint_bytes": 395479,
+    "checkpoint_git_blob": "f1edee53c9915e3c2d58f1060c2659c43c0b8d7f",
+    "checkpoint_sha256": "91988408da67f9218417e5bf42ac32991b610538dc010670df7f429cd57430b8",
+    "strict": true,
+    "keys": 26,
+    "missing": [],
+    "unexpected": [],
+    "parameter_count": 96806,
+    "config": {
+      "outdir": "./trained_models/",
+      "outdictdir": "./trained_model_dicts/",
+      "Np": 60,
+      "n_phiI": 128,
+      "x_mode": "sum",
+      "phi_nodes": "100,100,64",
+      "f_nodes": "64,100,100",
+      "epochs": 50,
+      "label": "topdata_nominal_1.0_baseline",
+      "batch_size": 250,
+      "data_loc": "../datasets/",
+      "data_type": "topdata",
+      "preload": false,
+      "preload_file": "",
+      "klcoef": "nominal",
+      "massrange": "AND:0,10000.",
+      "ptrange": "AND:0,10000",
+      "etarange": "AND:-6,6",
+      "skiplabels": "",
+      "batchmode": true,
+      "use_softmax": false,
+      "use_dropout": false,
+      "ndata": 0
+    }
+  },
+  "preserved_files": 312,
+  "identities": {
+    "pilot_pool": 5500,
+    "stage4_pool": 22000,
+    "calibration": 4000,
+    "stage4_analysis": 12000,
+    "ID_and_selected_input_overlap": 0,
+    "duplicate_old_candidates_excluded_by_stage4": 8
+  },
+  "pilot_replay": {
+    "n": 64,
+    "max_e_p_u_absolute_error": 0.0,
+    "sum_of_masked_edges": {
+      "E1": 64,
+      "E2": 5454,
+      "E3": 5518,
+      "P": 5518
+    },
+    "original_N_normalization_exact": true
+  },
+  "stage4_replay": {
+    "n": 64,
+    "max_e_p_u_absolute_error": 0.0,
+    "sum_of_masked_edges": {
+      "E1": 64,
+      "E2": 5280,
+      "E3": 5344,
+      "P": 5344
+    },
+    "original_N_normalization_exact": true
+  },
+  "calibration_replay": {
+    "projector_Fro_error": 0.0,
+    "threshold_recomputed": 0.6035174131393433,
+    "threshold_abs_error": 0.0,
+    "basis_sha256": "bfdaa4413273ff24ae56a5cb6e74dec2f6502835c6ef444b33f836a30e565ec7",
+    "calibration_count": 4000,
+    "direction_fit_top": 2000
+  },
+  "raw_summary": {
+    "stage4_auc": 0.9847686388888889,
+    "pilot_independent_auc": 0.9850466666666667,
+    "recovered_top": 1060,
+    "outputs_recalculated": 384000,
+    "bootstrap_reps": 2000
+  },
+  "historical_figure_equality": "UNVERIFIED"
+}

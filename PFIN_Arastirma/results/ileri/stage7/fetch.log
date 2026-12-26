@@ -1,0 +1,78 @@
+1/16 [12185, 13065)
+2/16 [37435, 38315)
+3/16 [62685, 63565)
+4/16 [87935, 88815)
+5/16 [113185, 114065)
+6/16 [138435, 139315)
+7/16 [163685, 164565)
+8/16 [188935, 189815)
+9/16 [214185, 215065)
+10/16 [239435, 240315)
+11/16 [264685, 265565)
+12/16 [289935, 290815)
+13/16 [315185, 316065)
+14/16 [340435, 341315)
+15/16 [365685, 366565)
+Traceback (most recent call last):
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_data.py", line 238, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_data.py", line 232, in main
+    fetch()
+    ~~~~~^^
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_data.py", line 84, in fetch
+    rows = tab[start:start+size]
+           ~~~^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\.venv\Lib\site-packages\h5py\_hl\dataset.py", line 955, in __getitem__
+    self.id.read(mspace, fspace, arr, mtype, dxpl=self._dxpl)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5d.pyx", line 260, in h5py.h5d.DatasetID.read
+  File "h5py/_proxy.pyx", line 120, in h5py._proxy.dset_rw
+  File "h5py/h5fd.pyx", line 159, in h5py.h5fd.H5FD_fileobj_read
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\fetch_data.py", line 90, in readinto
+    data = self.read(len(buffer))
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\fetch_data.py", line 81, in read
+    chunk = self.get_block(start)
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\fetch_data.py", line 53, in get_block
+    with urlopen(Request(self.url, headers=hdr), timeout=35) as res:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 489, in open
+    response = self._open(req, data)
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1379, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1335, in do_open
+    r = h.getresponse()
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 723, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1315, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\talha\AppData\Local\Programs\Python\Python313\Lib\ssl.py", line 1149, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out

@@ -1,0 +1,76 @@
+{
+  "stage": "baseline",
+  "n": 3000,
+  "auc": 0.9850466666666667,
+  "notebook_auc": 0.983832,
+  "torch": "2.16.0+cpu",
+  "torch_cuda": null,
+  "python": "3.13.17",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "logical_cores": 8,
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "threads": 2,
+  "batch": 16,
+  "seed": 20261226,
+  "data_preparation_and_loading_s": 0.08884820001549087,
+  "run_loop_wall_s": 5.902907099982258,
+  "end_to_end_wall_s": 6.101469500019448,
+  "memory": {
+    "rss_mib": 428.42578125,
+    "peak_rss_mib": 448.6953125,
+    "private_bytes_mib": 900.26953125
+  },
+  "model": {
+    "checkpoint_bytes": 395479,
+    "checkpoint_git_blob": "f1edee53c9915e3c2d58f1060c2659c43c0b8d7f",
+    "checkpoint_sha256": "91988408da67f9218417e5bf42ac32991b610538dc010670df7f429cd57430b8",
+    "strict": true,
+    "keys": 26,
+    "missing": [],
+    "unexpected": [],
+    "parameter_count": 96806,
+    "config": {
+      "outdir": "./trained_models/",
+      "outdictdir": "./trained_model_dicts/",
+      "Np": 60,
+      "n_phiI": 128,
+      "x_mode": "sum",
+      "phi_nodes": "100,100,64",
+      "f_nodes": "64,100,100",
+      "epochs": 50,
+      "label": "topdata_nominal_1.0_baseline",
+      "batch_size": 250,
+      "data_loc": "../datasets/",
+      "data_type": "topdata",
+      "preload": false,
+      "preload_file": "",
+      "klcoef": "nominal",
+      "massrange": "AND:0,10000.",
+      "ptrange": "AND:0,10000",
+      "etarange": "AND:-6,6",
+      "skiplabels": "",
+      "batchmode": true,
+      "use_softmax": false,
+      "use_dropout": false,
+      "ndata": 0
+    }
+  },
+  "equivalence_max_abs": {},
+  "tolerances": {
+    "evidence_atol": 0.0001,
+    "evidence_rtol": 1e-05,
+    "p_and_u_atol": 1e-05,
+    "p_and_u_rtol": 0
+  },
+  "edl_invariants_passed": true,
+  "input_order_full_raw_pool": {
+    "n": 5500,
+    "ttv_values": [
+      1
+    ],
+    "pt_sorted": 5500,
+    "energy_sorted": 78,
+    "source_pair_differs_from_pt": 0,
+    "unordered_energy_pair_differs": 471
+  }
+}

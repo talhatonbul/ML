@@ -1,0 +1,26 @@
+# Aşama 4 deney planı
+
+Bu plan, önceki pilot bulguları bilinirken ve yeni test verisinin model çıktıları hesaplanmadan önce sabitlenmiştir. Amaç, aynı EDL-PFIN checkpoint’inde iki baskın parçacığın AB kenarını, diğer komşuluklarını, etkileşim dalındaki uç çıktılarını ve doğrudan parçacık dalını ayırmaktır.
+
+## Örneklem ve doğrulama
+
+- Referans Zenodo TopData v0 `test.h5` dosyasının, önceki beş pilot penceresi dışındaki 20 ayrı bölgesinden 1.100’er satır oku. Pencerelerin başlangıcı 404.000 satır üzerine eşit aralıklı merkezler üzerinden belirlenir. Kalibrasyon için 2.000 top + 2.000 QCD, bağımsız analiz için 6.000 top + 6.000 QCD seç. Her sınıfı seed 20270104 ile karıştır. CPU/RAM pilotu çok yavaşsa veriye bağlı seçime gitmeden örnek sayısını 10.000’e indir ve kayda al.
+- Özgün kaynak ve checkpoint hash’lerini, önceki çıktı kayıtlarını ve veriyi doğrula. Yeni örneğin benzersiz anahtarı resmî test satır ofsetidir. Kalibrasyon, analiz ve önceki 5.500 jetlik ham havuzun ofsetlerini ve tam 200 slotluk dört-momentum kayıtlarında yeni örnekler arası tam kopyaları denetle.
+- Önce kısa CPU/RAM ve doğruluk denemesi yap. Analiz boyunca nominal ileri geçişle ayrıştırma, EDL sonluluğu, geçerli kenar sayımı, padding ve tam geri yüklemeyi denetle. e toleransı mutlak 10⁻⁴ ve bağıl 10⁻⁵. p ve u toleransı mutlak 10⁻⁵. Açık EvalTools P eşliğini önce küçük bağımsız örnekte ara. Başarısız doğruluk kontrolünde bulguları güvenilir sayma.
+- Uzay bazını, fizik dilimi sınırlarını, eşleşme ölçeklerini ve karar eşiğini yalnızca ayrı kalibrasyon verisinde hesapla. Eşik kalibrasyon QCD p(top) değerinin yukarı yuvarlanan ampirik %95 kuantilidir. Kabul ölçütü `p(top) > eşik`. Analizde aynı eşik tüm koşullar için sabittir.
+
+## Müdahaleler ve hipotezler
+
+- Pilotun B0, E1, E2, E3, P, D, R ve üç rastgele kontrolünü olduğu haliyle uygula. Enerji tanısında saklanan 60 slot içinde en yüksek enerjili iki geçerli parçacığı seç, girdiyi yeniden sıralama. E1/E2/E3/P’yi bu uçlarla uygula. Çift kimliği değişen alt örneği ayrıca raporla.
+- Birincil ölçü top jetlerinde ortalama eşli Δp(top), koşul eksi referans ve yüzde puan cinsinden. QCD karşılıklarını ayrı raporla. Birincil top karşıtlıkları E1−B0, E2−B0, E2−E1, P−E3, D−B0, E3−rastgele komşuluk, E3’e AB geri−E3, E3’e diğer kenarlar geri−E3, P’ye uç çıktıları geri−P ve P’ye kenarlar geri−P. E3−B0 ve P−B0 da betimleyici ana tabloda yer alır. 2.000 eşli jet bootstrap örneğiyle %95 aralıklar hesapla. Birincil top ailesi için merkezlenmiş, ölçeklenmiş bootstrap maksimumu ile eşzamanlı %95 aralık da ver.
+- H1, E1 top skorunu düşürür ve düşüş E2’den belirgin biçimde büyükse desteklenir. H2, E2 top skorunu düşürür, E1’den daha büyük bir düşüş üretir ve E3 rastgele komşuluktan daha büyük düşüş gösterirse desteklenir. H3’ü iki parça halinde değerlendir. P−E3 ve D−B0, uç ΦI2 ve doğrudan Φ bileşenlerini sırasıyla sınar. Geri yükleme karşıtlıkları hangi işlemin skoru geri çevirdiğini gösterir. Etkilerin toplanabilirliği varsayılmaz.
+- Aynı jet içinde A/B dışından, AB’ye fiziksel olarak en yakın en çok beş kenar arasından seed ile bir çift seç. Uzaklık, kalibrasyonda ölçeklenen log çift skaler pT payı, log ΔR, log kT, z ve log çift kütlesinin RMS farkıdır. Seçilen çifti hem tek kenar hem iki uçlu komşuluk kontrolü olarak uygula. Bu kontrolün komşuluk kenar sayısı E3 ile aynıdır. Tam örneklemi ve önceden belirlenmiş RMS ≤0,75 ortak destek alt grubunu ayrı bildir. Yetersiz grup için yalnızca betimleme yap.
+
+## İç mekanizma, fizik ve ölçümler
+
+- Her jet ve koşul için `ΦΣ`, `ΦI2Σ` ve `z` vektörlerini, F’nin son ReLU öncesi iki değerini ve üç ara katmanının kapı değişimi sayısını kaydet. e(top), e(QCD), α, S, p ve u’yu aynı sabit F ile hesapla. Δp(top)’u iki kanıtın tam cebirsel katkısına ayır, Δu’yu ΔS ile hesapla. Bunlar ağın içi için ölçümlerdir.
+- Kalibrasyon top jetlerinde E2 ile kaldırılan `ΦI2Σ` değişiminde merkezlemesiz SVD’nin ilk dört doğrultusunu al. Testte E2’nin kayıp temsilini bu uzaya izdüşürüp geri yükle, tümleyen parçayı ayrı geri yükle ve tüm dalı geri yükle. E2 ve P’de `ΦI2Σ`, D’de `ΦΣ` nominale dönerken karşı dalı aynen tut. E2’de dört testten bağımsız rastgele doğrultuda, jetin iz düşümüne eşit L2 normlu ve seçilen uzaya dik eklemeler kullan. Skor, kanıt ve sabit eşik kurtarmasını bu kontrollerle karşılaştır. Özvektör seçimi ve K=4 test çıktısına göre değişmez.
+- Kinematik dilimler kalibrasyonun iki tertili ile üç aralık. Tam 200 slottan jet kütlesi, jet pT ve gerçek parçacık sayısı ile özgün AB’nin ΔR, kT, z ve çift kütlesini kullan. Az örnekli dilimler (sınıf başına n<100) işaretlenir. Modelin 60 slotluk geçerli N sayısını da ayrı sakla. Kinematik dilimler gözlemsel karşılaştırmadır.
+- Tüm koşullarda ortalama/medyan Δp(top), Δe(top), Δe(QCD), Δu ve iç değişim normları kayıtta yer alır. AUC farkı yardımcı ölçüdür. Eşik tablosu test top seçimini, QCD yanlış kabul oranını, nominale göre karar geçişlerini ve geri yüklemeyle kurtulan top jetini verir. Rastgele, enerji ve kinematik karşılaştırmalarda n ve bootstrap aralığı gösterilir.
+- Aşamanın teknik başarı ölçütü doğruluk kontrollerinin geçmesi, her koşulun aynı jetlerde izlenebilmesi, dal ve yön geri yüklemelerinin karşılık gelen vektörleri kullanması, tam geri yüklemenin nominale dönmesi ve tüm ölçümlerin yeniden üretilebilmesidir. Hipotezlerin yönü teknik başarı ölçütü değildir.
+

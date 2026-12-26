@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "analysis_n": 12000,
+  "calibration_n": 4000,
+  "unique_selected_ids": 16000,
+  "conditions": 32,
+  "saved_intervention_rows": 384000,
+  "tested_padding_jets": 9010,
+  "saved_vectors_verified": true,
+  "frozen_readout_replay": true,
+  "orthogonal_equal_norm_controls_verified": true,
+  "max_probability_error_vs_two_evidence_terms": 1.5833455925366724e-07,
+  "verified_http_range_bytes": 39845888,
+  "pilot_unchanged": true
+}

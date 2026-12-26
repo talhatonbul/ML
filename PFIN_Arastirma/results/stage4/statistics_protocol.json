@@ -1,0 +1,12 @@
+{
+  "plan_sha256": "5bd1a95b8e30fd1bccfa7900dcf1269575b8ef7df5821c4a5b8781f65fb3d1c1",
+  "bootstrap_replicates": 2000,
+  "ci": "Class-specific same-jet percentile bootstrap for mean, except simultaneous primary family",
+  "primary_simultaneous_ci": "Centered bootstrap max statistic with bootstrap scale",
+  "threshold": 0.6035174131393433,
+  "threshold_operator": ">",
+  "percent_points": "CSV probability changes are fractions. Multiply by 100 for percentage points.",
+  "matched_common_support": "Prespecified RMS <= 0.75 on calibration-standardized features",
+  "random_latent_control": "Four equal-norm orthogonal direction additions averaged per jet",
+  "physical_associations": "Exploratory within-class Spearman correlations. Point estimates."
+}

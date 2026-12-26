@@ -1,0 +1,2 @@
+stage,batch,n,condition,wall_s,cpu_s,rss_mib,peak_rss_mib,private_bytes_mib
+smoke,0,8,upstream_forward,0.014582399977371097,0.03125,418.93359375,418.9375,927.03125

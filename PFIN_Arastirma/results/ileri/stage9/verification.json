@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-26T15:49:50.379882+00:00",
+  "plan_sha256": "49df66f37ae25bb2ef5a518f8e645b5ffc5a1fb58a74adbb33de4a2719058aab",
+  "report_sha256": "3158902053da3af4d1aade14334e9f7c89c5750b34c7b69d4a4274c97ead16a0",
+  "report_relative_links_verified": 47,
+  "previous_files_preserved": true,
+  "outcomes_cross_checked": true,
+  "n": 10000,
+  "conditions": 42,
+  "E2_top_recovered": 849,
+  "figures": [
+    "01_mudahale_ve_kontrol.png",
+    "02_temsil_ve_karar.png",
+    "03_orneklemler_arasi.png",
+    "04_fizik_tertil.png",
+    "05_fizik_esleme.png"
+  ],
+  "same_norm_controls_cross_checked": true,
+  "max_EDL_float32_vs_float64_delta_error": 1.616805570953117e-07,
+  "max_u_float32_vs_float64_delta_error": 2.100331180790796e-07,
+  "max_u_delta_jet_ID": 214751,
+  "max_u_delta_condition": "E1"
+}

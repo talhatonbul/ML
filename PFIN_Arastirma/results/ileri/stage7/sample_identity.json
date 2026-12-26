@@ -1,0 +1,15 @@
+{
+  "n": 10000,
+  "per_class": 5000,
+  "seed": 20270118,
+  "reserve_pool": 14080,
+  "excluded_duplicate_rows": 5,
+  "overlap_prior_ID": 0,
+  "overlap_prior_60_sha256": 0,
+  "prior_pilot_pool": 5500,
+  "prior_stage4_pool": 22000,
+  "representative_top_ID": 315720,
+  "model_inputs_sha256": "916ea732308fcabb160e420dda2c9ad49f6d9e55e3a9602d62ad713be589bbf5",
+  "processed_inputs_sha256": "fb86b601d6afd18f6c0d064c2ff58734c15cfde7ef680e08823d5c9c643fd454",
+  "physics_lock_sha256": "eaaffd248d04de1555f02146900c5db403d08c143288854dee492bbb02228992"
+}

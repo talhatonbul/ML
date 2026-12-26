@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-26T15:46:17.480012+00:00",
+  "calibration_n": 4000,
+  "independent_n": 10000,
+  "conditional_rows": 216,
+  "matched_comparisons": 16,
+  "adequate_matching_comparisons": 6,
+  "matched_pair_reuse_within_comparison": false,
+  "activation_swap_executed": false,
+  "plan_sha256": "49df66f37ae25bb2ef5a518f8e645b5ffc5a1fb58a74adbb33de4a2719058aab"
+}

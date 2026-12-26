@@ -1,0 +1,9 @@
+{
+  "source": "results/pilot_per_jet.csv",
+  "class": "Top",
+  "condition": "E1",
+  "raw_mean_percentage_points": 0.60502411999392,
+  "previous_display": "+0.60",
+  "correct_two_decimal_display": "+0.61",
+  "cause": "Presentation rounding at the 0.605 boundary. Raw scores and inference are unchanged."
+}

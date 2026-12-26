@@ -1,0 +1,15 @@
+Old files, manifests and sample archives read.
+Mask replay and original CPU equality passed on both earlier samples.
+Frozen threshold and direction projector independently rebuilt.
+Traceback (most recent call last):
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_audit.py", line 279, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_audit.py", line 266, in main
+    raw = raw_summary()
+  File "C:\Users\talha\Desktop\ML proje\PFIN_Pilot\src\ileri_audit.py", line 172, in raw_summary
+    assert round(100 * pilot_values[key], 2) == target
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

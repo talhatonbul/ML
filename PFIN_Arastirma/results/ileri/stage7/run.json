@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-26T15:45:24.714152+00:00",
+  "plan_sha256": "49df66f37ae25bb2ef5a518f8e645b5ffc5a1fb58a74adbb33de4a2719058aab",
+  "n": 10000,
+  "conditions": [
+    "B0",
+    "E1",
+    "E2",
+    "E3",
+    "P",
+    "D",
+    "R_E1_full",
+    "R_E3_AB",
+    "R_E3_other",
+    "R_P_AB",
+    "R_P_nodes",
+    "R_P_edges",
+    "R_full",
+    "padding",
+    "random_one",
+    "random_many",
+    "random_neighbors",
+    "E1_energy",
+    "E3_energy",
+    "E2_energy",
+    "P_energy",
+    "random_many_133",
+    "random_neighbors_133",
+    "random_many_271",
+    "random_neighbors_271",
+    "R_E2_subspace",
+    "R_E2_complement",
+    "R_E2_sum",
+    "R_P_sum",
+    "R_D_sum",
+    "plane_raw_101",
+    "plane_norm_101",
+    "plane_raw_202",
+    "plane_norm_202",
+    "plane_raw_303",
+    "plane_norm_303",
+    "plane_raw_404",
+    "plane_norm_404",
+    "direction_norm_501",
+    "direction_norm_502",
+    "direction_norm_503",
+    "direction_norm_504"
+  ],
+  "n_conditions": 42,
+  "wall_s": 234.87646189998486,
+  "cpu_s": 468.015625,
+  "memory": {
+    "rss_mib": 554.34765625,
+    "peak_rss_mib": 669.921875,
+    "private_bytes_mib": 612.62890625
+  },
+  "nominal_max_abs": {
+    "e_max_abs": 0,
+    "p_max_abs": 0,
+    "u_max_abs": 0
+  },
+  "open_eval_first64": [
+    {
+      "B0": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      },
+      "P": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      }
+    },
+    {
+      "B0": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      },
+      "P": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      }
+    },
+    {
+      "B0": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      },
+      "P": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      }
+    },
+    {
+      "B0": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      },
+      "P": {
+        "e_max_abs": 0.0,
+        "p_max_abs": 0.0,
+        "u_max_abs": 0.0
+      }
+    }
+  ],
+  "threshold": 0.6035174131393433,
+  "fixed_basis_sha256": "bfdaa4413273ff24ae56a5cb6e74dec2f6502835c6ef444b33f836a30e565ec7",
+  "model_state_sha256": "f6729d096eb8eafef1869a28ffbee94020a19c69965fa808f9a70d2cf16dfe8a",
+  "full_restore_exact": true,
+  "padding_jets": 7351
+}

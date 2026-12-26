@@ -1,0 +1,40 @@
+{
+  "utc": "2026-12-26T15:46:17.476543+00:00",
+  "calibration_axis1_RMS": 12.564801966304987,
+  "minimum_abs_difference": 4.397680688206745,
+  "matched": [
+    {
+      "sample": "calibration",
+      "pairs": 512,
+      "max_abs_SMD": 0.0666692634464386
+    },
+    {
+      "sample": "independent",
+      "pairs": 1244,
+      "max_abs_SMD": 0.0955934173648501
+    }
+  ],
+  "contrasts": [
+    {
+      "sample": "calibration",
+      "n": 512,
+      "mean": 2.1798785663753004,
+      "ci95_low": 1.7478969663381576,
+      "ci95_high": 2.6076542913913725
+    },
+    {
+      "sample": "independent",
+      "n": 1244,
+      "mean": 2.6182934373794216,
+      "ci95_low": 2.3545706987380983,
+      "ci95_high": 2.869647842645645
+    }
+  ],
+  "criteria": {
+    "matched_at_least_100_and_max_smd_at_most_point10": true,
+    "same_nonzero_sign": true,
+    "magnitude_each_at_least_0p35_calibration_RMS": false,
+    "paired_intervals_each_exclude_zero": true
+  },
+  "ran_swap": false
+}

@@ -1,0 +1,9 @@
+{
+  "replicates": 2000,
+  "seed": 20261226,
+  "CI": "Two-sided 95% percentile bootstrap of the mean",
+  "pairing": "Identical jet-ID resamples for all conditions within class",
+  "AUC": "Class-stratified bootstrap of the original top score",
+  "direction": "condition minus B0, or first condition minus second in contrasts",
+  "scope": "Exploratory jets from five fixed test slice windows. No multiplicity correction."
+}

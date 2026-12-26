@@ -1,0 +1,259 @@
+{
+  "url": "https://huggingface.co/datasets/dl4phys/top_tagging/resolve/61ff60cb76c1fabef90bc8013587f0fb6a4fa142/test.parquet",
+  "full_file_bytes": 508996736,
+  "ranges": [
+    {
+      "start": 508559360,
+      "end": 508996735,
+      "bytes": 437376,
+      "sha256": "89f1dc781bf137b4f9ae45d9154ada9f6fa48a4b13137bc884f8d3eb5fbbc4ab",
+      "path": "data\\ranges\\parquet\\508559360-508996735.part"
+    },
+    {
+      "start": 0,
+      "end": 524287,
+      "bytes": 524288,
+      "sha256": "c8f53ec078c65ddc14c8ee8180198cc12ed27c5eb2573871aba790cfbb762a49",
+      "path": "data\\ranges\\parquet\\0-524287.part"
+    },
+    {
+      "start": 524288,
+      "end": 1048575,
+      "bytes": 524288,
+      "sha256": "451a0de0277188b7ce217cca76d773845fb266fb0475e4de5c7481ff1c3d0157",
+      "path": "data\\ranges\\parquet\\524288-1048575.part"
+    },
+    {
+      "start": 1048576,
+      "end": 1572863,
+      "bytes": 524288,
+      "sha256": "0e94f052c3f2e2eeca23390f8349093528106b230e904a59f431919c2ce42546",
+      "path": "data\\ranges\\parquet\\1048576-1572863.part"
+    },
+    {
+      "start": 1572864,
+      "end": 2097151,
+      "bytes": 524288,
+      "sha256": "1733e26c72ff6d7cf24d816004aaaf84aaf3b9deb742714918cd7c4f91098e8f",
+      "path": "data\\ranges\\parquet\\1572864-2097151.part"
+    },
+    {
+      "start": 2097152,
+      "end": 2621439,
+      "bytes": 524288,
+      "sha256": "239fe619f95e3562978cc96893d3fc21f5a0e4eb38aca16c63dc2259666b12c0",
+      "path": "data\\ranges\\parquet\\2097152-2621439.part"
+    },
+    {
+      "start": 8912896,
+      "end": 9437183,
+      "bytes": 524288,
+      "sha256": "794d9bf0f7b29f0723d9e49297752f07f21c679374c725bb587317bc959c6f0d",
+      "path": "data\\ranges\\parquet\\8912896-9437183.part"
+    },
+    {
+      "start": 9437184,
+      "end": 9961471,
+      "bytes": 524288,
+      "sha256": "e4fd196a6bd9fdcf8bd03c4eb4e96d0a7cea65788570b61286f948586009b872",
+      "path": "data\\ranges\\parquet\\9437184-9961471.part"
+    },
+    {
+      "start": 9961472,
+      "end": 10485759,
+      "bytes": 524288,
+      "sha256": "f1f155735135b7c69d13c7ef1041132a4f2fd7a3bda53d02b37a0ba9aba04f5a",
+      "path": "data\\ranges\\parquet\\9961472-10485759.part"
+    },
+    {
+      "start": 10485760,
+      "end": 11010047,
+      "bytes": 524288,
+      "sha256": "81cd5397edf98b3dc5e1f322d47f5eabfb3150201719f5aefbf5a5e7bb3f23aa",
+      "path": "data\\ranges\\parquet\\10485760-11010047.part"
+    },
+    {
+      "start": 11010048,
+      "end": 11534335,
+      "bytes": 524288,
+      "sha256": "1ea72d7f06809c6563f8ce931b37377ccf5bda1f431f6c68d9cf25cf15f21d4d",
+      "path": "data\\ranges\\parquet\\11010048-11534335.part"
+    },
+    {
+      "start": 2621440,
+      "end": 3145727,
+      "bytes": 524288,
+      "sha256": "c095f7820d64b2d1103561cfcef25dbe6a2cb3265f708ad68dfe30c462137ac9",
+      "path": "data\\ranges\\parquet\\2621440-3145727.part"
+    },
+    {
+      "start": 3145728,
+      "end": 3670015,
+      "bytes": 524288,
+      "sha256": "072f7bb83c48423c865a68788f6336096230c514767be9e0545180b59c0f18b5",
+      "path": "data\\ranges\\parquet\\3145728-3670015.part"
+    },
+    {
+      "start": 3670016,
+      "end": 4194303,
+      "bytes": 524288,
+      "sha256": "9b21bcc1a6541a48ce0a6b6bc48b201105a0f4b5918e3e8b3bb484fed6b5c782",
+      "path": "data\\ranges\\parquet\\3670016-4194303.part"
+    },
+    {
+      "start": 4194304,
+      "end": 4718591,
+      "bytes": 524288,
+      "sha256": "0a7b0dd4ca56201642ff152173124b07bd3ca7c1d0588ea44484bec8ec6a70b2",
+      "path": "data\\ranges\\parquet\\4194304-4718591.part"
+    },
+    {
+      "start": 11534336,
+      "end": 12058623,
+      "bytes": 524288,
+      "sha256": "38c609d25f7910738198f8e61b4c6cdf726ff33551bc6c0f9a1d0d790f26bba3",
+      "path": "data\\ranges\\parquet\\11534336-12058623.part"
+    },
+    {
+      "start": 12058624,
+      "end": 12582911,
+      "bytes": 524288,
+      "sha256": "93da5521a4a0ee6af1a0cbac9a1d908c59c04f4884d4c1aa3f4a7912de20eb19",
+      "path": "data\\ranges\\parquet\\12058624-12582911.part"
+    },
+    {
+      "start": 12582912,
+      "end": 13107199,
+      "bytes": 524288,
+      "sha256": "500acee049408423d8fc0904a40b12fb8918e9314f5f1c2a7fc6922eaae024ca",
+      "path": "data\\ranges\\parquet\\12582912-13107199.part"
+    },
+    {
+      "start": 13107200,
+      "end": 13631487,
+      "bytes": 524288,
+      "sha256": "f87c46658b9c1277ea0e0642675410bdff2649341bdc8c874db10c9cd52bbc4f",
+      "path": "data\\ranges\\parquet\\13107200-13631487.part"
+    },
+    {
+      "start": 4718592,
+      "end": 5242879,
+      "bytes": 524288,
+      "sha256": "d707f9119bc99f19642e38c980491c8b4e6d9035626ba18ceeb5bacb0f99ede9",
+      "path": "data\\ranges\\parquet\\4718592-5242879.part"
+    },
+    {
+      "start": 5242880,
+      "end": 5767167,
+      "bytes": 524288,
+      "sha256": "8515ef2184bd95048265194897a860e9b0eea9622a72da5134d0691624dc50e2",
+      "path": "data\\ranges\\parquet\\5242880-5767167.part"
+    },
+    {
+      "start": 5767168,
+      "end": 6291455,
+      "bytes": 524288,
+      "sha256": "9c0a94eb504e41c77a452e9f13ccbac4127683c798f59b0f8e3ecba9de3408f1",
+      "path": "data\\ranges\\parquet\\5767168-6291455.part"
+    },
+    {
+      "start": 6291456,
+      "end": 6815743,
+      "bytes": 524288,
+      "sha256": "03dda0e528a68c8248459334543a9426ceea24902e7d3222bcb673b6433c90d0",
+      "path": "data\\ranges\\parquet\\6291456-6815743.part"
+    },
+    {
+      "start": 13631488,
+      "end": 14155775,
+      "bytes": 524288,
+      "sha256": "33e2b6048b89586fec0be2defbc03e550a7034cf2355f1c96eae470457f725e4",
+      "path": "data\\ranges\\parquet\\13631488-14155775.part"
+    },
+    {
+      "start": 14155776,
+      "end": 14680063,
+      "bytes": 524288,
+      "sha256": "0e9af4775651f4f9f01437b03112e6fc336e2d8ce8ce0c9eb9a5b70129a8df14",
+      "path": "data\\ranges\\parquet\\14155776-14680063.part"
+    },
+    {
+      "start": 14680064,
+      "end": 15204351,
+      "bytes": 524288,
+      "sha256": "79dab275e2d78d7134e3d6ba105f03f224c886127cbc89123b07261d8cadd015",
+      "path": "data\\ranges\\parquet\\14680064-15204351.part"
+    },
+    {
+      "start": 15204352,
+      "end": 15728639,
+      "bytes": 524288,
+      "sha256": "0909bb10a9224fb88f1a5e10c04c896aad1e2f6b8e99760ab8cec9bbd3e9e987",
+      "path": "data\\ranges\\parquet\\15204352-15728639.part"
+    },
+    {
+      "start": 6815744,
+      "end": 7340031,
+      "bytes": 524288,
+      "sha256": "870e1d7b78b01dd4cbb494fd8d7d89575caff9b4adcf5f6b0d99e63d9ced88c0",
+      "path": "data\\ranges\\parquet\\6815744-7340031.part"
+    },
+    {
+      "start": 7340032,
+      "end": 7864319,
+      "bytes": 524288,
+      "sha256": "9124a604d063499af3228cf682b9363f2a4dd218aa40fa1fbde6cf973510627c",
+      "path": "data\\ranges\\parquet\\7340032-7864319.part"
+    },
+    {
+      "start": 7864320,
+      "end": 8388607,
+      "bytes": 524288,
+      "sha256": "f0bd7a066eca1f8b050c7ab4b679108b8bc776b99914cc9aa764457ea12c563e",
+      "path": "data\\ranges\\parquet\\7864320-8388607.part"
+    },
+    {
+      "start": 8388608,
+      "end": 8912895,
+      "bytes": 524288,
+      "sha256": "e98e697181baee1ca202eadfaa8a69412f9c6d1c682c02a64d2e4633e4608e17",
+      "path": "data\\ranges\\parquet\\8388608-8912895.part"
+    },
+    {
+      "start": 15728640,
+      "end": 16252927,
+      "bytes": 524288,
+      "sha256": "1433a1df34f328506d825db7207a8958e245ed774c1b32eb961bfb1828d87392",
+      "path": "data\\ranges\\parquet\\15728640-16252927.part"
+    },
+    {
+      "start": 16252928,
+      "end": 16777215,
+      "bytes": 524288,
+      "sha256": "475ab2bd5dd82ab5e792d599af1d167cf7c6f458c3a2489f3a85f4ad53cffca2",
+      "path": "data\\ranges\\parquet\\16252928-16777215.part"
+    },
+    {
+      "start": 16777216,
+      "end": 17301503,
+      "bytes": 524288,
+      "sha256": "be40489edab681be01455606ea6ba0ae3653c38fe3c344e1b09f7c0e796bee07",
+      "path": "data\\ranges\\parquet\\16777216-17301503.part"
+    },
+    {
+      "start": 17301504,
+      "end": 17825791,
+      "bytes": 524288,
+      "sha256": "9f12a274d6d5e7e6603f4f09df10094c24cb3ec1a788c850b54fa1babc43bccc",
+      "path": "data\\ranges\\parquet\\17301504-17825791.part"
+    },
+    {
+      "start": 17825792,
+      "end": 18350079,
+      "bytes": 524288,
+      "sha256": "1f77b47b07d49c2431450a2146ef23dcabf34c72a7590dccdbf51ff1947f133e",
+      "path": "data\\ranges\\parquet\\17825792-18350079.part"
+    }
+  ],
+  "bytes_in_ranges_used": 18787456
+}

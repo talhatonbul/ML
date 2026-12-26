@@ -1,0 +1,6 @@
+split        label
+analysis     0        6000
+             1        6000
+calibration  0        2000
+             1        2000
+dtype: int64

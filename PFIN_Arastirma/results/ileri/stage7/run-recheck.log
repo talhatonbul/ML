@@ -1,0 +1,18 @@
+Stage 7 first batch passed forward, mask, padding and restore checks.
+16/10000; working-set peak 518 MiB
+656/10000; working-set peak 661 MiB
+1296/10000; working-set peak 662 MiB
+1936/10000; working-set peak 662 MiB
+2576/10000; working-set peak 663 MiB
+3216/10000; working-set peak 664 MiB
+3856/10000; working-set peak 664 MiB
+4496/10000; working-set peak 666 MiB
+5136/10000; working-set peak 666 MiB
+5776/10000; working-set peak 666 MiB
+6416/10000; working-set peak 666 MiB
+7056/10000; working-set peak 667 MiB
+7696/10000; working-set peak 667 MiB
+8336/10000; working-set peak 668 MiB
+8976/10000; working-set peak 668 MiB
+9616/10000; working-set peak 670 MiB
+10000/10000; working-set peak 670 MiB

@@ -1,0 +1,93 @@
+{
+  "range_bytes": 39845888,
+  "source_url": "https://zenodo.org/records/2603256/files/test.h5?download=1",
+  "data_sha256": "18c3a2c38430c54e94e22427c77fc66344493af2e2b45b8ed7acc3846e038f69",
+  "data_bytes": 27879111,
+  "windows": [
+    {
+      "start": 9550,
+      "rows": 1100
+    },
+    {
+      "start": 29750,
+      "rows": 1100
+    },
+    {
+      "start": 49950,
+      "rows": 1100
+    },
+    {
+      "start": 70150,
+      "rows": 1100
+    },
+    {
+      "start": 90350,
+      "rows": 1100
+    },
+    {
+      "start": 110550,
+      "rows": 1100
+    },
+    {
+      "start": 130750,
+      "rows": 1100
+    },
+    {
+      "start": 150950,
+      "rows": 1100
+    },
+    {
+      "start": 171150,
+      "rows": 1100
+    },
+    {
+      "start": 191350,
+      "rows": 1100
+    },
+    {
+      "start": 211550,
+      "rows": 1100
+    },
+    {
+      "start": 231750,
+      "rows": 1100
+    },
+    {
+      "start": 251950,
+      "rows": 1100
+    },
+    {
+      "start": 272150,
+      "rows": 1100
+    },
+    {
+      "start": 292350,
+      "rows": 1100
+    },
+    {
+      "start": 312550,
+      "rows": 1100
+    },
+    {
+      "start": 332750,
+      "rows": 1100
+    },
+    {
+      "start": 352950,
+      "rows": 1100
+    },
+    {
+      "start": 373150,
+      "rows": 1100
+    },
+    {
+      "start": 393350,
+      "rows": 1100
+    }
+  ],
+  "pool_count": 22000,
+  "pool_classes": {
+    "0": 11359,
+    "1": 10641
+  }
+}

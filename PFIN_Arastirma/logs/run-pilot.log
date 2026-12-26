@@ -1,0 +1,7 @@
+pilot: 160/1000 jets
+pilot: 320/1000 jets
+pilot: 480/1000 jets
+pilot: 640/1000 jets
+pilot: 800/1000 jets
+pilot: 960/1000 jets
+{'stage': 'pilot', 'n': 1000, 'auc': 0.98384, 'run_loop_wall_s': 30.613592000008794, 'memory': {'rss_mib': 616.33203125, 'peak_rss_mib': 724.03125, 'private_bytes_mib': 1063.91796875}, 'equivalence_max_abs': {'decomposed_vs_upstream': {'e_max_abs': 0, 'p_max_abs': 0, 'u_max_abs': 0}, 'EvalTools_CPU_B0': {'e_max_abs': 0, 'p_max_abs': 0, 'u_max_abs': 0}, 'EvalTools_CPU_P': {'e_max_abs': 0, 'p_max_abs': 0, 'u_max_abs': 0}, 'R_full_vs_B0': {'e_max_abs': 0, 'p_max_abs': 0, 'u_max_abs': 0}, 'R_E1_full_vs_B0': {'e_max_abs': 0, 'p_max_abs': 0, 'u_max_abs': 0}, 'padding_vs_B0': {'e_max_abs': 0, 'p_max_abs': 0, 'u_max_abs': 0}}}

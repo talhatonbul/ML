@@ -1,0 +1,1 @@
+{'stage': 'small', 'n': 300, 'auc': 0.9833333333333334, 'run_loop_wall_s': 1.4214922999963164, 'memory': {'rss_mib': 445.06640625, 'peak_rss_mib': 445.0703125, 'private_bytes_mib': 907.01953125}, 'equivalence_max_abs': {}}

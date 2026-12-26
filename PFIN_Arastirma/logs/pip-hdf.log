@@ -1,0 +1,15 @@
+Collecting hdf5plugin
+  Downloading hdf5plugin-7.1.0-py3-none-win_amd64.whl.metadata (3.3 kB)
+Collecting tqdm
+  Downloading tqdm-4.70.2-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: h5py>=3.0.0 in .\.venv\Lib\site-packages (from hdf5plugin) (3.16.0)
+Collecting colorama (from tqdm)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Requirement already satisfied: numpy>=1.21.2 in .\.venv\Lib\site-packages (from h5py>=3.0.0->hdf5plugin) (2.5.5)
+Downloading hdf5plugin-7.1.0-py3-none-win_amd64.whl (3.7 MB)
+   ---------------------------------------- 3.7/3.7 MB 21.3 MB/s  0:00:00
+Downloading tqdm-4.70.2-py3-none-any.whl (80 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Installing collected packages: colorama, tqdm, hdf5plugin
+
+Successfully installed colorama-0.4.6 hdf5plugin-7.1.0 tqdm-4.70.2

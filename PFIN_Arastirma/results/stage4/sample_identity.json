@@ -1,0 +1,19 @@
+{
+  "seed": 20270104,
+  "raw_candidates": 22000,
+  "prior_ofsets_excluded": 5500,
+  "selected": 16000,
+  "split_class_counts": {
+    "analysis_0": 6000,
+    "analysis_1": 6000,
+    "calibration_0": 2000,
+    "calibration_1": 2000
+  },
+  "selected_unique_jet_ids": 16000,
+  "unique_selected_full_momenta": 16000,
+  "pilot60_momenta_exact_duplicates": 0,
+  "candidate_duplicate_rows_excluded": 8,
+  "excluded_with_duplicate_in_new_pool": 6,
+  "model_file_sha256": "608eb0c1c04d86da77cc4c090abb3d4685055abccd1c666f14b5c9e52d244227",
+  "processed_file_sha256": "7c4670f0a269c9ed72265940d068a95bff8db3e9f79e4a8de9dd67db93767327"
+}
